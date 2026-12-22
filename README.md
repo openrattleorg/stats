@@ -1,19 +1,19 @@
 # Open Rattle in numbers
 
-Counted 22 December 2026, 04:59 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 22 December 2026, 05:10 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 2363 |
+| Commits ahead of upstream | 2367 |
 | Contributors | 39 |
-| Pull requests merged | 854 |
+| Pull requests merged | 856 |
 | Stars | 72 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2363&nbsp;commits · 39&nbsp;people · 72&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2367&nbsp;commits · 39&nbsp;people · 72&nbsp;stars |
 | 2. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 180&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 3. [springmin/rattle](https://github.com/springmin/rattle) | 137&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 4. [davesnx/rattle](https://github.com/davesnx/rattle) | 114&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
@@ -22,7 +22,7 @@ Counted 22 December 2026, 04:59 UTC. A job counts again about every six minutes 
 | 7. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 71&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
 | 8. [0xSufi/rattle](https://github.com/0xSufi/rattle) | 48&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 9. [wcygan/rattle](https://github.com/wcygan/rattle) | 47&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 10. [and3rn3t/rattle](https://github.com/and3rn3t/rattle) | 41&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
+| 10. [and3rn3t/rattle](https://github.com/and3rn3t/rattle) | 43&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 
