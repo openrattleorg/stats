@@ -1,26 +1,26 @@
 # Open Rattle in numbers
 
-Counted 22 December 2026, 14:14 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 22 December 2026, 14:20 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 2852 |
+| Commits ahead of upstream | 2854 |
 | Contributors | 45 |
-| Pull requests merged | 952 |
+| Pull requests merged | 953 |
 | Stars | 76 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2852&nbsp;commits · 45&nbsp;people · 76&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2854&nbsp;commits · 45&nbsp;people · 76&nbsp;stars |
 | 2. [saadfikri/rattle-arm64](https://github.com/saadfikri/rattle-arm64) | 771&nbsp;commits · 6&nbsp;people · 0&nbsp;stars |
 | 3. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 181&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 4. [springmin/rattle](https://github.com/springmin/rattle) | 176&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 5. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 120&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
+| 5. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 124&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
 | 6. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 7&nbsp;stars |
-| 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 8. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 80&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
+| 7. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 83&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
+| 8. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 9. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 66&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
 | 10. [0xSufi/rattle](https://github.com/0xSufi/rattle) | 48&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 
