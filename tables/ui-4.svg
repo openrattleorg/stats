@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="666" viewBox="0 0 800 666" role="img"><title>Front end and UI: every feature on every platform, Form fields</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="666"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="696" viewBox="0 0 800 696" role="img"><title>Front end and UI: every feature on every platform, Form fields</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="696"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="48"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="176" y="19">Shared</text>
@@ -13,259 +13,345 @@
 <text class="t b" x="6" y="67">Controlled form</text>
 <text class="t b" x="6" y="85">inputs and validation</text>
 <circle class="yes" cx="181" cy="62" r="5"/>
-<text class="t" x="191" y="67">Done</text>
+<text class="t" x="191" y="67">2/2</text>
+<text class="s" x="176" y="84">checkpoints</text>
 <circle class="yes" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">Done</text>
+<text class="t" x="281" y="67">3/3</text>
+<text class="s" x="266" y="84">checkpoints</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
-<text class="t" x="371" y="67">2 of 3</text>
-<text class="s" x="356" y="84">steps</text>
-<circle class="plan" cx="451" cy="62" r="5"/>
-<text class="t" x="461" y="67">Roadmap</text>
-<circle class="plan" cx="541" cy="62" r="5"/>
-<text class="t" x="551" y="67">Roadmap</text>
-<circle class="plan" cx="631" cy="62" r="5"/>
-<text class="t" x="641" y="67">Roadmap</text>
-<circle class="plan" cx="721" cy="62" r="5"/>
-<text class="t" x="731" y="67">Roadmap</text>
+<text class="t" x="371" y="67">2/3</text>
+<text class="s" x="356" y="84">checkpoints</text>
+<circle class="dev" cx="451" cy="62" r="5"/>
+<text class="t" x="461" y="67">1/3</text>
+<text class="s" x="446" y="84">checkpoints</text>
+<circle class="dev" cx="541" cy="62" r="5"/>
+<text class="t" x="551" y="67">1/3</text>
+<text class="s" x="536" y="84">checkpoints</text>
+<circle class="dev" cx="631" cy="62" r="5"/>
+<text class="t" x="641" y="67">1/3</text>
+<text class="s" x="626" y="84">checkpoints</text>
+<circle class="dev" cx="721" cy="62" r="5"/>
+<text class="t" x="731" y="67">1/3</text>
+<text class="s" x="716" y="84">checkpoints</text>
 <path class="l" d="M0 95.5H800"/>
 <rect class="odd" y="96" width="800" height="45"/>
 <text class="t b" x="6" y="115">Text box</text>
 <circle class="yes" cx="181" cy="110" r="5"/>
-<text class="t" x="191" y="115">Done</text>
+<text class="t" x="191" y="115">2/2</text>
+<text class="s" x="176" y="132">checkpoints</text>
 <circle class="yes" cx="271" cy="110" r="5"/>
-<text class="t" x="281" y="115">Done</text>
+<text class="t" x="281" y="115">3/3</text>
+<text class="s" x="266" y="132">checkpoints</text>
 <circle class="dev" cx="361" cy="110" r="5"/>
-<text class="t" x="371" y="115">2 of 3</text>
-<text class="s" x="356" y="132">steps</text>
-<circle class="plan" cx="451" cy="110" r="5"/>
-<text class="t" x="461" y="115">Roadmap</text>
-<circle class="plan" cx="541" cy="110" r="5"/>
-<text class="t" x="551" y="115">Roadmap</text>
-<circle class="plan" cx="631" cy="110" r="5"/>
-<text class="t" x="641" y="115">Roadmap</text>
-<circle class="plan" cx="721" cy="110" r="5"/>
-<text class="t" x="731" y="115">Roadmap</text>
+<text class="t" x="371" y="115">2/3</text>
+<text class="s" x="356" y="132">checkpoints</text>
+<circle class="dev" cx="451" cy="110" r="5"/>
+<text class="t" x="461" y="115">1/3</text>
+<text class="s" x="446" y="132">checkpoints</text>
+<circle class="dev" cx="541" cy="110" r="5"/>
+<text class="t" x="551" y="115">1/3</text>
+<text class="s" x="536" y="132">checkpoints</text>
+<circle class="dev" cx="631" cy="110" r="5"/>
+<text class="t" x="641" y="115">1/3</text>
+<text class="s" x="626" y="132">checkpoints</text>
+<circle class="dev" cx="721" cy="110" r="5"/>
+<text class="t" x="731" y="115">1/3</text>
+<text class="s" x="716" y="132">checkpoints</text>
 <path class="l" d="M0 140.5H800"/>
 <text class="t b" x="6" y="160">Text area (several</text>
 <text class="t b" x="6" y="178">lines)</text>
 <circle class="yes" cx="181" cy="155" r="5"/>
-<text class="t" x="191" y="160">Done</text>
+<text class="t" x="191" y="160">2/2</text>
+<text class="s" x="176" y="177">checkpoints</text>
 <circle class="yes" cx="271" cy="155" r="5"/>
-<text class="t" x="281" y="160">Done</text>
+<text class="t" x="281" y="160">3/3</text>
+<text class="s" x="266" y="177">checkpoints</text>
 <circle class="dev" cx="361" cy="155" r="5"/>
-<text class="t" x="371" y="160">2 of 3</text>
-<text class="s" x="356" y="177">steps</text>
-<circle class="plan" cx="451" cy="155" r="5"/>
-<text class="t" x="461" y="160">Roadmap</text>
-<circle class="plan" cx="541" cy="155" r="5"/>
-<text class="t" x="551" y="160">Roadmap</text>
-<circle class="plan" cx="631" cy="155" r="5"/>
-<text class="t" x="641" y="160">Roadmap</text>
-<circle class="plan" cx="721" cy="155" r="5"/>
-<text class="t" x="731" y="160">Roadmap</text>
+<text class="t" x="371" y="160">2/3</text>
+<text class="s" x="356" y="177">checkpoints</text>
+<circle class="dev" cx="451" cy="155" r="5"/>
+<text class="t" x="461" y="160">1/3</text>
+<text class="s" x="446" y="177">checkpoints</text>
+<circle class="dev" cx="541" cy="155" r="5"/>
+<text class="t" x="551" y="160">1/3</text>
+<text class="s" x="536" y="177">checkpoints</text>
+<circle class="dev" cx="631" cy="155" r="5"/>
+<text class="t" x="641" y="160">1/3</text>
+<text class="s" x="626" y="177">checkpoints</text>
+<circle class="dev" cx="721" cy="155" r="5"/>
+<text class="t" x="731" y="160">1/3</text>
+<text class="s" x="716" y="177">checkpoints</text>
 <path class="l" d="M0 188.5H800"/>
 <rect class="odd" y="189" width="800" height="45"/>
 <text class="t b" x="6" y="208">Checkbox</text>
 <circle class="yes" cx="181" cy="203" r="5"/>
-<text class="t" x="191" y="208">Done</text>
+<text class="t" x="191" y="208">2/2</text>
+<text class="s" x="176" y="225">checkpoints</text>
 <circle class="yes" cx="271" cy="203" r="5"/>
-<text class="t" x="281" y="208">Done</text>
+<text class="t" x="281" y="208">3/3</text>
+<text class="s" x="266" y="225">checkpoints</text>
 <circle class="dev" cx="361" cy="203" r="5"/>
-<text class="t" x="371" y="208">2 of 3</text>
-<text class="s" x="356" y="225">steps</text>
-<circle class="plan" cx="451" cy="203" r="5"/>
-<text class="t" x="461" y="208">Roadmap</text>
-<circle class="plan" cx="541" cy="203" r="5"/>
-<text class="t" x="551" y="208">Roadmap</text>
-<circle class="plan" cx="631" cy="203" r="5"/>
-<text class="t" x="641" y="208">Roadmap</text>
-<circle class="plan" cx="721" cy="203" r="5"/>
-<text class="t" x="731" y="208">Roadmap</text>
+<text class="t" x="371" y="208">2/3</text>
+<text class="s" x="356" y="225">checkpoints</text>
+<circle class="dev" cx="451" cy="203" r="5"/>
+<text class="t" x="461" y="208">1/3</text>
+<text class="s" x="446" y="225">checkpoints</text>
+<circle class="dev" cx="541" cy="203" r="5"/>
+<text class="t" x="551" y="208">1/3</text>
+<text class="s" x="536" y="225">checkpoints</text>
+<circle class="dev" cx="631" cy="203" r="5"/>
+<text class="t" x="641" y="208">1/3</text>
+<text class="s" x="626" y="225">checkpoints</text>
+<circle class="dev" cx="721" cy="203" r="5"/>
+<text class="t" x="731" y="208">1/3</text>
+<text class="s" x="716" y="225">checkpoints</text>
 <path class="l" d="M0 233.5H800"/>
 <text class="t b" x="6" y="253">Radio buttons</text>
 <circle class="yes" cx="181" cy="248" r="5"/>
-<text class="t" x="191" y="253">Done</text>
+<text class="t" x="191" y="253">2/2</text>
+<text class="s" x="176" y="270">checkpoints</text>
 <circle class="yes" cx="271" cy="248" r="5"/>
-<text class="t" x="281" y="253">Done</text>
+<text class="t" x="281" y="253">3/3</text>
+<text class="s" x="266" y="270">checkpoints</text>
 <circle class="dev" cx="361" cy="248" r="5"/>
-<text class="t" x="371" y="253">2 of 3</text>
-<text class="s" x="356" y="270">steps</text>
-<circle class="plan" cx="451" cy="248" r="5"/>
-<text class="t" x="461" y="253">Roadmap</text>
-<circle class="plan" cx="541" cy="248" r="5"/>
-<text class="t" x="551" y="253">Roadmap</text>
-<circle class="plan" cx="631" cy="248" r="5"/>
-<text class="t" x="641" y="253">Roadmap</text>
-<circle class="plan" cx="721" cy="248" r="5"/>
-<text class="t" x="731" y="253">Roadmap</text>
+<text class="t" x="371" y="253">2/3</text>
+<text class="s" x="356" y="270">checkpoints</text>
+<circle class="dev" cx="451" cy="248" r="5"/>
+<text class="t" x="461" y="253">1/3</text>
+<text class="s" x="446" y="270">checkpoints</text>
+<circle class="dev" cx="541" cy="248" r="5"/>
+<text class="t" x="551" y="253">1/3</text>
+<text class="s" x="536" y="270">checkpoints</text>
+<circle class="dev" cx="631" cy="248" r="5"/>
+<text class="t" x="641" y="253">1/3</text>
+<text class="s" x="626" y="270">checkpoints</text>
+<circle class="dev" cx="721" cy="248" r="5"/>
+<text class="t" x="731" y="253">1/3</text>
+<text class="s" x="716" y="270">checkpoints</text>
 <path class="l" d="M0 278.5H800"/>
 <rect class="odd" y="279" width="800" height="48"/>
 <text class="t b" x="6" y="298">Drop-down list (the</text>
 <text class="t b" x="6" y="316">platform's own)</text>
 <circle class="yes" cx="181" cy="293" r="5"/>
-<text class="t" x="191" y="298">Done</text>
+<text class="t" x="191" y="298">2/2</text>
+<text class="s" x="176" y="315">checkpoints</text>
 <circle class="yes" cx="271" cy="293" r="5"/>
-<text class="t" x="281" y="298">Done</text>
+<text class="t" x="281" y="298">3/3</text>
+<text class="s" x="266" y="315">checkpoints</text>
 <circle class="dev" cx="361" cy="293" r="5"/>
-<text class="t" x="371" y="298">2 of 3</text>
-<text class="s" x="356" y="315">steps</text>
-<circle class="plan" cx="451" cy="293" r="5"/>
-<text class="t" x="461" y="298">Roadmap</text>
-<circle class="plan" cx="541" cy="293" r="5"/>
-<text class="t" x="551" y="298">Roadmap</text>
-<circle class="plan" cx="631" cy="293" r="5"/>
-<text class="t" x="641" y="298">Roadmap</text>
-<circle class="plan" cx="721" cy="293" r="5"/>
-<text class="t" x="731" y="298">Roadmap</text>
+<text class="t" x="371" y="298">2/3</text>
+<text class="s" x="356" y="315">checkpoints</text>
+<circle class="dev" cx="451" cy="293" r="5"/>
+<text class="t" x="461" y="298">1/3</text>
+<text class="s" x="446" y="315">checkpoints</text>
+<circle class="dev" cx="541" cy="293" r="5"/>
+<text class="t" x="551" y="298">1/3</text>
+<text class="s" x="536" y="315">checkpoints</text>
+<circle class="dev" cx="631" cy="293" r="5"/>
+<text class="t" x="641" y="298">1/3</text>
+<text class="s" x="626" y="315">checkpoints</text>
+<circle class="dev" cx="721" cy="293" r="5"/>
+<text class="t" x="731" y="298">1/3</text>
+<text class="s" x="716" y="315">checkpoints</text>
 <path class="l" d="M0 326.5H800"/>
 <text class="t b" x="6" y="346">An accessible select</text>
 <circle class="yes" cx="181" cy="341" r="5"/>
-<text class="t" x="191" y="346">Done</text>
+<text class="t" x="191" y="346">2/2</text>
+<text class="s" x="176" y="363">checkpoints</text>
 <circle class="dev" cx="271" cy="341" r="5"/>
-<text class="t" x="281" y="346">2 of 3</text>
-<text class="s" x="266" y="363">steps</text>
+<text class="t" x="281" y="346">2/3</text>
+<text class="s" x="266" y="363">checkpoints</text>
 <circle class="dev" cx="361" cy="341" r="5"/>
-<text class="t" x="371" y="346">2 of 3</text>
-<text class="s" x="356" y="363">steps</text>
-<circle class="plan" cx="451" cy="341" r="5"/>
-<text class="t" x="461" y="346">Roadmap</text>
-<circle class="plan" cx="541" cy="341" r="5"/>
-<text class="t" x="551" y="346">Roadmap</text>
-<circle class="plan" cx="631" cy="341" r="5"/>
-<text class="t" x="641" y="346">Roadmap</text>
-<circle class="plan" cx="721" cy="341" r="5"/>
-<text class="t" x="731" y="346">Roadmap</text>
+<text class="t" x="371" y="346">2/3</text>
+<text class="s" x="356" y="363">checkpoints</text>
+<circle class="dev" cx="451" cy="341" r="5"/>
+<text class="t" x="461" y="346">1/3</text>
+<text class="s" x="446" y="363">checkpoints</text>
+<circle class="dev" cx="541" cy="341" r="5"/>
+<text class="t" x="551" y="346">1/3</text>
+<text class="s" x="536" y="363">checkpoints</text>
+<circle class="dev" cx="631" cy="341" r="5"/>
+<text class="t" x="641" y="346">1/3</text>
+<text class="s" x="626" y="363">checkpoints</text>
+<circle class="dev" cx="721" cy="341" r="5"/>
+<text class="t" x="731" y="346">1/3</text>
+<text class="s" x="716" y="363">checkpoints</text>
 <path class="l" d="M0 371.5H800"/>
 <rect class="odd" y="372" width="800" height="45"/>
 <text class="t b" x="6" y="391">An accessible switch</text>
 <circle class="yes" cx="181" cy="386" r="5"/>
-<text class="t" x="191" y="391">Done</text>
+<text class="t" x="191" y="391">2/2</text>
+<text class="s" x="176" y="408">checkpoints</text>
 <circle class="dev" cx="271" cy="386" r="5"/>
-<text class="t" x="281" y="391">2 of 3</text>
-<text class="s" x="266" y="408">steps</text>
+<text class="t" x="281" y="391">2/3</text>
+<text class="s" x="266" y="408">checkpoints</text>
 <circle class="dev" cx="361" cy="386" r="5"/>
-<text class="t" x="371" y="391">2 of 3</text>
-<text class="s" x="356" y="408">steps</text>
-<circle class="plan" cx="451" cy="386" r="5"/>
-<text class="t" x="461" y="391">Roadmap</text>
-<circle class="plan" cx="541" cy="386" r="5"/>
-<text class="t" x="551" y="391">Roadmap</text>
-<circle class="plan" cx="631" cy="386" r="5"/>
-<text class="t" x="641" y="391">Roadmap</text>
-<circle class="plan" cx="721" cy="386" r="5"/>
-<text class="t" x="731" y="391">Roadmap</text>
+<text class="t" x="371" y="391">2/3</text>
+<text class="s" x="356" y="408">checkpoints</text>
+<circle class="dev" cx="451" cy="386" r="5"/>
+<text class="t" x="461" y="391">1/3</text>
+<text class="s" x="446" y="408">checkpoints</text>
+<circle class="dev" cx="541" cy="386" r="5"/>
+<text class="t" x="551" y="391">1/3</text>
+<text class="s" x="536" y="408">checkpoints</text>
+<circle class="dev" cx="631" cy="386" r="5"/>
+<text class="t" x="641" y="391">1/3</text>
+<text class="s" x="626" y="408">checkpoints</text>
+<circle class="dev" cx="721" cy="386" r="5"/>
+<text class="t" x="731" y="391">1/3</text>
+<text class="s" x="716" y="408">checkpoints</text>
 <path class="l" d="M0 416.5H800"/>
 <text class="t b" x="6" y="436">An accessible slider</text>
 <circle class="yes" cx="181" cy="431" r="5"/>
-<text class="t" x="191" y="436">Done</text>
+<text class="t" x="191" y="436">2/2</text>
+<text class="s" x="176" y="453">checkpoints</text>
 <circle class="dev" cx="271" cy="431" r="5"/>
-<text class="t" x="281" y="436">2 of 3</text>
-<text class="s" x="266" y="453">steps</text>
+<text class="t" x="281" y="436">2/3</text>
+<text class="s" x="266" y="453">checkpoints</text>
 <circle class="dev" cx="361" cy="431" r="5"/>
-<text class="t" x="371" y="436">2 of 3</text>
-<text class="s" x="356" y="453">steps</text>
-<circle class="plan" cx="451" cy="431" r="5"/>
-<text class="t" x="461" y="436">Roadmap</text>
-<circle class="plan" cx="541" cy="431" r="5"/>
-<text class="t" x="551" y="436">Roadmap</text>
-<circle class="plan" cx="631" cy="431" r="5"/>
-<text class="t" x="641" y="436">Roadmap</text>
-<circle class="plan" cx="721" cy="431" r="5"/>
-<text class="t" x="731" y="436">Roadmap</text>
+<text class="t" x="371" y="436">2/3</text>
+<text class="s" x="356" y="453">checkpoints</text>
+<circle class="dev" cx="451" cy="431" r="5"/>
+<text class="t" x="461" y="436">1/3</text>
+<text class="s" x="446" y="453">checkpoints</text>
+<circle class="dev" cx="541" cy="431" r="5"/>
+<text class="t" x="551" y="436">1/3</text>
+<text class="s" x="536" y="453">checkpoints</text>
+<circle class="dev" cx="631" cy="431" r="5"/>
+<text class="t" x="641" y="436">1/3</text>
+<text class="s" x="626" y="453">checkpoints</text>
+<circle class="dev" cx="721" cy="431" r="5"/>
+<text class="t" x="731" y="436">1/3</text>
+<text class="s" x="716" y="453">checkpoints</text>
 <path class="l" d="M0 461.5H800"/>
 <rect class="odd" y="462" width="800" height="48"/>
 <text class="t b" x="6" y="481">Drop-down with</text>
 <text class="t b" x="6" y="499">search (combobox)</text>
-<circle class="plan" cx="181" cy="476" r="5"/>
-<text class="t" x="191" y="481">Roadmap</text>
-<circle class="plan" cx="271" cy="476" r="5"/>
-<text class="t" x="281" y="481">Roadmap</text>
-<circle class="plan" cx="361" cy="476" r="5"/>
-<text class="t" x="371" y="481">Roadmap</text>
-<circle class="plan" cx="451" cy="476" r="5"/>
-<text class="t" x="461" y="481">Roadmap</text>
-<circle class="plan" cx="541" cy="476" r="5"/>
-<text class="t" x="551" y="481">Roadmap</text>
-<circle class="plan" cx="631" cy="476" r="5"/>
-<text class="t" x="641" y="481">Roadmap</text>
-<circle class="plan" cx="721" cy="476" r="5"/>
-<text class="t" x="731" y="481">Roadmap</text>
+<circle class="dev" cx="181" cy="476" r="5"/>
+<text class="t" x="191" y="481">0/2</text>
+<text class="s" x="176" y="498">checkpoints</text>
+<circle class="dev" cx="271" cy="476" r="5"/>
+<text class="t" x="281" y="481">0/3</text>
+<text class="s" x="266" y="498">checkpoints</text>
+<circle class="dev" cx="361" cy="476" r="5"/>
+<text class="t" x="371" y="481">0/3</text>
+<text class="s" x="356" y="498">checkpoints</text>
+<circle class="dev" cx="451" cy="476" r="5"/>
+<text class="t" x="461" y="481">0/3</text>
+<text class="s" x="446" y="498">checkpoints</text>
+<circle class="dev" cx="541" cy="476" r="5"/>
+<text class="t" x="551" y="481">0/3</text>
+<text class="s" x="536" y="498">checkpoints</text>
+<circle class="dev" cx="631" cy="476" r="5"/>
+<text class="t" x="641" y="481">0/3</text>
+<text class="s" x="626" y="498">checkpoints</text>
+<circle class="dev" cx="721" cy="476" r="5"/>
+<text class="t" x="731" y="481">0/3</text>
+<text class="s" x="716" y="498">checkpoints</text>
 <path class="l" d="M0 509.5H800"/>
 <text class="t b" x="6" y="529">Number field with</text>
 <text class="t b" x="6" y="547">step buttons</text>
-<circle class="plan" cx="181" cy="524" r="5"/>
-<text class="t" x="191" y="529">Roadmap</text>
-<circle class="plan" cx="271" cy="524" r="5"/>
-<text class="t" x="281" y="529">Roadmap</text>
-<circle class="plan" cx="361" cy="524" r="5"/>
-<text class="t" x="371" y="529">Roadmap</text>
-<circle class="plan" cx="451" cy="524" r="5"/>
-<text class="t" x="461" y="529">Roadmap</text>
-<circle class="plan" cx="541" cy="524" r="5"/>
-<text class="t" x="551" y="529">Roadmap</text>
-<circle class="plan" cx="631" cy="524" r="5"/>
-<text class="t" x="641" y="529">Roadmap</text>
-<circle class="plan" cx="721" cy="524" r="5"/>
-<text class="t" x="731" y="529">Roadmap</text>
+<circle class="dev" cx="181" cy="524" r="5"/>
+<text class="t" x="191" y="529">0/2</text>
+<text class="s" x="176" y="546">checkpoints</text>
+<circle class="dev" cx="271" cy="524" r="5"/>
+<text class="t" x="281" y="529">0/3</text>
+<text class="s" x="266" y="546">checkpoints</text>
+<circle class="dev" cx="361" cy="524" r="5"/>
+<text class="t" x="371" y="529">0/3</text>
+<text class="s" x="356" y="546">checkpoints</text>
+<circle class="dev" cx="451" cy="524" r="5"/>
+<text class="t" x="461" y="529">0/3</text>
+<text class="s" x="446" y="546">checkpoints</text>
+<circle class="dev" cx="541" cy="524" r="5"/>
+<text class="t" x="551" y="529">0/3</text>
+<text class="s" x="536" y="546">checkpoints</text>
+<circle class="dev" cx="631" cy="524" r="5"/>
+<text class="t" x="641" y="529">0/3</text>
+<text class="s" x="626" y="546">checkpoints</text>
+<circle class="dev" cx="721" cy="524" r="5"/>
+<text class="t" x="731" y="529">0/3</text>
+<text class="s" x="716" y="546">checkpoints</text>
 <path class="l" d="M0 557.5H800"/>
 <rect class="odd" y="558" width="800" height="48"/>
 <text class="t b" x="6" y="577">Date picker and</text>
 <text class="t b" x="6" y="595">calendar</text>
-<circle class="plan" cx="181" cy="572" r="5"/>
-<text class="t" x="191" y="577">Roadmap</text>
-<circle class="plan" cx="271" cy="572" r="5"/>
-<text class="t" x="281" y="577">Roadmap</text>
-<circle class="plan" cx="361" cy="572" r="5"/>
-<text class="t" x="371" y="577">Roadmap</text>
-<circle class="plan" cx="451" cy="572" r="5"/>
-<text class="t" x="461" y="577">Roadmap</text>
-<circle class="plan" cx="541" cy="572" r="5"/>
-<text class="t" x="551" y="577">Roadmap</text>
-<circle class="plan" cx="631" cy="572" r="5"/>
-<text class="t" x="641" y="577">Roadmap</text>
-<circle class="plan" cx="721" cy="572" r="5"/>
-<text class="t" x="731" y="577">Roadmap</text>
+<circle class="dev" cx="181" cy="572" r="5"/>
+<text class="t" x="191" y="577">0/2</text>
+<text class="s" x="176" y="594">checkpoints</text>
+<circle class="dev" cx="271" cy="572" r="5"/>
+<text class="t" x="281" y="577">0/3</text>
+<text class="s" x="266" y="594">checkpoints</text>
+<circle class="dev" cx="361" cy="572" r="5"/>
+<text class="t" x="371" y="577">0/3</text>
+<text class="s" x="356" y="594">checkpoints</text>
+<circle class="dev" cx="451" cy="572" r="5"/>
+<text class="t" x="461" y="577">0/3</text>
+<text class="s" x="446" y="594">checkpoints</text>
+<circle class="dev" cx="541" cy="572" r="5"/>
+<text class="t" x="551" y="577">0/3</text>
+<text class="s" x="536" y="594">checkpoints</text>
+<circle class="dev" cx="631" cy="572" r="5"/>
+<text class="t" x="641" y="577">0/3</text>
+<text class="s" x="626" y="594">checkpoints</text>
+<circle class="dev" cx="721" cy="572" r="5"/>
+<text class="t" x="731" y="577">0/3</text>
+<text class="s" x="716" y="594">checkpoints</text>
 <path class="l" d="M0 605.5H800"/>
 <text class="t b" x="6" y="625">Colour picker</text>
-<circle class="plan" cx="181" cy="620" r="5"/>
-<text class="t" x="191" y="625">Roadmap</text>
-<circle class="plan" cx="271" cy="620" r="5"/>
-<text class="t" x="281" y="625">Roadmap</text>
-<circle class="plan" cx="361" cy="620" r="5"/>
-<text class="t" x="371" y="625">Roadmap</text>
-<circle class="plan" cx="451" cy="620" r="5"/>
-<text class="t" x="461" y="625">Roadmap</text>
-<circle class="plan" cx="541" cy="620" r="5"/>
-<text class="t" x="551" y="625">Roadmap</text>
-<circle class="plan" cx="631" cy="620" r="5"/>
-<text class="t" x="641" y="625">Roadmap</text>
-<circle class="plan" cx="721" cy="620" r="5"/>
-<text class="t" x="731" y="625">Roadmap</text>
-<path class="l" d="M0 635.5H800"/>
-<rect class="odd" y="636" width="800" height="30"/>
-<text class="t b" x="6" y="655">Rich text editor</text>
-<circle class="plan" cx="181" cy="650" r="5"/>
-<text class="t" x="191" y="655">Roadmap</text>
-<circle class="plan" cx="271" cy="650" r="5"/>
-<text class="t" x="281" y="655">Roadmap</text>
-<circle class="plan" cx="361" cy="650" r="5"/>
-<text class="t" x="371" y="655">Roadmap</text>
-<circle class="plan" cx="451" cy="650" r="5"/>
-<text class="t" x="461" y="655">Roadmap</text>
-<circle class="plan" cx="541" cy="650" r="5"/>
-<text class="t" x="551" y="655">Roadmap</text>
-<circle class="plan" cx="631" cy="650" r="5"/>
-<text class="t" x="641" y="655">Roadmap</text>
-<circle class="plan" cx="721" cy="650" r="5"/>
-<text class="t" x="731" y="655">Roadmap</text>
-<path class="l" d="M0 665.5H800"/>
-<path class="l" d="M0.5 0V666"/>
-<path class="l" d="M170 0V666"/>
-<path class="l" d="M260 0V666"/>
-<path class="l" d="M350 0V666"/>
-<path class="l" d="M440 0V666"/>
-<path class="l" d="M530 0V666"/>
-<path class="l" d="M620 0V666"/>
-<path class="l" d="M710 0V666"/>
-<path class="l" d="M799.5 0V666"/>
+<circle class="dev" cx="181" cy="620" r="5"/>
+<text class="t" x="191" y="625">0/2</text>
+<text class="s" x="176" y="642">checkpoints</text>
+<circle class="dev" cx="271" cy="620" r="5"/>
+<text class="t" x="281" y="625">0/3</text>
+<text class="s" x="266" y="642">checkpoints</text>
+<circle class="dev" cx="361" cy="620" r="5"/>
+<text class="t" x="371" y="625">0/3</text>
+<text class="s" x="356" y="642">checkpoints</text>
+<circle class="dev" cx="451" cy="620" r="5"/>
+<text class="t" x="461" y="625">0/3</text>
+<text class="s" x="446" y="642">checkpoints</text>
+<circle class="dev" cx="541" cy="620" r="5"/>
+<text class="t" x="551" y="625">0/3</text>
+<text class="s" x="536" y="642">checkpoints</text>
+<circle class="dev" cx="631" cy="620" r="5"/>
+<text class="t" x="641" y="625">0/3</text>
+<text class="s" x="626" y="642">checkpoints</text>
+<circle class="dev" cx="721" cy="620" r="5"/>
+<text class="t" x="731" y="625">0/3</text>
+<text class="s" x="716" y="642">checkpoints</text>
+<path class="l" d="M0 650.5H800"/>
+<rect class="odd" y="651" width="800" height="45"/>
+<text class="t b" x="6" y="670">Rich text editor</text>
+<circle class="dev" cx="181" cy="665" r="5"/>
+<text class="t" x="191" y="670">0/2</text>
+<text class="s" x="176" y="687">checkpoints</text>
+<circle class="dev" cx="271" cy="665" r="5"/>
+<text class="t" x="281" y="670">0/3</text>
+<text class="s" x="266" y="687">checkpoints</text>
+<circle class="dev" cx="361" cy="665" r="5"/>
+<text class="t" x="371" y="670">0/3</text>
+<text class="s" x="356" y="687">checkpoints</text>
+<circle class="dev" cx="451" cy="665" r="5"/>
+<text class="t" x="461" y="670">0/3</text>
+<text class="s" x="446" y="687">checkpoints</text>
+<circle class="dev" cx="541" cy="665" r="5"/>
+<text class="t" x="551" y="670">0/3</text>
+<text class="s" x="536" y="687">checkpoints</text>
+<circle class="dev" cx="631" cy="665" r="5"/>
+<text class="t" x="641" y="670">0/3</text>
+<text class="s" x="626" y="687">checkpoints</text>
+<circle class="dev" cx="721" cy="665" r="5"/>
+<text class="t" x="731" y="670">0/3</text>
+<text class="s" x="716" y="687">checkpoints</text>
+<path class="l" d="M0 695.5H800"/>
+<path class="l" d="M0.5 0V696"/>
+<path class="l" d="M170 0V696"/>
+<path class="l" d="M260 0V696"/>
+<path class="l" d="M350 0V696"/>
+<path class="l" d="M440 0V696"/>
+<path class="l" d="M530 0V696"/>
+<path class="l" d="M620 0V696"/>
+<path class="l" d="M710 0V696"/>
+<path class="l" d="M799.5 0V696"/>
 </svg>

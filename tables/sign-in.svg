@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="777" viewBox="0 0 800 777" role="img"><title>Sign in, accounts and cloud save</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="777"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="993" viewBox="0 0 800 993" role="img"><title>Sign in, accounts and cloud save</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="993"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="48"/>
 <text class="t b" font-size="12" x="4" y="19">Provider</text>
 <text class="t b" font-size="12" x="111" y="19">Website</text>
@@ -17,333 +17,422 @@
 <text class="t b" font-size="12" x="717.4" y="37">scores</text>
 <path class="l" d="M0 47.5H800"/>
 <text class="t b" font-size="12" x="4" y="67">Google</text>
-<circle class="plan" cx="116" cy="62" r="5"/>
-<text class="t" font-size="12" x="124" y="67">Roadmap</text>
-<circle class="plan" cx="202.6" cy="62" r="5"/>
-<text class="t" font-size="12" x="210.6" y="67">Roadmap</text>
-<circle class="plan" cx="289.2" cy="62" r="5"/>
-<text class="t" font-size="12" x="297.2" y="67">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="84">ID token</text>
-<circle class="plan" cx="375.9" cy="62" r="5"/>
-<text class="t" font-size="12" x="383.9" y="67">Roadmap</text>
-<circle class="plan" cx="462.5" cy="62" r="5"/>
-<text class="t" font-size="12" x="470.5" y="67">Roadmap</text>
-<circle class="plan" cx="549.1" cy="62" r="5"/>
-<text class="t" font-size="12" x="557.1" y="67">Roadmap</text>
-<circle class="plan" cx="635.8" cy="62" r="5"/>
-<text class="t" font-size="12" x="643.8" y="67">Roadmap</text>
-<text class="s" style="font-size:11px" x="630.8" y="84">Drive, Play</text>
-<text class="s" style="font-size:11px" x="630.8" y="99">Games</text>
-<circle class="plan" cx="722.4" cy="62" r="5"/>
-<text class="t" font-size="12" x="730.4" y="67">Roadmap</text>
-<text class="s" style="font-size:11px" x="717.4" y="84">Play Games</text>
-<path class="l" d="M0 107.5H800"/>
-<rect class="odd" y="108" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="127">Apple</text>
-<circle class="plan" cx="116" cy="122" r="5"/>
-<text class="t" font-size="12" x="124" y="127">Roadmap</text>
-<circle class="plan" cx="202.6" cy="122" r="5"/>
-<text class="t" font-size="12" x="210.6" y="127">Roadmap</text>
-<circle class="plan" cx="289.2" cy="122" r="5"/>
-<text class="t" font-size="12" x="297.2" y="127">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="144">ID token</text>
-<circle class="plan" cx="375.9" cy="122" r="5"/>
-<text class="t" font-size="12" x="383.9" y="127">Roadmap</text>
-<text class="s" style="font-size:11px" x="370.9" y="144">first time only</text>
-<circle class="plan" cx="462.5" cy="122" r="5"/>
-<text class="t" font-size="12" x="470.5" y="127">Roadmap</text>
-<circle class="plan" cx="549.1" cy="122" r="5"/>
-<text class="t" font-size="12" x="557.1" y="127">Roadmap</text>
-<circle class="plan" cx="635.8" cy="122" r="5"/>
-<text class="t" font-size="12" x="643.8" y="127">Roadmap</text>
-<text class="s" style="font-size:11px" x="630.8" y="144">iCloud</text>
-<circle class="plan" cx="722.4" cy="122" r="5"/>
-<text class="t" font-size="12" x="730.4" y="127">Roadmap</text>
-<text class="s" style="font-size:11px" x="717.4" y="144">Game Center</text>
-<path class="l" d="M0 152.5H800"/>
-<text class="t b" font-size="12" x="4" y="172">Microsoft</text>
-<circle class="plan" cx="116" cy="167" r="5"/>
-<text class="t" font-size="12" x="124" y="172">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="189">Entra ID</text>
-<circle class="plan" cx="202.6" cy="167" r="5"/>
-<text class="t" font-size="12" x="210.6" y="172">Roadmap</text>
-<circle class="plan" cx="289.2" cy="167" r="5"/>
-<text class="t" font-size="12" x="297.2" y="172">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="189">ID token</text>
-<circle class="plan" cx="375.9" cy="167" r="5"/>
-<text class="t" font-size="12" x="383.9" y="172">Roadmap</text>
-<circle class="plan" cx="462.5" cy="167" r="5"/>
-<text class="t" font-size="12" x="470.5" y="172">Roadmap</text>
-<circle class="plan" cx="549.1" cy="167" r="5"/>
-<text class="t" font-size="12" x="557.1" y="172">Roadmap</text>
-<text class="s" style="font-size:11px" x="544.1" y="189">all sessions</text>
-<circle class="plan" cx="635.8" cy="167" r="5"/>
-<text class="t" font-size="12" x="643.8" y="172">Roadmap</text>
-<text class="s" style="font-size:11px" x="630.8" y="189">OneDrive,</text>
-<text class="s" style="font-size:11px" x="630.8" y="204">Xbox</text>
-<circle class="plan" cx="722.4" cy="167" r="5"/>
-<text class="t" font-size="12" x="730.4" y="172">Roadmap</text>
-<text class="s" style="font-size:11px" x="717.4" y="189">Xbox</text>
-<path class="l" d="M0 212.5H800"/>
-<rect class="odd" y="213" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="232">GitHub</text>
-<circle class="plan" cx="116" cy="227" r="5"/>
-<text class="t" font-size="12" x="124" y="232">Roadmap</text>
-<circle class="plan" cx="202.6" cy="227" r="5"/>
-<text class="t" font-size="12" x="210.6" y="232">Roadmap</text>
-<circle class="plan" cx="289.2" cy="227" r="5"/>
-<text class="t" font-size="12" x="297.2" y="232">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="249">asks its API</text>
-<circle class="plan" cx="375.9" cy="227" r="5"/>
-<text class="t" font-size="12" x="383.9" y="232">Roadmap</text>
-<circle class="plan" cx="462.5" cy="227" r="5"/>
-<text class="t" font-size="12" x="470.5" y="232">Roadmap</text>
-<circle class="plan" cx="549.1" cy="227" r="5"/>
-<text class="t" font-size="12" x="557.1" y="232">Roadmap</text>
-<circle class="na" cx="635.8" cy="227" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="232">n/a</text>
-<circle class="na" cx="722.4" cy="227" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="232">n/a</text>
+<circle class="dev" cx="116" cy="62" r="5"/>
+<text class="t" font-size="12" x="124" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="84">checkpoints</text>
+<circle class="dev" cx="202.6" cy="62" r="5"/>
+<text class="t" font-size="12" x="210.6" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="84">checkpoints</text>
+<circle class="dev" cx="289.2" cy="62" r="5"/>
+<text class="t" font-size="12" x="297.2" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="84">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="99">ID token</text>
+<circle class="dev" cx="375.9" cy="62" r="5"/>
+<text class="t" font-size="12" x="383.9" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="84">checkpoints</text>
+<circle class="dev" cx="462.5" cy="62" r="5"/>
+<text class="t" font-size="12" x="470.5" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="84">checkpoints</text>
+<circle class="dev" cx="549.1" cy="62" r="5"/>
+<text class="t" font-size="12" x="557.1" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="84">checkpoints</text>
+<circle class="dev" cx="635.8" cy="62" r="5"/>
+<text class="t" font-size="12" x="643.8" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="630.8" y="84">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="630.8" y="99">Drive, Play</text>
+<text class="s" style="font-size:11px" x="630.8" y="114">Games</text>
+<circle class="dev" cx="722.4" cy="62" r="5"/>
+<text class="t" font-size="12" x="730.4" y="67">0/2</text>
+<text class="s" style="font-size:11px" x="717.4" y="84">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="717.4" y="99">Play Games</text>
+<path class="l" d="M0 122.5H800"/>
+<rect class="odd" y="123" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="142">Apple</text>
+<circle class="dev" cx="116" cy="137" r="5"/>
+<text class="t" font-size="12" x="124" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="159">checkpoints</text>
+<circle class="dev" cx="202.6" cy="137" r="5"/>
+<text class="t" font-size="12" x="210.6" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="159">checkpoints</text>
+<circle class="dev" cx="289.2" cy="137" r="5"/>
+<text class="t" font-size="12" x="297.2" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="159">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="174">ID token</text>
+<circle class="dev" cx="375.9" cy="137" r="5"/>
+<text class="t" font-size="12" x="383.9" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="159">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="370.9" y="174">first time only</text>
+<circle class="dev" cx="462.5" cy="137" r="5"/>
+<text class="t" font-size="12" x="470.5" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="159">checkpoints</text>
+<circle class="dev" cx="549.1" cy="137" r="5"/>
+<text class="t" font-size="12" x="557.1" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="159">checkpoints</text>
+<circle class="dev" cx="635.8" cy="137" r="5"/>
+<text class="t" font-size="12" x="643.8" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="630.8" y="159">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="630.8" y="174">iCloud</text>
+<circle class="dev" cx="722.4" cy="137" r="5"/>
+<text class="t" font-size="12" x="730.4" y="142">0/2</text>
+<text class="s" style="font-size:11px" x="717.4" y="159">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="717.4" y="174">Game Center</text>
+<path class="l" d="M0 182.5H800"/>
+<text class="t b" font-size="12" x="4" y="202">Microsoft</text>
+<circle class="dev" cx="116" cy="197" r="5"/>
+<text class="t" font-size="12" x="124" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="219">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="234">Entra ID</text>
+<circle class="dev" cx="202.6" cy="197" r="5"/>
+<text class="t" font-size="12" x="210.6" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="219">checkpoints</text>
+<circle class="dev" cx="289.2" cy="197" r="5"/>
+<text class="t" font-size="12" x="297.2" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="219">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="234">ID token</text>
+<circle class="dev" cx="375.9" cy="197" r="5"/>
+<text class="t" font-size="12" x="383.9" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="219">checkpoints</text>
+<circle class="dev" cx="462.5" cy="197" r="5"/>
+<text class="t" font-size="12" x="470.5" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="219">checkpoints</text>
+<circle class="dev" cx="549.1" cy="197" r="5"/>
+<text class="t" font-size="12" x="557.1" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="219">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="544.1" y="234">all sessions</text>
+<circle class="dev" cx="635.8" cy="197" r="5"/>
+<text class="t" font-size="12" x="643.8" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="630.8" y="219">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="630.8" y="234">OneDrive,</text>
+<text class="s" style="font-size:11px" x="630.8" y="249">Xbox</text>
+<circle class="dev" cx="722.4" cy="197" r="5"/>
+<text class="t" font-size="12" x="730.4" y="202">0/2</text>
+<text class="s" style="font-size:11px" x="717.4" y="219">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="717.4" y="234">Xbox</text>
 <path class="l" d="M0 257.5H800"/>
-<text class="t b" font-size="12" x="4" y="277">Facebook</text>
-<circle class="plan" cx="116" cy="272" r="5"/>
-<text class="t" font-size="12" x="124" y="277">Roadmap</text>
-<circle class="plan" cx="202.6" cy="272" r="5"/>
-<text class="t" font-size="12" x="210.6" y="277">Roadmap</text>
-<circle class="plan" cx="289.2" cy="272" r="5"/>
-<text class="t" font-size="12" x="297.2" y="277">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="294">ID token</text>
-<circle class="plan" cx="375.9" cy="272" r="5"/>
-<text class="t" font-size="12" x="383.9" y="277">Roadmap</text>
-<circle class="plan" cx="462.5" cy="272" r="5"/>
-<text class="t" font-size="12" x="470.5" y="277">Roadmap</text>
-<text class="s" style="font-size:11px" x="457.5" y="294">long-lived</text>
-<text class="s" style="font-size:11px" x="457.5" y="309">token</text>
-<circle class="plan" cx="549.1" cy="272" r="5"/>
-<text class="t" font-size="12" x="557.1" y="277">Roadmap</text>
+<rect class="odd" y="258" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="277">GitHub</text>
+<circle class="dev" cx="116" cy="272" r="5"/>
+<text class="t" font-size="12" x="124" y="277">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="294">checkpoints</text>
+<circle class="dev" cx="202.6" cy="272" r="5"/>
+<text class="t" font-size="12" x="210.6" y="277">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="294">checkpoints</text>
+<circle class="dev" cx="289.2" cy="272" r="5"/>
+<text class="t" font-size="12" x="297.2" y="277">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="294">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="309">asks its API</text>
+<circle class="dev" cx="375.9" cy="272" r="5"/>
+<text class="t" font-size="12" x="383.9" y="277">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="294">checkpoints</text>
+<circle class="dev" cx="462.5" cy="272" r="5"/>
+<text class="t" font-size="12" x="470.5" y="277">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="294">checkpoints</text>
+<circle class="dev" cx="549.1" cy="272" r="5"/>
+<text class="t" font-size="12" x="557.1" y="277">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="294">checkpoints</text>
 <circle class="na" cx="635.8" cy="272" r="4.3"/>
 <text class="t" font-size="12" x="643.8" y="277">n/a</text>
 <circle class="na" cx="722.4" cy="272" r="4.3"/>
 <text class="t" font-size="12" x="730.4" y="277">n/a</text>
 <path class="l" d="M0 317.5H800"/>
-<rect class="odd" y="318" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="337">Amazon</text>
-<circle class="plan" cx="116" cy="332" r="5"/>
-<text class="t" font-size="12" x="124" y="337">Roadmap</text>
-<circle class="plan" cx="202.6" cy="332" r="5"/>
-<text class="t" font-size="12" x="210.6" y="337">Roadmap</text>
-<circle class="plan" cx="289.2" cy="332" r="5"/>
-<text class="t" font-size="12" x="297.2" y="337">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="354">asks its API</text>
-<circle class="plan" cx="375.9" cy="332" r="5"/>
-<text class="t" font-size="12" x="383.9" y="337">Roadmap</text>
-<circle class="plan" cx="462.5" cy="332" r="5"/>
-<text class="t" font-size="12" x="470.5" y="337">Roadmap</text>
-<circle class="na" cx="549.1" cy="332" r="4.3"/>
-<text class="t" font-size="12" x="557.1" y="337">n/a</text>
+<text class="t b" font-size="12" x="4" y="337">Facebook</text>
+<circle class="dev" cx="116" cy="332" r="5"/>
+<text class="t" font-size="12" x="124" y="337">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="354">checkpoints</text>
+<circle class="dev" cx="202.6" cy="332" r="5"/>
+<text class="t" font-size="12" x="210.6" y="337">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="354">checkpoints</text>
+<circle class="dev" cx="289.2" cy="332" r="5"/>
+<text class="t" font-size="12" x="297.2" y="337">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="354">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="369">ID token</text>
+<circle class="dev" cx="375.9" cy="332" r="5"/>
+<text class="t" font-size="12" x="383.9" y="337">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="354">checkpoints</text>
+<circle class="dev" cx="462.5" cy="332" r="5"/>
+<text class="t" font-size="12" x="470.5" y="337">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="354">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="457.5" y="369">long-lived</text>
+<text class="s" style="font-size:11px" x="457.5" y="384">token</text>
+<circle class="dev" cx="549.1" cy="332" r="5"/>
+<text class="t" font-size="12" x="557.1" y="337">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="354">checkpoints</text>
 <circle class="na" cx="635.8" cy="332" r="4.3"/>
 <text class="t" font-size="12" x="643.8" y="337">n/a</text>
 <circle class="na" cx="722.4" cy="332" r="4.3"/>
 <text class="t" font-size="12" x="730.4" y="337">n/a</text>
-<path class="l" d="M0 362.5H800"/>
-<text class="t b" font-size="12" x="4" y="382">X</text>
-<circle class="plan" cx="116" cy="377" r="5"/>
-<text class="t" font-size="12" x="124" y="382">Roadmap</text>
-<circle class="plan" cx="202.6" cy="377" r="5"/>
-<text class="t" font-size="12" x="210.6" y="382">Roadmap</text>
-<circle class="plan" cx="289.2" cy="377" r="5"/>
-<text class="t" font-size="12" x="297.2" y="382">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="399">asks its API</text>
-<circle class="plan" cx="375.9" cy="377" r="5"/>
-<text class="t" font-size="12" x="383.9" y="382">Roadmap</text>
-<circle class="plan" cx="462.5" cy="377" r="5"/>
-<text class="t" font-size="12" x="470.5" y="382">Roadmap</text>
-<circle class="plan" cx="549.1" cy="377" r="5"/>
-<text class="t" font-size="12" x="557.1" y="382">Roadmap</text>
-<circle class="na" cx="635.8" cy="377" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="382">n/a</text>
-<circle class="na" cx="722.4" cy="377" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="382">n/a</text>
-<path class="l" d="M0 407.5H800"/>
-<rect class="odd" y="408" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="427">Discord</text>
-<circle class="plan" cx="116" cy="422" r="5"/>
-<text class="t" font-size="12" x="124" y="427">Roadmap</text>
-<circle class="plan" cx="202.6" cy="422" r="5"/>
-<text class="t" font-size="12" x="210.6" y="427">Roadmap</text>
-<circle class="plan" cx="289.2" cy="422" r="5"/>
-<text class="t" font-size="12" x="297.2" y="427">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="444">ID token</text>
-<circle class="plan" cx="375.9" cy="422" r="5"/>
-<text class="t" font-size="12" x="383.9" y="427">Roadmap</text>
-<circle class="plan" cx="462.5" cy="422" r="5"/>
-<text class="t" font-size="12" x="470.5" y="427">Roadmap</text>
-<circle class="plan" cx="549.1" cy="422" r="5"/>
-<text class="t" font-size="12" x="557.1" y="427">Roadmap</text>
-<circle class="na" cx="635.8" cy="422" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="427">n/a</text>
-<circle class="na" cx="722.4" cy="422" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="427">n/a</text>
+<path class="l" d="M0 392.5H800"/>
+<rect class="odd" y="393" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="412">Amazon</text>
+<circle class="dev" cx="116" cy="407" r="5"/>
+<text class="t" font-size="12" x="124" y="412">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="429">checkpoints</text>
+<circle class="dev" cx="202.6" cy="407" r="5"/>
+<text class="t" font-size="12" x="210.6" y="412">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="429">checkpoints</text>
+<circle class="dev" cx="289.2" cy="407" r="5"/>
+<text class="t" font-size="12" x="297.2" y="412">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="429">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="444">asks its API</text>
+<circle class="dev" cx="375.9" cy="407" r="5"/>
+<text class="t" font-size="12" x="383.9" y="412">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="429">checkpoints</text>
+<circle class="dev" cx="462.5" cy="407" r="5"/>
+<text class="t" font-size="12" x="470.5" y="412">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="429">checkpoints</text>
+<circle class="na" cx="549.1" cy="407" r="4.3"/>
+<text class="t" font-size="12" x="557.1" y="412">n/a</text>
+<circle class="na" cx="635.8" cy="407" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="412">n/a</text>
+<circle class="na" cx="722.4" cy="407" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="412">n/a</text>
 <path class="l" d="M0 452.5H800"/>
-<text class="t b" font-size="12" x="4" y="472">LinkedIn</text>
-<circle class="plan" cx="116" cy="467" r="5"/>
-<text class="t" font-size="12" x="124" y="472">Roadmap</text>
-<circle class="plan" cx="202.6" cy="467" r="5"/>
-<text class="t" font-size="12" x="210.6" y="472">Roadmap</text>
-<circle class="plan" cx="289.2" cy="467" r="5"/>
-<text class="t" font-size="12" x="297.2" y="472">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="489">ID token</text>
-<circle class="plan" cx="375.9" cy="467" r="5"/>
-<text class="t" font-size="12" x="383.9" y="472">Roadmap</text>
-<circle class="plan" cx="462.5" cy="467" r="5"/>
-<text class="t" font-size="12" x="470.5" y="472">Roadmap</text>
-<text class="s" style="font-size:11px" x="457.5" y="489">partners only</text>
-<circle class="na" cx="549.1" cy="467" r="4.3"/>
-<text class="t" font-size="12" x="557.1" y="472">n/a</text>
+<text class="t b" font-size="12" x="4" y="472">X</text>
+<circle class="dev" cx="116" cy="467" r="5"/>
+<text class="t" font-size="12" x="124" y="472">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="489">checkpoints</text>
+<circle class="dev" cx="202.6" cy="467" r="5"/>
+<text class="t" font-size="12" x="210.6" y="472">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="489">checkpoints</text>
+<circle class="dev" cx="289.2" cy="467" r="5"/>
+<text class="t" font-size="12" x="297.2" y="472">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="489">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="504">asks its API</text>
+<circle class="dev" cx="375.9" cy="467" r="5"/>
+<text class="t" font-size="12" x="383.9" y="472">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="489">checkpoints</text>
+<circle class="dev" cx="462.5" cy="467" r="5"/>
+<text class="t" font-size="12" x="470.5" y="472">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="489">checkpoints</text>
+<circle class="dev" cx="549.1" cy="467" r="5"/>
+<text class="t" font-size="12" x="557.1" y="472">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="489">checkpoints</text>
 <circle class="na" cx="635.8" cy="467" r="4.3"/>
 <text class="t" font-size="12" x="643.8" y="472">n/a</text>
 <circle class="na" cx="722.4" cy="467" r="4.3"/>
 <text class="t" font-size="12" x="730.4" y="472">n/a</text>
-<path class="l" d="M0 497.5H800"/>
-<rect class="odd" y="498" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="517">GitLab</text>
-<circle class="plan" cx="116" cy="512" r="5"/>
-<text class="t" font-size="12" x="124" y="517">Roadmap</text>
-<circle class="plan" cx="202.6" cy="512" r="5"/>
-<text class="t" font-size="12" x="210.6" y="517">Roadmap</text>
-<circle class="plan" cx="289.2" cy="512" r="5"/>
-<text class="t" font-size="12" x="297.2" y="517">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="534">ID token</text>
-<circle class="plan" cx="375.9" cy="512" r="5"/>
-<text class="t" font-size="12" x="383.9" y="517">Roadmap</text>
-<circle class="plan" cx="462.5" cy="512" r="5"/>
-<text class="t" font-size="12" x="470.5" y="517">Roadmap</text>
-<circle class="plan" cx="549.1" cy="512" r="5"/>
-<text class="t" font-size="12" x="557.1" y="517">Roadmap</text>
-<circle class="na" cx="635.8" cy="512" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="517">n/a</text>
-<circle class="na" cx="722.4" cy="512" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="517">n/a</text>
-<path class="l" d="M0 542.5H800"/>
-<text class="t b" font-size="12" x="4" y="562">Steam</text>
-<circle class="plan" cx="116" cy="557" r="5"/>
-<text class="t" font-size="12" x="124" y="562">Roadmap</text>
-<circle class="plan" cx="202.6" cy="557" r="5"/>
-<text class="t" font-size="12" x="210.6" y="562">Roadmap</text>
-<text class="s" style="font-size:11px" x="197.6" y="579">session ticket</text>
-<circle class="plan" cx="289.2" cy="557" r="5"/>
-<text class="t" font-size="12" x="297.2" y="562">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="579">Steam ID</text>
-<circle class="plan" cx="375.9" cy="557" r="5"/>
-<text class="t" font-size="12" x="383.9" y="562">Roadmap</text>
-<text class="s" style="font-size:11px" x="370.9" y="579">name only</text>
-<circle class="na" cx="462.5" cy="557" r="4.3"/>
-<text class="t" font-size="12" x="470.5" y="562">n/a</text>
-<circle class="na" cx="549.1" cy="557" r="4.3"/>
-<text class="t" font-size="12" x="557.1" y="562">n/a</text>
-<circle class="plan" cx="635.8" cy="557" r="5"/>
-<text class="t" font-size="12" x="643.8" y="562">Roadmap</text>
-<text class="s" style="font-size:11px" x="630.8" y="579">Steam Cloud</text>
-<circle class="plan" cx="722.4" cy="557" r="5"/>
-<text class="t" font-size="12" x="730.4" y="562">Roadmap</text>
-<text class="s" style="font-size:11px" x="717.4" y="579">Steamworks</text>
-<path class="l" d="M0 587.5H800"/>
-<rect class="odd" y="588" width="800" height="48"/>
-<text class="t b" font-size="12" x="4" y="607">Any other</text>
-<text class="t b" font-size="12" x="4" y="625">OpenID provider</text>
-<circle class="plan" cx="116" cy="602" r="5"/>
-<text class="t" font-size="12" x="124" y="607">Roadmap</text>
-<circle class="plan" cx="202.6" cy="602" r="5"/>
-<text class="t" font-size="12" x="210.6" y="607">Roadmap</text>
-<circle class="plan" cx="289.2" cy="602" r="5"/>
-<text class="t" font-size="12" x="297.2" y="607">Roadmap</text>
+<path class="l" d="M0 512.5H800"/>
+<rect class="odd" y="513" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="532">Discord</text>
+<circle class="dev" cx="116" cy="527" r="5"/>
+<text class="t" font-size="12" x="124" y="532">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="549">checkpoints</text>
+<circle class="dev" cx="202.6" cy="527" r="5"/>
+<text class="t" font-size="12" x="210.6" y="532">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="549">checkpoints</text>
+<circle class="dev" cx="289.2" cy="527" r="5"/>
+<text class="t" font-size="12" x="297.2" y="532">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="549">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="564">ID token</text>
+<circle class="dev" cx="375.9" cy="527" r="5"/>
+<text class="t" font-size="12" x="383.9" y="532">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="549">checkpoints</text>
+<circle class="dev" cx="462.5" cy="527" r="5"/>
+<text class="t" font-size="12" x="470.5" y="532">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="549">checkpoints</text>
+<circle class="dev" cx="549.1" cy="527" r="5"/>
+<text class="t" font-size="12" x="557.1" y="532">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="549">checkpoints</text>
+<circle class="na" cx="635.8" cy="527" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="532">n/a</text>
+<circle class="na" cx="722.4" cy="527" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="532">n/a</text>
+<path class="l" d="M0 572.5H800"/>
+<text class="t b" font-size="12" x="4" y="592">LinkedIn</text>
+<circle class="dev" cx="116" cy="587" r="5"/>
+<text class="t" font-size="12" x="124" y="592">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="609">checkpoints</text>
+<circle class="dev" cx="202.6" cy="587" r="5"/>
+<text class="t" font-size="12" x="210.6" y="592">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="609">checkpoints</text>
+<circle class="dev" cx="289.2" cy="587" r="5"/>
+<text class="t" font-size="12" x="297.2" y="592">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="609">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="284.2" y="624">ID token</text>
-<circle class="plan" cx="375.9" cy="602" r="5"/>
-<text class="t" font-size="12" x="383.9" y="607">Roadmap</text>
-<circle class="plan" cx="462.5" cy="602" r="5"/>
-<text class="t" font-size="12" x="470.5" y="607">Roadmap</text>
-<circle class="plan" cx="549.1" cy="602" r="5"/>
-<text class="t" font-size="12" x="557.1" y="607">Roadmap</text>
-<circle class="na" cx="635.8" cy="602" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="607">n/a</text>
-<circle class="na" cx="722.4" cy="602" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="607">n/a</text>
-<path class="l" d="M0 635.5H800"/>
-<text class="t b" font-size="12" x="4" y="655">Email and</text>
-<text class="t b" font-size="12" x="4" y="673">password</text>
-<circle class="yes" cx="116" cy="650" r="5"/>
-<text class="t" font-size="12" x="124" y="655">Done</text>
-<circle class="yes" cx="202.6" cy="650" r="5"/>
-<text class="t" font-size="12" x="210.6" y="655">Done</text>
-<text class="s" style="font-size:11px" x="197.6" y="672">bearer token</text>
-<circle class="yes" cx="289.2" cy="650" r="5"/>
-<text class="t" font-size="12" x="297.2" y="655">Done</text>
-<text class="s" style="font-size:11px" x="284.2" y="672">our own token</text>
-<circle class="na" cx="375.9" cy="650" r="4.3"/>
-<text class="t" font-size="12" x="383.9" y="655">n/a</text>
-<circle class="yes" cx="462.5" cy="650" r="5"/>
-<text class="t" font-size="12" x="470.5" y="655">Done</text>
-<text class="s" style="font-size:11px" x="457.5" y="672">session</text>
-<circle class="yes" cx="549.1" cy="650" r="5"/>
-<text class="t" font-size="12" x="557.1" y="655">Done</text>
-<text class="s" style="font-size:11px" x="544.1" y="672">ends sessions</text>
-<circle class="plan" cx="635.8" cy="650" r="5"/>
-<text class="t" font-size="12" x="643.8" y="655">Roadmap</text>
-<text class="s" style="font-size:11px" x="630.8" y="672">your server</text>
-<circle class="na" cx="722.4" cy="650" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="655">n/a</text>
-<path class="l" d="M0 683.5H800"/>
-<rect class="odd" y="684" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="703">Passkey</text>
-<circle class="plan" cx="116" cy="698" r="5"/>
-<text class="t" font-size="12" x="124" y="703">Roadmap</text>
-<circle class="plan" cx="202.6" cy="698" r="5"/>
-<text class="t" font-size="12" x="210.6" y="703">Roadmap</text>
-<circle class="plan" cx="289.2" cy="698" r="5"/>
-<text class="t" font-size="12" x="297.2" y="703">Roadmap</text>
-<text class="s" style="font-size:11px" x="284.2" y="720">signature</text>
-<circle class="na" cx="375.9" cy="698" r="4.3"/>
-<text class="t" font-size="12" x="383.9" y="703">n/a</text>
-<circle class="plan" cx="462.5" cy="698" r="5"/>
-<text class="t" font-size="12" x="470.5" y="703">Roadmap</text>
-<text class="s" style="font-size:11px" x="457.5" y="720">session</text>
-<circle class="plan" cx="549.1" cy="698" r="5"/>
-<text class="t" font-size="12" x="557.1" y="703">Roadmap</text>
-<text class="s" style="font-size:11px" x="544.1" y="720">ends sessions</text>
-<circle class="na" cx="635.8" cy="698" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="703">n/a</text>
-<circle class="na" cx="722.4" cy="698" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="703">n/a</text>
-<path class="l" d="M0 728.5H800"/>
-<text class="t b" font-size="12" x="4" y="748">Authenticator</text>
-<text class="t b" font-size="12" x="4" y="766">app code</text>
-<circle class="yes" cx="116" cy="743" r="5"/>
-<text class="t" font-size="12" x="124" y="748">Done</text>
-<text class="s" style="font-size:11px" x="111" y="765">second step</text>
-<circle class="yes" cx="202.6" cy="743" r="5"/>
-<text class="t" font-size="12" x="210.6" y="748">Done</text>
-<text class="s" style="font-size:11px" x="197.6" y="765">second step</text>
-<circle class="na" cx="289.2" cy="743" r="4.3"/>
-<text class="t" font-size="12" x="297.2" y="748">n/a</text>
-<circle class="na" cx="375.9" cy="743" r="4.3"/>
-<text class="t" font-size="12" x="383.9" y="748">n/a</text>
-<circle class="na" cx="462.5" cy="743" r="4.3"/>
-<text class="t" font-size="12" x="470.5" y="748">n/a</text>
-<circle class="na" cx="549.1" cy="743" r="4.3"/>
-<text class="t" font-size="12" x="557.1" y="748">n/a</text>
-<circle class="na" cx="635.8" cy="743" r="4.3"/>
-<text class="t" font-size="12" x="643.8" y="748">n/a</text>
-<circle class="na" cx="722.4" cy="743" r="4.3"/>
-<text class="t" font-size="12" x="730.4" y="748">n/a</text>
-<path class="l" d="M0 776.5H800"/>
-<path class="l" d="M0.5 0V777"/>
-<path class="l" d="M107 0V777"/>
-<path class="l" d="M193.625 0V777"/>
-<path class="l" d="M280.25 0V777"/>
-<path class="l" d="M366.875 0V777"/>
-<path class="l" d="M453.5 0V777"/>
-<path class="l" d="M540.125 0V777"/>
-<path class="l" d="M626.75 0V777"/>
-<path class="l" d="M713.375 0V777"/>
-<path class="l" d="M799.5 0V777"/>
+<circle class="dev" cx="375.9" cy="587" r="5"/>
+<text class="t" font-size="12" x="383.9" y="592">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="609">checkpoints</text>
+<circle class="dev" cx="462.5" cy="587" r="5"/>
+<text class="t" font-size="12" x="470.5" y="592">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="609">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="457.5" y="624">partners only</text>
+<circle class="na" cx="549.1" cy="587" r="4.3"/>
+<text class="t" font-size="12" x="557.1" y="592">n/a</text>
+<circle class="na" cx="635.8" cy="587" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="592">n/a</text>
+<circle class="na" cx="722.4" cy="587" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="592">n/a</text>
+<path class="l" d="M0 632.5H800"/>
+<rect class="odd" y="633" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="652">GitLab</text>
+<circle class="dev" cx="116" cy="647" r="5"/>
+<text class="t" font-size="12" x="124" y="652">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="669">checkpoints</text>
+<circle class="dev" cx="202.6" cy="647" r="5"/>
+<text class="t" font-size="12" x="210.6" y="652">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="669">checkpoints</text>
+<circle class="dev" cx="289.2" cy="647" r="5"/>
+<text class="t" font-size="12" x="297.2" y="652">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="669">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="684">ID token</text>
+<circle class="dev" cx="375.9" cy="647" r="5"/>
+<text class="t" font-size="12" x="383.9" y="652">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="669">checkpoints</text>
+<circle class="dev" cx="462.5" cy="647" r="5"/>
+<text class="t" font-size="12" x="470.5" y="652">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="669">checkpoints</text>
+<circle class="dev" cx="549.1" cy="647" r="5"/>
+<text class="t" font-size="12" x="557.1" y="652">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="669">checkpoints</text>
+<circle class="na" cx="635.8" cy="647" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="652">n/a</text>
+<circle class="na" cx="722.4" cy="647" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="652">n/a</text>
+<path class="l" d="M0 692.5H800"/>
+<text class="t b" font-size="12" x="4" y="712">Steam</text>
+<circle class="dev" cx="116" cy="707" r="5"/>
+<text class="t" font-size="12" x="124" y="712">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="729">checkpoints</text>
+<circle class="dev" cx="202.6" cy="707" r="5"/>
+<text class="t" font-size="12" x="210.6" y="712">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="729">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="197.6" y="744">session ticket</text>
+<circle class="dev" cx="289.2" cy="707" r="5"/>
+<text class="t" font-size="12" x="297.2" y="712">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="729">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="744">Steam ID</text>
+<circle class="dev" cx="375.9" cy="707" r="5"/>
+<text class="t" font-size="12" x="383.9" y="712">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="729">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="370.9" y="744">name only</text>
+<circle class="na" cx="462.5" cy="707" r="4.3"/>
+<text class="t" font-size="12" x="470.5" y="712">n/a</text>
+<circle class="na" cx="549.1" cy="707" r="4.3"/>
+<text class="t" font-size="12" x="557.1" y="712">n/a</text>
+<circle class="dev" cx="635.8" cy="707" r="5"/>
+<text class="t" font-size="12" x="643.8" y="712">0/2</text>
+<text class="s" style="font-size:11px" x="630.8" y="729">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="630.8" y="744">Steam Cloud</text>
+<circle class="dev" cx="722.4" cy="707" r="5"/>
+<text class="t" font-size="12" x="730.4" y="712">0/2</text>
+<text class="s" style="font-size:11px" x="717.4" y="729">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="717.4" y="744">Steamworks</text>
+<path class="l" d="M0 752.5H800"/>
+<rect class="odd" y="753" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="772">Any other</text>
+<text class="t b" font-size="12" x="4" y="790">OpenID provider</text>
+<circle class="dev" cx="116" cy="767" r="5"/>
+<text class="t" font-size="12" x="124" y="772">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="789">checkpoints</text>
+<circle class="dev" cx="202.6" cy="767" r="5"/>
+<text class="t" font-size="12" x="210.6" y="772">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="789">checkpoints</text>
+<circle class="dev" cx="289.2" cy="767" r="5"/>
+<text class="t" font-size="12" x="297.2" y="772">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="789">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="804">ID token</text>
+<circle class="dev" cx="375.9" cy="767" r="5"/>
+<text class="t" font-size="12" x="383.9" y="772">0/2</text>
+<text class="s" style="font-size:11px" x="370.9" y="789">checkpoints</text>
+<circle class="dev" cx="462.5" cy="767" r="5"/>
+<text class="t" font-size="12" x="470.5" y="772">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="789">checkpoints</text>
+<circle class="dev" cx="549.1" cy="767" r="5"/>
+<text class="t" font-size="12" x="557.1" y="772">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="789">checkpoints</text>
+<circle class="na" cx="635.8" cy="767" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="772">n/a</text>
+<circle class="na" cx="722.4" cy="767" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="772">n/a</text>
+<path class="l" d="M0 812.5H800"/>
+<text class="t b" font-size="12" x="4" y="832">Email and</text>
+<text class="t b" font-size="12" x="4" y="850">password</text>
+<circle class="yes" cx="116" cy="827" r="5"/>
+<text class="t" font-size="12" x="124" y="832">2/2</text>
+<text class="s" style="font-size:11px" x="111" y="849">checkpoints</text>
+<circle class="yes" cx="202.6" cy="827" r="5"/>
+<text class="t" font-size="12" x="210.6" y="832">2/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="849">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="197.6" y="864">bearer token</text>
+<circle class="yes" cx="289.2" cy="827" r="5"/>
+<text class="t" font-size="12" x="297.2" y="832">2/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="849">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="864">our own token</text>
+<circle class="na" cx="375.9" cy="827" r="4.3"/>
+<text class="t" font-size="12" x="383.9" y="832">n/a</text>
+<circle class="yes" cx="462.5" cy="827" r="5"/>
+<text class="t" font-size="12" x="470.5" y="832">2/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="849">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="457.5" y="864">session</text>
+<circle class="yes" cx="549.1" cy="827" r="5"/>
+<text class="t" font-size="12" x="557.1" y="832">2/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="849">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="544.1" y="864">ends sessions</text>
+<circle class="dev" cx="635.8" cy="827" r="5"/>
+<text class="t" font-size="12" x="643.8" y="832">0/2</text>
+<text class="s" style="font-size:11px" x="630.8" y="849">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="630.8" y="864">your server</text>
+<circle class="na" cx="722.4" cy="827" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="832">n/a</text>
+<path class="l" d="M0 872.5H800"/>
+<rect class="odd" y="873" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="892">Passkey</text>
+<circle class="dev" cx="116" cy="887" r="5"/>
+<text class="t" font-size="12" x="124" y="892">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="909">checkpoints</text>
+<circle class="dev" cx="202.6" cy="887" r="5"/>
+<text class="t" font-size="12" x="210.6" y="892">0/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="909">checkpoints</text>
+<circle class="dev" cx="289.2" cy="887" r="5"/>
+<text class="t" font-size="12" x="297.2" y="892">0/2</text>
+<text class="s" style="font-size:11px" x="284.2" y="909">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="284.2" y="924">signature</text>
+<circle class="na" cx="375.9" cy="887" r="4.3"/>
+<text class="t" font-size="12" x="383.9" y="892">n/a</text>
+<circle class="dev" cx="462.5" cy="887" r="5"/>
+<text class="t" font-size="12" x="470.5" y="892">0/2</text>
+<text class="s" style="font-size:11px" x="457.5" y="909">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="457.5" y="924">session</text>
+<circle class="dev" cx="549.1" cy="887" r="5"/>
+<text class="t" font-size="12" x="557.1" y="892">0/2</text>
+<text class="s" style="font-size:11px" x="544.1" y="909">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="544.1" y="924">ends sessions</text>
+<circle class="na" cx="635.8" cy="887" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="892">n/a</text>
+<circle class="na" cx="722.4" cy="887" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="892">n/a</text>
+<path class="l" d="M0 932.5H800"/>
+<text class="t b" font-size="12" x="4" y="952">Authenticator</text>
+<text class="t b" font-size="12" x="4" y="970">app code</text>
+<circle class="yes" cx="116" cy="947" r="5"/>
+<text class="t" font-size="12" x="124" y="952">2/2</text>
+<text class="s" style="font-size:11px" x="111" y="969">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="984">second step</text>
+<circle class="yes" cx="202.6" cy="947" r="5"/>
+<text class="t" font-size="12" x="210.6" y="952">2/2</text>
+<text class="s" style="font-size:11px" x="197.6" y="969">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="197.6" y="984">second step</text>
+<circle class="na" cx="289.2" cy="947" r="4.3"/>
+<text class="t" font-size="12" x="297.2" y="952">n/a</text>
+<circle class="na" cx="375.9" cy="947" r="4.3"/>
+<text class="t" font-size="12" x="383.9" y="952">n/a</text>
+<circle class="na" cx="462.5" cy="947" r="4.3"/>
+<text class="t" font-size="12" x="470.5" y="952">n/a</text>
+<circle class="na" cx="549.1" cy="947" r="4.3"/>
+<text class="t" font-size="12" x="557.1" y="952">n/a</text>
+<circle class="na" cx="635.8" cy="947" r="4.3"/>
+<text class="t" font-size="12" x="643.8" y="952">n/a</text>
+<circle class="na" cx="722.4" cy="947" r="4.3"/>
+<text class="t" font-size="12" x="730.4" y="952">n/a</text>
+<path class="l" d="M0 992.5H800"/>
+<path class="l" d="M0.5 0V993"/>
+<path class="l" d="M107 0V993"/>
+<path class="l" d="M193.625 0V993"/>
+<path class="l" d="M280.25 0V993"/>
+<path class="l" d="M366.875 0V993"/>
+<path class="l" d="M453.5 0V993"/>
+<path class="l" d="M540.125 0V993"/>
+<path class="l" d="M626.75 0V993"/>
+<path class="l" d="M713.375 0V993"/>
+<path class="l" d="M799.5 0V993"/>
 </svg>

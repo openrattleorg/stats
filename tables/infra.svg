@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="621" viewBox="0 0 800 621" role="img"><title>Infra: run and deploy</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="621"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="780" viewBox="0 0 800 780" role="img"><title>Infra: run and deploy</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="780"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="12" x="111" y="19">Google Cloud</text>
 <text class="t b" font-size="12" x="210" y="19">AWS</text>
@@ -10,256 +10,308 @@
 <path class="l" d="M0 29.5H800"/>
 <text class="t b" font-size="12" x="4" y="49">Run containers</text>
 <circle class="yes" cx="116" cy="44" r="5"/>
-<text class="t" font-size="12" x="124" y="49">Done</text>
-<text class="s" style="font-size:11px" x="111" y="66">Cloud Run</text>
-<circle class="plan" cx="215" cy="44" r="5"/>
-<text class="t" font-size="12" x="223" y="49">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="66">ECS</text>
-<circle class="plan" cx="314" cy="44" r="5"/>
-<text class="t" font-size="12" x="322" y="49">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="66">Container Apps</text>
-<circle class="plan" cx="413" cy="44" r="5"/>
-<text class="t" font-size="12" x="421" y="49">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="66">Container</text>
-<text class="s" style="font-size:11px" x="408" y="81">Instances</text>
-<circle class="plan" cx="512" cy="44" r="5"/>
-<text class="t" font-size="12" x="520" y="49">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="66">Containers</text>
+<text class="t" font-size="12" x="124" y="49">2/2</text>
+<text class="s" style="font-size:11px" x="111" y="66">features · Cloud</text>
+<text class="s" style="font-size:11px" x="111" y="81">Run</text>
+<circle class="dev" cx="215" cy="44" r="5"/>
+<text class="t" font-size="12" x="223" y="49">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="66">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="81">ECS</text>
+<circle class="dev" cx="314" cy="44" r="5"/>
+<text class="t" font-size="12" x="322" y="49">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="66">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="81">Container Apps</text>
+<circle class="dev" cx="413" cy="44" r="5"/>
+<text class="t" font-size="12" x="421" y="49">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="66">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="81">Container</text>
+<text class="s" style="font-size:11px" x="408" y="96">Instances</text>
+<circle class="dev" cx="512" cy="44" r="5"/>
+<text class="t" font-size="12" x="520" y="49">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="66">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="81">Containers</text>
 <circle class="na" cx="611" cy="44" r="4.3"/>
 <text class="t" font-size="12" x="619" y="49">n/a</text>
 <circle class="na" cx="710" cy="44" r="4.3"/>
 <text class="t" font-size="12" x="718" y="49">n/a</text>
-<path class="l" d="M0 89.5H800"/>
-<rect class="odd" y="90" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="109">Kubernetes</text>
-<circle class="dev" cx="116" cy="104" r="5"/>
-<text class="t" font-size="12" x="124" y="109">1 of 2</text>
-<text class="s" style="font-size:11px" x="111" y="126">steps · GKE,</text>
-<text class="s" style="font-size:11px" x="111" y="141">deploy file ready</text>
-<circle class="dev" cx="215" cy="104" r="5"/>
-<text class="t" font-size="12" x="223" y="109">1 of 2</text>
-<text class="s" style="font-size:11px" x="210" y="126">steps · EKS,</text>
-<text class="s" style="font-size:11px" x="210" y="141">deploy file ready</text>
-<circle class="dev" cx="314" cy="104" r="5"/>
-<text class="t" font-size="12" x="322" y="109">1 of 2</text>
-<text class="s" style="font-size:11px" x="309" y="126">steps · AKS,</text>
-<text class="s" style="font-size:11px" x="309" y="141">deploy file ready</text>
-<circle class="dev" cx="413" cy="104" r="5"/>
-<text class="t" font-size="12" x="421" y="109">1 of 2</text>
-<text class="s" style="font-size:11px" x="408" y="126">steps · OKE,</text>
-<text class="s" style="font-size:11px" x="408" y="141">deploy file ready</text>
-<circle class="na" cx="512" cy="104" r="4.3"/>
-<text class="t" font-size="12" x="520" y="109">n/a</text>
-<circle class="na" cx="611" cy="104" r="4.3"/>
-<text class="t" font-size="12" x="619" y="109">n/a</text>
-<circle class="na" cx="710" cy="104" r="4.3"/>
-<text class="t" font-size="12" x="718" y="109">n/a</text>
-<path class="l" d="M0 149.5H800"/>
-<text class="t b" font-size="12" x="4" y="169">Serverless</text>
-<text class="t b" font-size="12" x="4" y="187">functions</text>
-<circle class="plan" cx="116" cy="164" r="5"/>
-<text class="t" font-size="12" x="124" y="169">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="186">Cloud Run</text>
-<text class="s" style="font-size:11px" x="111" y="201">functions</text>
-<circle class="yes" cx="215" cy="164" r="5"/>
-<text class="t" font-size="12" x="223" y="169">Done</text>
-<text class="s" style="font-size:11px" x="210" y="186">Lambda</text>
-<circle class="plan" cx="314" cy="164" r="5"/>
-<text class="t" font-size="12" x="322" y="169">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="186">Azure Functions</text>
-<circle class="plan" cx="413" cy="164" r="5"/>
-<text class="t" font-size="12" x="421" y="169">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="186">OCI Functions</text>
-<circle class="plan" cx="512" cy="164" r="5"/>
-<text class="t" font-size="12" x="520" y="169">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="186">Workers</text>
-<circle class="na" cx="611" cy="164" r="4.3"/>
-<text class="t" font-size="12" x="619" y="169">n/a</text>
-<circle class="na" cx="710" cy="164" r="4.3"/>
-<text class="t" font-size="12" x="718" y="169">n/a</text>
-<path class="l" d="M0 209.5H800"/>
-<rect class="odd" y="210" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="229">Functions</text>
-<text class="t b" font-size="12" x="4" y="247">beside the CDN</text>
-<circle class="plan" cx="116" cy="224" r="5"/>
-<text class="t" font-size="12" x="124" y="229">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="246">Service</text>
-<text class="s" style="font-size:11px" x="111" y="261">Extensions</text>
-<circle class="plan" cx="215" cy="224" r="5"/>
-<text class="t" font-size="12" x="223" y="229">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="246">Lambda@Edge</text>
-<circle class="na" cx="314" cy="224" r="4.3"/>
-<text class="t" font-size="12" x="322" y="229">n/a</text>
-<circle class="na" cx="413" cy="224" r="4.3"/>
-<text class="t" font-size="12" x="421" y="229">n/a</text>
-<circle class="plan" cx="512" cy="224" r="5"/>
-<text class="t" font-size="12" x="520" y="229">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="246">Workers</text>
-<circle class="na" cx="611" cy="224" r="4.3"/>
-<text class="t" font-size="12" x="619" y="229">n/a</text>
-<circle class="na" cx="710" cy="224" r="4.3"/>
-<text class="t" font-size="12" x="718" y="229">n/a</text>
-<path class="l" d="M0 269.5H800"/>
-<text class="t b" font-size="12" x="4" y="289">Scheduled jobs</text>
-<circle class="plan" cx="116" cy="284" r="5"/>
-<text class="t" font-size="12" x="124" y="289">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="306">Cloud Scheduler</text>
-<circle class="plan" cx="215" cy="284" r="5"/>
-<text class="t" font-size="12" x="223" y="289">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="306">EventBridge</text>
-<circle class="plan" cx="314" cy="284" r="5"/>
-<text class="t" font-size="12" x="322" y="289">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="306">Logic Apps</text>
-<circle class="plan" cx="413" cy="284" r="5"/>
-<text class="t" font-size="12" x="421" y="289">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="306">Resource</text>
-<text class="s" style="font-size:11px" x="408" y="321">Scheduler</text>
-<circle class="plan" cx="512" cy="284" r="5"/>
-<text class="t" font-size="12" x="520" y="289">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="306">Cron Triggers</text>
-<circle class="na" cx="611" cy="284" r="4.3"/>
-<text class="t" font-size="12" x="619" y="289">n/a</text>
-<circle class="plan" cx="710" cy="284" r="5"/>
-<text class="t" font-size="12" x="718" y="289">Roadmap</text>
-<text class="s" style="font-size:11px" x="705" y="306">Actions schedule</text>
+<path class="l" d="M0 104.5H800"/>
+<rect class="odd" y="105" width="800" height="75"/>
+<text class="t b" font-size="12" x="4" y="124">Kubernetes</text>
+<circle class="dev" cx="116" cy="119" r="5"/>
+<text class="t" font-size="12" x="124" y="124">1/2</text>
+<text class="s" style="font-size:11px" x="111" y="141">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="156">GKE, deploy file</text>
+<text class="s" style="font-size:11px" x="111" y="171">ready</text>
+<circle class="dev" cx="215" cy="119" r="5"/>
+<text class="t" font-size="12" x="223" y="124">1/2</text>
+<text class="s" style="font-size:11px" x="210" y="141">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="156">EKS, deploy file</text>
+<text class="s" style="font-size:11px" x="210" y="171">ready</text>
+<circle class="dev" cx="314" cy="119" r="5"/>
+<text class="t" font-size="12" x="322" y="124">1/2</text>
+<text class="s" style="font-size:11px" x="309" y="141">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="156">AKS, deploy file</text>
+<text class="s" style="font-size:11px" x="309" y="171">ready</text>
+<circle class="dev" cx="413" cy="119" r="5"/>
+<text class="t" font-size="12" x="421" y="124">1/2</text>
+<text class="s" style="font-size:11px" x="408" y="141">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="156">OKE, deploy file</text>
+<text class="s" style="font-size:11px" x="408" y="171">ready</text>
+<circle class="na" cx="512" cy="119" r="4.3"/>
+<text class="t" font-size="12" x="520" y="124">n/a</text>
+<circle class="na" cx="611" cy="119" r="4.3"/>
+<text class="t" font-size="12" x="619" y="124">n/a</text>
+<circle class="na" cx="710" cy="119" r="4.3"/>
+<text class="t" font-size="12" x="718" y="124">n/a</text>
+<path class="l" d="M0 179.5H800"/>
+<text class="t b" font-size="12" x="4" y="199">Serverless</text>
+<text class="t b" font-size="12" x="4" y="217">functions</text>
+<circle class="dev" cx="116" cy="194" r="5"/>
+<text class="t" font-size="12" x="124" y="199">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="216">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="231">Cloud Run</text>
+<text class="s" style="font-size:11px" x="111" y="246">functions</text>
+<circle class="yes" cx="215" cy="194" r="5"/>
+<text class="t" font-size="12" x="223" y="199">2/2</text>
+<text class="s" style="font-size:11px" x="210" y="216">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="231">Lambda</text>
+<circle class="dev" cx="314" cy="194" r="5"/>
+<text class="t" font-size="12" x="322" y="199">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="216">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="231">Azure Functions</text>
+<circle class="dev" cx="413" cy="194" r="5"/>
+<text class="t" font-size="12" x="421" y="199">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="216">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="231">OCI Functions</text>
+<circle class="dev" cx="512" cy="194" r="5"/>
+<text class="t" font-size="12" x="520" y="199">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="216">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="231">Workers</text>
+<circle class="na" cx="611" cy="194" r="4.3"/>
+<text class="t" font-size="12" x="619" y="199">n/a</text>
+<circle class="na" cx="710" cy="194" r="4.3"/>
+<text class="t" font-size="12" x="718" y="199">n/a</text>
+<path class="l" d="M0 254.5H800"/>
+<rect class="odd" y="255" width="800" height="75"/>
+<text class="t b" font-size="12" x="4" y="274">Functions</text>
+<text class="t b" font-size="12" x="4" y="292">beside the CDN</text>
+<circle class="dev" cx="116" cy="269" r="5"/>
+<text class="t" font-size="12" x="124" y="274">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="291">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="306">Service</text>
+<text class="s" style="font-size:11px" x="111" y="321">Extensions</text>
+<circle class="dev" cx="215" cy="269" r="5"/>
+<text class="t" font-size="12" x="223" y="274">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="291">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="306">Lambda@Edge</text>
+<circle class="na" cx="314" cy="269" r="4.3"/>
+<text class="t" font-size="12" x="322" y="274">n/a</text>
+<circle class="na" cx="413" cy="269" r="4.3"/>
+<text class="t" font-size="12" x="421" y="274">n/a</text>
+<circle class="dev" cx="512" cy="269" r="5"/>
+<text class="t" font-size="12" x="520" y="274">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="291">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="306">Workers</text>
+<circle class="na" cx="611" cy="269" r="4.3"/>
+<text class="t" font-size="12" x="619" y="274">n/a</text>
+<circle class="na" cx="710" cy="269" r="4.3"/>
+<text class="t" font-size="12" x="718" y="274">n/a</text>
 <path class="l" d="M0 329.5H800"/>
-<rect class="odd" y="330" width="800" height="48"/>
-<text class="t b" font-size="12" x="4" y="349">Static site and</text>
-<text class="t b" font-size="12" x="4" y="367">CDN</text>
-<circle class="plan" cx="116" cy="344" r="5"/>
-<text class="t" font-size="12" x="124" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="366">Cloud CDN</text>
-<circle class="plan" cx="215" cy="344" r="5"/>
-<text class="t" font-size="12" x="223" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="366">S3, CloudFront</text>
-<circle class="plan" cx="314" cy="344" r="5"/>
-<text class="t" font-size="12" x="322" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="366">Front Door</text>
-<circle class="plan" cx="413" cy="344" r="5"/>
-<text class="t" font-size="12" x="421" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="366">Object Storage</text>
-<circle class="plan" cx="512" cy="344" r="5"/>
-<text class="t" font-size="12" x="520" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="366">Workers, Pages</text>
-<circle class="plan" cx="611" cy="344" r="5"/>
-<text class="t" font-size="12" x="619" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="606" y="366">B2</text>
-<circle class="plan" cx="710" cy="344" r="5"/>
-<text class="t" font-size="12" x="718" y="349">Roadmap</text>
-<text class="s" style="font-size:11px" x="705" y="366">Pages</text>
-<path class="l" d="M0 377.5H800"/>
-<text class="t b" font-size="12" x="4" y="397">Container</text>
-<text class="t b" font-size="12" x="4" y="415">registry</text>
-<circle class="plan" cx="116" cy="392" r="5"/>
-<text class="t" font-size="12" x="124" y="397">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="414">Artifact Registry</text>
-<circle class="plan" cx="215" cy="392" r="5"/>
-<text class="t" font-size="12" x="223" y="397">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="414">ECR</text>
-<circle class="plan" cx="314" cy="392" r="5"/>
-<text class="t" font-size="12" x="322" y="397">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="414">ACR</text>
-<circle class="plan" cx="413" cy="392" r="5"/>
-<text class="t" font-size="12" x="421" y="397">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="414">OCIR</text>
-<circle class="plan" cx="512" cy="392" r="5"/>
-<text class="t" font-size="12" x="520" y="397">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="414">Containers</text>
-<text class="s" style="font-size:11px" x="507" y="429">registry</text>
-<circle class="na" cx="611" cy="392" r="4.3"/>
-<text class="t" font-size="12" x="619" y="397">n/a</text>
-<circle class="plan" cx="710" cy="392" r="5"/>
-<text class="t" font-size="12" x="718" y="397">Roadmap</text>
-<text class="s" style="font-size:11px" x="705" y="414">ghcr.io</text>
-<path class="l" d="M0 437.5H800"/>
-<rect class="odd" y="438" width="800" height="48"/>
-<text class="t b" font-size="12" x="4" y="457">Logs and</text>
-<text class="t b" font-size="12" x="4" y="475">metrics</text>
-<circle class="plan" cx="116" cy="452" r="5"/>
-<text class="t" font-size="12" x="124" y="457">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="474">Cloud Monitoring</text>
-<circle class="plan" cx="215" cy="452" r="5"/>
-<text class="t" font-size="12" x="223" y="457">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="474">CloudWatch</text>
-<circle class="plan" cx="314" cy="452" r="5"/>
-<text class="t" font-size="12" x="322" y="457">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="474">Azure Monitor</text>
-<circle class="plan" cx="413" cy="452" r="5"/>
-<text class="t" font-size="12" x="421" y="457">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="474">OCI Monitoring</text>
-<circle class="plan" cx="512" cy="452" r="5"/>
-<text class="t" font-size="12" x="520" y="457">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="474">Workers Logs</text>
-<circle class="na" cx="611" cy="452" r="4.3"/>
-<text class="t" font-size="12" x="619" y="457">n/a</text>
-<circle class="na" cx="710" cy="452" r="4.3"/>
-<text class="t" font-size="12" x="718" y="457">n/a</text>
-<path class="l" d="M0 485.5H800"/>
-<text class="t b" font-size="12" x="4" y="505">Build and test</text>
-<text class="t b" font-size="12" x="4" y="523">images in CI</text>
-<circle class="na" cx="116" cy="500" r="4.3"/>
-<text class="t" font-size="12" x="124" y="505">n/a</text>
-<circle class="na" cx="215" cy="500" r="4.3"/>
-<text class="t" font-size="12" x="223" y="505">n/a</text>
-<circle class="na" cx="314" cy="500" r="4.3"/>
-<text class="t" font-size="12" x="322" y="505">n/a</text>
-<circle class="na" cx="413" cy="500" r="4.3"/>
-<text class="t" font-size="12" x="421" y="505">n/a</text>
-<circle class="na" cx="512" cy="500" r="4.3"/>
-<text class="t" font-size="12" x="520" y="505">n/a</text>
-<circle class="na" cx="611" cy="500" r="4.3"/>
-<text class="t" font-size="12" x="619" y="505">n/a</text>
-<circle class="yes" cx="710" cy="500" r="5"/>
-<text class="t" font-size="12" x="718" y="505">Done</text>
-<text class="s" style="font-size:11px" x="705" y="522">Actions, x86-64</text>
-<text class="s" style="font-size:11px" x="705" y="537">and ARM64</text>
-<path class="l" d="M0 545.5H800"/>
-<rect class="odd" y="546" width="800" height="45"/>
-<text class="t b" font-size="12" x="4" y="565">Deploy from CI</text>
-<circle class="plan" cx="116" cy="560" r="5"/>
-<text class="t" font-size="12" x="124" y="565">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="582">from Actions</text>
-<circle class="plan" cx="215" cy="560" r="5"/>
-<text class="t" font-size="12" x="223" y="565">Roadmap</text>
-<text class="s" style="font-size:11px" x="210" y="582">from Actions</text>
-<circle class="plan" cx="314" cy="560" r="5"/>
-<text class="t" font-size="12" x="322" y="565">Roadmap</text>
-<text class="s" style="font-size:11px" x="309" y="582">from Actions</text>
-<circle class="plan" cx="413" cy="560" r="5"/>
-<text class="t" font-size="12" x="421" y="565">Roadmap</text>
-<text class="s" style="font-size:11px" x="408" y="582">from Actions</text>
-<circle class="plan" cx="512" cy="560" r="5"/>
-<text class="t" font-size="12" x="520" y="565">Roadmap</text>
-<text class="s" style="font-size:11px" x="507" y="582">from Actions</text>
-<circle class="na" cx="611" cy="560" r="4.3"/>
-<text class="t" font-size="12" x="619" y="565">n/a</text>
-<circle class="plan" cx="710" cy="560" r="5"/>
-<text class="t" font-size="12" x="718" y="565">Roadmap</text>
-<text class="s" style="font-size:11px" x="705" y="582">the action itself</text>
-<path class="l" d="M0 590.5H800"/>
-<text class="t b" font-size="12" x="4" y="610">Setup as code</text>
-<circle class="plan" cx="116" cy="605" r="5"/>
-<text class="t" font-size="12" x="124" y="610">Roadmap</text>
-<circle class="plan" cx="215" cy="605" r="5"/>
-<text class="t" font-size="12" x="223" y="610">Roadmap</text>
-<circle class="plan" cx="314" cy="605" r="5"/>
-<text class="t" font-size="12" x="322" y="610">Roadmap</text>
-<circle class="plan" cx="413" cy="605" r="5"/>
-<text class="t" font-size="12" x="421" y="610">Roadmap</text>
-<circle class="plan" cx="512" cy="605" r="5"/>
-<text class="t" font-size="12" x="520" y="610">Roadmap</text>
-<circle class="na" cx="611" cy="605" r="4.3"/>
-<text class="t" font-size="12" x="619" y="610">n/a</text>
-<circle class="na" cx="710" cy="605" r="4.3"/>
-<text class="t" font-size="12" x="718" y="610">n/a</text>
-<path class="l" d="M0 620.5H800"/>
-<path class="l" d="M0.5 0V621"/>
-<path class="l" d="M107 0V621"/>
-<path class="l" d="M206 0V621"/>
-<path class="l" d="M305 0V621"/>
-<path class="l" d="M404 0V621"/>
-<path class="l" d="M503 0V621"/>
-<path class="l" d="M602 0V621"/>
-<path class="l" d="M701 0V621"/>
-<path class="l" d="M799.5 0V621"/>
+<text class="t b" font-size="12" x="4" y="349">Scheduled jobs</text>
+<circle class="dev" cx="116" cy="344" r="5"/>
+<text class="t" font-size="12" x="124" y="349">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="366">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="381">Cloud Scheduler</text>
+<circle class="dev" cx="215" cy="344" r="5"/>
+<text class="t" font-size="12" x="223" y="349">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="366">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="381">EventBridge</text>
+<circle class="dev" cx="314" cy="344" r="5"/>
+<text class="t" font-size="12" x="322" y="349">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="366">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="381">Logic Apps</text>
+<circle class="dev" cx="413" cy="344" r="5"/>
+<text class="t" font-size="12" x="421" y="349">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="366">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="381">Resource</text>
+<text class="s" style="font-size:11px" x="408" y="396">Scheduler</text>
+<circle class="dev" cx="512" cy="344" r="5"/>
+<text class="t" font-size="12" x="520" y="349">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="366">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="381">Cron Triggers</text>
+<circle class="na" cx="611" cy="344" r="4.3"/>
+<text class="t" font-size="12" x="619" y="349">n/a</text>
+<circle class="dev" cx="710" cy="344" r="5"/>
+<text class="t" font-size="12" x="718" y="349">0/2</text>
+<text class="s" style="font-size:11px" x="705" y="366">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="705" y="381">Actions schedule</text>
+<path class="l" d="M0 404.5H800"/>
+<rect class="odd" y="405" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="424">Static site and</text>
+<text class="t b" font-size="12" x="4" y="442">CDN</text>
+<circle class="dev" cx="116" cy="419" r="5"/>
+<text class="t" font-size="12" x="124" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="441">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="456">Cloud CDN</text>
+<circle class="dev" cx="215" cy="419" r="5"/>
+<text class="t" font-size="12" x="223" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="441">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="456">S3, CloudFront</text>
+<circle class="dev" cx="314" cy="419" r="5"/>
+<text class="t" font-size="12" x="322" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="441">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="456">Front Door</text>
+<circle class="dev" cx="413" cy="419" r="5"/>
+<text class="t" font-size="12" x="421" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="441">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="456">Object Storage</text>
+<circle class="dev" cx="512" cy="419" r="5"/>
+<text class="t" font-size="12" x="520" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="441">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="456">Workers, Pages</text>
+<circle class="dev" cx="611" cy="419" r="5"/>
+<text class="t" font-size="12" x="619" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="606" y="441">checkpoints · B2</text>
+<circle class="dev" cx="710" cy="419" r="5"/>
+<text class="t" font-size="12" x="718" y="424">0/2</text>
+<text class="s" style="font-size:11px" x="705" y="441">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="705" y="456">Pages</text>
+<path class="l" d="M0 464.5H800"/>
+<text class="t b" font-size="12" x="4" y="484">Container</text>
+<text class="t b" font-size="12" x="4" y="502">registry</text>
+<circle class="dev" cx="116" cy="479" r="5"/>
+<text class="t" font-size="12" x="124" y="484">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="501">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="516">Artifact Registry</text>
+<circle class="dev" cx="215" cy="479" r="5"/>
+<text class="t" font-size="12" x="223" y="484">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="501">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="516">ECR</text>
+<circle class="dev" cx="314" cy="479" r="5"/>
+<text class="t" font-size="12" x="322" y="484">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="501">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="516">ACR</text>
+<circle class="dev" cx="413" cy="479" r="5"/>
+<text class="t" font-size="12" x="421" y="484">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="501">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="516">OCIR</text>
+<circle class="dev" cx="512" cy="479" r="5"/>
+<text class="t" font-size="12" x="520" y="484">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="501">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="516">Containers</text>
+<text class="s" style="font-size:11px" x="507" y="531">registry</text>
+<circle class="na" cx="611" cy="479" r="4.3"/>
+<text class="t" font-size="12" x="619" y="484">n/a</text>
+<circle class="dev" cx="710" cy="479" r="5"/>
+<text class="t" font-size="12" x="718" y="484">0/2</text>
+<text class="s" style="font-size:11px" x="705" y="501">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="705" y="516">ghcr.io</text>
+<path class="l" d="M0 539.5H800"/>
+<rect class="odd" y="540" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="559">Logs and</text>
+<text class="t b" font-size="12" x="4" y="577">metrics</text>
+<circle class="dev" cx="116" cy="554" r="5"/>
+<text class="t" font-size="12" x="124" y="559">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="576">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="591">Cloud Monitoring</text>
+<circle class="dev" cx="215" cy="554" r="5"/>
+<text class="t" font-size="12" x="223" y="559">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="576">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="591">CloudWatch</text>
+<circle class="dev" cx="314" cy="554" r="5"/>
+<text class="t" font-size="12" x="322" y="559">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="576">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="591">Azure Monitor</text>
+<circle class="dev" cx="413" cy="554" r="5"/>
+<text class="t" font-size="12" x="421" y="559">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="576">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="591">OCI Monitoring</text>
+<circle class="dev" cx="512" cy="554" r="5"/>
+<text class="t" font-size="12" x="520" y="559">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="576">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="591">Workers Logs</text>
+<circle class="na" cx="611" cy="554" r="4.3"/>
+<text class="t" font-size="12" x="619" y="559">n/a</text>
+<circle class="na" cx="710" cy="554" r="4.3"/>
+<text class="t" font-size="12" x="718" y="559">n/a</text>
+<path class="l" d="M0 599.5H800"/>
+<text class="t b" font-size="12" x="4" y="619">Build and test</text>
+<text class="t b" font-size="12" x="4" y="637">images in CI</text>
+<circle class="na" cx="116" cy="614" r="4.3"/>
+<text class="t" font-size="12" x="124" y="619">n/a</text>
+<circle class="na" cx="215" cy="614" r="4.3"/>
+<text class="t" font-size="12" x="223" y="619">n/a</text>
+<circle class="na" cx="314" cy="614" r="4.3"/>
+<text class="t" font-size="12" x="322" y="619">n/a</text>
+<circle class="na" cx="413" cy="614" r="4.3"/>
+<text class="t" font-size="12" x="421" y="619">n/a</text>
+<circle class="na" cx="512" cy="614" r="4.3"/>
+<text class="t" font-size="12" x="520" y="619">n/a</text>
+<circle class="na" cx="611" cy="614" r="4.3"/>
+<text class="t" font-size="12" x="619" y="619">n/a</text>
+<circle class="yes" cx="710" cy="614" r="5"/>
+<text class="t" font-size="12" x="718" y="619">2/2</text>
+<text class="s" style="font-size:11px" x="705" y="636">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="705" y="651">Actions, x86-64</text>
+<text class="s" style="font-size:11px" x="705" y="666">and ARM64</text>
+<path class="l" d="M0 674.5H800"/>
+<rect class="odd" y="675" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="694">Deploy from CI</text>
+<circle class="dev" cx="116" cy="689" r="5"/>
+<text class="t" font-size="12" x="124" y="694">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="711">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="111" y="726">from Actions</text>
+<circle class="dev" cx="215" cy="689" r="5"/>
+<text class="t" font-size="12" x="223" y="694">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="711">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="210" y="726">from Actions</text>
+<circle class="dev" cx="314" cy="689" r="5"/>
+<text class="t" font-size="12" x="322" y="694">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="711">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="309" y="726">from Actions</text>
+<circle class="dev" cx="413" cy="689" r="5"/>
+<text class="t" font-size="12" x="421" y="694">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="711">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="408" y="726">from Actions</text>
+<circle class="dev" cx="512" cy="689" r="5"/>
+<text class="t" font-size="12" x="520" y="694">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="711">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="507" y="726">from Actions</text>
+<circle class="na" cx="611" cy="689" r="4.3"/>
+<text class="t" font-size="12" x="619" y="694">n/a</text>
+<circle class="dev" cx="710" cy="689" r="5"/>
+<text class="t" font-size="12" x="718" y="694">0/2</text>
+<text class="s" style="font-size:11px" x="705" y="711">checkpoints ·</text>
+<text class="s" style="font-size:11px" x="705" y="726">the action itself</text>
+<path class="l" d="M0 734.5H800"/>
+<text class="t b" font-size="12" x="4" y="754">Setup as code</text>
+<circle class="dev" cx="116" cy="749" r="5"/>
+<text class="t" font-size="12" x="124" y="754">0/2</text>
+<text class="s" style="font-size:11px" x="111" y="771">checkpoints</text>
+<circle class="dev" cx="215" cy="749" r="5"/>
+<text class="t" font-size="12" x="223" y="754">0/2</text>
+<text class="s" style="font-size:11px" x="210" y="771">checkpoints</text>
+<circle class="dev" cx="314" cy="749" r="5"/>
+<text class="t" font-size="12" x="322" y="754">0/2</text>
+<text class="s" style="font-size:11px" x="309" y="771">checkpoints</text>
+<circle class="dev" cx="413" cy="749" r="5"/>
+<text class="t" font-size="12" x="421" y="754">0/2</text>
+<text class="s" style="font-size:11px" x="408" y="771">checkpoints</text>
+<circle class="dev" cx="512" cy="749" r="5"/>
+<text class="t" font-size="12" x="520" y="754">0/2</text>
+<text class="s" style="font-size:11px" x="507" y="771">checkpoints</text>
+<circle class="na" cx="611" cy="749" r="4.3"/>
+<text class="t" font-size="12" x="619" y="754">n/a</text>
+<circle class="na" cx="710" cy="749" r="4.3"/>
+<text class="t" font-size="12" x="718" y="754">n/a</text>
+<path class="l" d="M0 779.5H800"/>
+<path class="l" d="M0.5 0V780"/>
+<path class="l" d="M107 0V780"/>
+<path class="l" d="M206 0V780"/>
+<path class="l" d="M305 0V780"/>
+<path class="l" d="M404 0V780"/>
+<path class="l" d="M503 0V780"/>
+<path class="l" d="M602 0V780"/>
+<path class="l" d="M701 0V780"/>
+<path class="l" d="M799.5 0V780"/>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60" role="img"><title>Language: every feature, Part done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="60"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="606" viewBox="0 0 800 606" role="img"><title>Language: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="606"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -6,12 +6,101 @@
 <text class="t b" font-size="13" x="646" y="19">Done on</text>
 <text class="t b" font-size="13" x="740" y="19">Issue</text>
 <path class="l" d="M0 29.5H800"/>
-<text class="t b" x="6" y="49">Nothing here right now</text>
-<path class="l" d="M0 59.5H800"/>
-<path class="l" d="M0.5 0V60"/>
-<path class="l" d="M272 0V60"/>
-<path class="l" d="M384 0V60"/>
-<path class="l" d="M640 0V60"/>
-<path class="l" d="M734 0V60"/>
-<path class="l" d="M799.5 0V60"/>
+<text class="t b" x="6" y="49">async closures that lend their</text>
+<text class="t b" x="6" y="67">captures, and AsyncFn</text>
+<circle class="dev" cx="283" cy="44" r="5"/>
+<text class="t" x="293" y="49">0/2</text>
+<text class="s" x="278" y="66">checkpoints</text>
+<text class="t" x="390" y="49">REFERENCE.md: an async closure</text>
+<text class="t" x="390" y="67">can't lend its captures yet, and</text>
+<text class="t" x="390" y="85">there is no AsyncFn.</text>
+<text class="t" x="740" y="49">#225</text>
+<path class="l" d="M0 95.5H800"/>
+<rect class="odd" y="96" width="800" height="66"/>
+<text class="t b" x="6" y="115">Procedural macros (derive,</text>
+<text class="t b" x="6" y="133">attribute and function-like)</text>
+<circle class="dev" cx="283" cy="110" r="5"/>
+<text class="t" x="293" y="115">0/2</text>
+<text class="s" x="278" y="132">checkpoints</text>
+<text class="t" x="390" y="115">REFERENCE.md lists procedural</text>
+<text class="t" x="390" y="133">macros as missing. Needs a design</text>
+<text class="t" x="390" y="151">(an RFC) first.</text>
+<text class="t" x="740" y="115">#226</text>
+<path class="l" d="M0 161.5H800"/>
+<text class="t b" x="6" y="181">union types</text>
+<circle class="dev" cx="283" cy="176" r="5"/>
+<text class="t" x="293" y="181">0/2</text>
+<text class="s" x="278" y="198">checkpoints</text>
+<text class="t" x="390" y="181">REFERENCE.md lists union as</text>
+<text class="t" x="390" y="199">missing. Needed for some C</text>
+<text class="t" x="390" y="217">interop.</text>
+<text class="t" x="740" y="181">#228</text>
+<path class="l" d="M0 227.5H800"/>
+<rect class="odd" y="228" width="800" height="66"/>
+<text class="t b" x="6" y="247">repr(C) and repr(packed) layouts</text>
+<circle class="dev" cx="283" cy="242" r="5"/>
+<text class="t" x="293" y="247">0/2</text>
+<text class="s" x="278" y="264">checkpoints</text>
+<text class="t" x="390" y="247">REFERENCE.md lists repr(C) and</text>
+<text class="t" x="390" y="265">repr(packed) as missing; C and</text>
+<text class="t" x="390" y="283">Python interop need repr(C).</text>
+<text class="t" x="740" y="247">#229</text>
+<path class="l" d="M0 293.5H800"/>
+<text class="t b" x="6" y="313">Inline assembly (asm!) and</text>
+<text class="t b" x="6" y="331">core::arch intrinsics</text>
+<circle class="dev" cx="283" cy="308" r="5"/>
+<text class="t" x="293" y="313">0/2</text>
+<text class="s" x="278" y="330">checkpoints</text>
+<text class="t" x="390" y="313">REFERENCE.md lists both as</text>
+<text class="t" x="390" y="331">missing. SIMD and GPU work want</text>
+<text class="t" x="390" y="349">core::arch.</text>
+<text class="t" x="740" y="313">#230</text>
+<path class="l" d="M0 359.5H800"/>
+<rect class="odd" y="360" width="800" height="84"/>
+<text class="t b" x="6" y="379">Build scripts that run before a</text>
+<text class="t b" x="6" y="397">crate compiles</text>
+<circle class="dev" cx="283" cy="374" r="5"/>
+<text class="t" x="293" y="379">0/2</text>
+<text class="s" x="278" y="396">checkpoints</text>
+<text class="t" x="390" y="379">REFERENCE.md lists build scripts</text>
+<text class="t" x="390" y="397">as missing; tied to the package</text>
+<text class="t" x="390" y="415">manager design</text>
+<text class="t" x="390" y="433">(rfcs/0000-packages.md).</text>
+<text class="t" x="740" y="379">#232</text>
+<path class="l" d="M0 443.5H800"/>
+<text class="t b" x="6" y="463">Overflow checks that do not stop</text>
+<text class="t b" x="6" y="481">loops from vectorizing</text>
+<circle class="dev" cx="283" cy="458" r="5"/>
+<text class="t" x="293" y="463">0/2</text>
+<text class="s" x="278" y="480">checkpoints</text>
+<text class="t" x="390" y="463">Overflow checks keep a matmul</text>
+<text class="t" x="390" y="481">loop scalar, 10-11x slower than</text>
+<text class="t" x="390" y="499">Rust.</text>
+<text class="t" x="740" y="463">#108</text>
+<path class="l" d="M0 509.5H800"/>
+<rect class="odd" y="510" width="800" height="48"/>
+<text class="t b" x="6" y="529">#[link], extern "system" and</text>
+<text class="t b" x="6" y="547">statics in extern blocks</text>
+<circle class="dev" cx="283" cy="524" r="5"/>
+<text class="t" x="293" y="529">0/2</text>
+<text class="s" x="278" y="546">checkpoints</text>
+<text class="t" x="390" y="529">REFERENCE.md lists all three as</text>
+<text class="t" x="390" y="547">refused.</text>
+<text class="t" x="740" y="529">#886</text>
+<path class="l" d="M0 557.5H800"/>
+<text class="t b" x="6" y="577">Volatile memory access and a</text>
+<text class="t b" x="6" y="595">custom global allocator</text>
+<circle class="dev" cx="283" cy="572" r="5"/>
+<text class="t" x="293" y="577">0/2</text>
+<text class="s" x="278" y="594">checkpoints</text>
+<text class="t" x="390" y="577">REFERENCE.md: read_volatile and</text>
+<text class="t" x="390" y="595">GlobalAlloc are refused.</text>
+<text class="t" x="740" y="577">#886</text>
+<path class="l" d="M0 605.5H800"/>
+<path class="l" d="M0.5 0V606"/>
+<path class="l" d="M272 0V606"/>
+<path class="l" d="M384 0V606"/>
+<path class="l" d="M640 0V606"/>
+<path class="l" d="M734 0V606"/>
+<path class="l" d="M799.5 0V606"/>
 </svg>
