@@ -1,10 +1,11 @@
 # The live numbers on openrattle.org. This file is the workflow of the
 # public repo openrattleorg/stats (.github/workflows/stats.yml there): about
 # every six minutes it runs tools/site-stats from this repo's main branch and
-# commits stats.json (card.svg follows with rattle #1189) when it changed.
+# commits stats.json and README.md to openrattleorg/stats when they changed.
 # The page reads
 # https://raw.githubusercontent.com/openrattleorg/stats/main/stats.json and
-# the README shows card.svg from beside it.
+# README.md there is the same numbers as a text table, which rattle's README
+# links to instead of typing a count.
 # It keeps its own time, because GitHub starts a timed workflow hours late:
 # each run waits five minutes (the wait timer of the environment
 # every-five-minutes, which holds no runner), does the job, and starts the
@@ -43,19 +44,10 @@ jobs:
           path: code
           persist-credentials: false
           sparse-checkout: tools/site-stats
-      - name: Ask GitHub
+      - name: Ask GitHub and commit what changed
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node code/tools/site-stats/src/main.mjs data/stats.json
-      - name: Commit stats.json if it changed
-        working-directory: data
-        run: |
-          git add stats.json 2>/dev/null || exit 0
-          git diff --cached --quiet && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "stats: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push -q
+        run: code/tools/site-stats/publish.sh data
       - name: Start the next run, whether or not this one worked
         if: ${{ !cancelled() }}
         env:
