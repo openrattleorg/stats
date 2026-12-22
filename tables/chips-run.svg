@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="768" viewBox="0 0 800 768" role="img"><title>Chips, Python and PyTorch: compile and run</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="768"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="810" viewBox="0 0 800 810" role="img"><title>Chips, Python and PyTorch: compile and run</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="810"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="66"/>
 <text class="t b" font-size="12" x="111" y="19">NVIDIA</text>
 <text class="t b" font-size="12" x="188" y="19">AMD</text>
@@ -16,8 +16,8 @@
 <text class="t b" font-size="12" x="4" y="85">Compile Rattle</text>
 <text class="t b" font-size="12" x="4" y="103">code for it</text>
 <circle class="dev" cx="116" cy="80" r="5"/>
-<text class="t" font-size="12" x="124" y="85">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="102">PTX</text>
+<text class="t" font-size="12" x="124" y="85">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="102">steps · PTX</text>
 <circle class="plan" cx="193" cy="80" r="5"/>
 <text class="t" font-size="12" x="201" y="85">Roadmap</text>
 <text class="s" style="font-size:11px" x="188" y="102">GPU code</text>
@@ -35,343 +35,353 @@
 <circle class="plan" cx="501" cy="80" r="5"/>
 <text class="t" font-size="12" x="509" y="85">Roadmap</text>
 <text class="s" style="font-size:11px" x="496" y="102">StableHLO</text>
-<circle class="dev" cx="578" cy="80" r="5"/>
-<text class="t" font-size="12" x="586" y="85">In dev</text>
+<circle class="plan" cx="578" cy="80" r="5"/>
+<text class="t" font-size="12" x="586" y="85">Roadmap</text>
 <text class="s" style="font-size:11px" x="573" y="102">Linux</text>
 <text class="s" style="font-size:11px" x="573" y="117">programs</text>
 <circle class="dev" cx="655" cy="80" r="5"/>
-<text class="t" font-size="12" x="663" y="85">In dev</text>
-<text class="s" style="font-size:11px" x="650" y="102">extension</text>
-<text class="s" style="font-size:11px" x="650" y="117">module</text>
+<text class="t" font-size="12" x="663" y="85">1 of 4</text>
+<text class="s" style="font-size:11px" x="650" y="102">steps ·</text>
+<text class="s" style="font-size:11px" x="650" y="117">extension</text>
+<text class="s" style="font-size:11px" x="650" y="132">module</text>
 <circle class="dev" cx="732" cy="80" r="5"/>
-<text class="t" font-size="12" x="740" y="85">In dev</text>
-<text class="s" style="font-size:11px" x="727" y="102">custom</text>
-<text class="s" style="font-size:11px" x="727" y="117">operator</text>
-<path class="l" d="M0 125.5H800"/>
-<rect class="odd" y="126" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="145">Load a program</text>
-<text class="t b" font-size="12" x="4" y="163">and launch it</text>
-<circle class="dev" cx="116" cy="140" r="5"/>
-<text class="t" font-size="12" x="124" y="145">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="162">CUDA driver</text>
-<circle class="plan" cx="193" cy="140" r="5"/>
-<text class="t" font-size="12" x="201" y="145">Roadmap</text>
-<text class="s" style="font-size:11px" x="188" y="162">HIP</text>
-<circle class="plan" cx="270" cy="140" r="5"/>
-<text class="t" font-size="12" x="278" y="145">Roadmap</text>
-<text class="s" style="font-size:11px" x="265" y="162">Level Zero</text>
-<circle class="plan" cx="347" cy="140" r="5"/>
-<text class="t" font-size="12" x="355" y="145">Roadmap</text>
-<text class="s" style="font-size:11px" x="342" y="162">Metal</text>
-<circle class="plan" cx="424" cy="140" r="5"/>
-<text class="t" font-size="12" x="432" y="145">Roadmap</text>
-<text class="s" style="font-size:11px" x="419" y="162">PJRT</text>
-<circle class="plan" cx="501" cy="140" r="5"/>
-<text class="t" font-size="12" x="509" y="145">Roadmap</text>
-<text class="s" style="font-size:11px" x="496" y="162">Neuron</text>
-<text class="s" style="font-size:11px" x="496" y="177">runtime</text>
-<circle class="na" cx="578" cy="140" r="4.3"/>
-<text class="t" font-size="12" x="586" y="145">n/a</text>
-<circle class="dev" cx="655" cy="140" r="5"/>
-<text class="t" font-size="12" x="663" y="145">In dev</text>
-<text class="s" style="font-size:11px" x="650" y="162">import</text>
-<circle class="dev" cx="732" cy="140" r="5"/>
-<text class="t" font-size="12" x="740" y="145">In dev</text>
-<text class="s" style="font-size:11px" x="727" y="162">torch.ops</text>
-<path class="l" d="M0 185.5H800"/>
-<text class="t b" font-size="12" x="4" y="205">One kernel</text>
-<text class="t b" font-size="12" x="4" y="223">source for</text>
-<text class="t b" font-size="12" x="4" y="241">every chip</text>
-<circle class="plan" cx="116" cy="200" r="5"/>
-<text class="t" font-size="12" x="124" y="205">Roadmap</text>
-<circle class="plan" cx="193" cy="200" r="5"/>
-<text class="t" font-size="12" x="201" y="205">Roadmap</text>
-<circle class="plan" cx="270" cy="200" r="5"/>
-<text class="t" font-size="12" x="278" y="205">Roadmap</text>
-<circle class="plan" cx="347" cy="200" r="5"/>
-<text class="t" font-size="12" x="355" y="205">Roadmap</text>
-<circle class="plan" cx="424" cy="200" r="5"/>
-<text class="t" font-size="12" x="432" y="205">Roadmap</text>
-<circle class="plan" cx="501" cy="200" r="5"/>
-<text class="t" font-size="12" x="509" y="205">Roadmap</text>
-<circle class="na" cx="578" cy="200" r="4.3"/>
-<text class="t" font-size="12" x="586" y="205">n/a</text>
-<circle class="na" cx="655" cy="200" r="4.3"/>
-<text class="t" font-size="12" x="663" y="205">n/a</text>
-<circle class="plan" cx="732" cy="200" r="5"/>
-<text class="t" font-size="12" x="740" y="205">Roadmap</text>
-<text class="s" style="font-size:11px" x="727" y="222">CPU and</text>
-<text class="s" style="font-size:11px" x="727" y="237">GPU</text>
-<path class="l" d="M0 251.5H800"/>
-<rect class="odd" y="252" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="271">Hand-tuned</text>
-<text class="t b" font-size="12" x="4" y="289">kernels</text>
-<circle class="dev" cx="116" cy="266" r="5"/>
-<text class="t" font-size="12" x="124" y="271">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="288">PTX</text>
-<circle class="dev" cx="193" cy="266" r="5"/>
-<text class="t" font-size="12" x="201" y="271">In dev</text>
-<text class="s" style="font-size:11px" x="188" y="288">HIP</text>
-<circle class="dev" cx="270" cy="266" r="5"/>
-<text class="t" font-size="12" x="278" y="271">In dev</text>
-<text class="s" style="font-size:11px" x="265" y="288">SYCL,</text>
-<text class="s" style="font-size:11px" x="265" y="303">SPIR-V</text>
-<circle class="dev" cx="347" cy="266" r="5"/>
-<text class="t" font-size="12" x="355" y="271">In dev</text>
-<text class="s" style="font-size:11px" x="342" y="288">Metal</text>
-<text class="s" style="font-size:11px" x="342" y="303">shaders</text>
-<circle class="dev" cx="424" cy="266" r="5"/>
-<text class="t" font-size="12" x="432" y="271">In dev</text>
-<text class="s" style="font-size:11px" x="419" y="288">Pallas</text>
-<circle class="dev" cx="501" cy="266" r="5"/>
-<text class="t" font-size="12" x="509" y="271">In dev</text>
-<text class="s" style="font-size:11px" x="496" y="288">NKI</text>
-<circle class="na" cx="578" cy="266" r="4.3"/>
-<text class="t" font-size="12" x="586" y="271">n/a</text>
-<circle class="na" cx="655" cy="266" r="4.3"/>
-<text class="t" font-size="12" x="663" y="271">n/a</text>
-<circle class="na" cx="732" cy="266" r="4.3"/>
-<text class="t" font-size="12" x="740" y="271">n/a</text>
-<path class="l" d="M0 311.5H800"/>
-<text class="t b" font-size="12" x="4" y="331">Copy data in</text>
-<text class="t b" font-size="12" x="4" y="349">and out</text>
-<circle class="dev" cx="116" cy="326" r="5"/>
-<text class="t" font-size="12" x="124" y="331">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="348">CUDA driver</text>
-<circle class="dev" cx="193" cy="326" r="5"/>
-<text class="t" font-size="12" x="201" y="331">In dev</text>
-<text class="s" style="font-size:11px" x="188" y="348">HIP</text>
-<circle class="dev" cx="270" cy="326" r="5"/>
-<text class="t" font-size="12" x="278" y="331">In dev</text>
-<text class="s" style="font-size:11px" x="265" y="348">Level Zero</text>
-<circle class="dev" cx="347" cy="326" r="5"/>
-<text class="t" font-size="12" x="355" y="331">In dev</text>
-<text class="s" style="font-size:11px" x="342" y="348">Metal</text>
-<text class="s" style="font-size:11px" x="342" y="363">buffers</text>
-<circle class="dev" cx="424" cy="326" r="5"/>
-<text class="t" font-size="12" x="432" y="331">In dev</text>
-<text class="s" style="font-size:11px" x="419" y="348">PJRT</text>
-<text class="s" style="font-size:11px" x="419" y="363">buffers</text>
-<circle class="dev" cx="501" cy="326" r="5"/>
-<text class="t" font-size="12" x="509" y="331">In dev</text>
-<text class="s" style="font-size:11px" x="496" y="348">Neuron</text>
-<text class="s" style="font-size:11px" x="496" y="363">runtime</text>
-<circle class="na" cx="578" cy="326" r="4.3"/>
-<text class="t" font-size="12" x="586" y="331">n/a</text>
-<circle class="plan" cx="655" cy="326" r="5"/>
-<text class="t" font-size="12" x="663" y="331">Roadmap</text>
-<text class="s" style="font-size:11px" x="650" y="348">buffer</text>
-<text class="s" style="font-size:11px" x="650" y="363">protocol</text>
-<circle class="plan" cx="732" cy="326" r="5"/>
-<text class="t" font-size="12" x="740" y="331">Roadmap</text>
-<text class="s" style="font-size:11px" x="727" y="348">tensors</text>
-<path class="l" d="M0 371.5H800"/>
-<rect class="odd" y="372" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="391">Share memory,</text>
-<text class="t b" font-size="12" x="4" y="409">no copy</text>
-<circle class="plan" cx="116" cy="386" r="5"/>
-<text class="t" font-size="12" x="124" y="391">Roadmap</text>
-<text class="s" style="font-size:11px" x="111" y="408">managed</text>
-<text class="s" style="font-size:11px" x="111" y="423">memory</text>
-<circle class="plan" cx="193" cy="386" r="5"/>
-<text class="t" font-size="12" x="201" y="391">Roadmap</text>
-<text class="s" style="font-size:11px" x="188" y="408">managed</text>
-<text class="s" style="font-size:11px" x="188" y="423">memory</text>
-<circle class="plan" cx="270" cy="386" r="5"/>
-<text class="t" font-size="12" x="278" y="391">Roadmap</text>
-<text class="s" style="font-size:11px" x="265" y="408">shared USM</text>
-<circle class="plan" cx="347" cy="386" r="5"/>
-<text class="t" font-size="12" x="355" y="391">Roadmap</text>
-<text class="s" style="font-size:11px" x="342" y="408">shared</text>
-<text class="s" style="font-size:11px" x="342" y="423">buffers</text>
-<circle class="na" cx="424" cy="386" r="4.3"/>
-<text class="t" font-size="12" x="432" y="391">n/a</text>
-<circle class="na" cx="501" cy="386" r="4.3"/>
-<text class="t" font-size="12" x="509" y="391">n/a</text>
-<circle class="na" cx="578" cy="386" r="4.3"/>
-<text class="t" font-size="12" x="586" y="391">n/a</text>
-<circle class="plan" cx="655" cy="386" r="5"/>
-<text class="t" font-size="12" x="663" y="391">Roadmap</text>
-<text class="s" style="font-size:11px" x="650" y="408">NumPy,</text>
-<text class="s" style="font-size:11px" x="650" y="423">DLPack</text>
-<circle class="plan" cx="732" cy="386" r="5"/>
-<text class="t" font-size="12" x="740" y="391">Roadmap</text>
-<text class="s" style="font-size:11px" x="727" y="408">DLPack</text>
-<path class="l" d="M0 431.5H800"/>
-<text class="t b" font-size="12" x="4" y="451">Pinned memory</text>
-<text class="t b" font-size="12" x="4" y="469">for fast copies</text>
-<circle class="dev" cx="116" cy="446" r="5"/>
-<text class="t" font-size="12" x="124" y="451">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="468">Rust host</text>
-<text class="s" style="font-size:11px" x="111" y="483">today</text>
-<circle class="dev" cx="193" cy="446" r="5"/>
-<text class="t" font-size="12" x="201" y="451">In dev</text>
-<text class="s" style="font-size:11px" x="188" y="468">HIP</text>
-<circle class="dev" cx="270" cy="446" r="5"/>
-<text class="t" font-size="12" x="278" y="451">In dev</text>
-<text class="s" style="font-size:11px" x="265" y="468">Level Zero</text>
-<circle class="na" cx="347" cy="446" r="4.3"/>
-<text class="t" font-size="12" x="355" y="451">n/a</text>
-<circle class="na" cx="424" cy="446" r="4.3"/>
-<text class="t" font-size="12" x="432" y="451">n/a</text>
-<circle class="na" cx="501" cy="446" r="4.3"/>
-<text class="t" font-size="12" x="509" y="451">n/a</text>
-<circle class="na" cx="578" cy="446" r="4.3"/>
-<text class="t" font-size="12" x="586" y="451">n/a</text>
-<circle class="na" cx="655" cy="446" r="4.3"/>
-<text class="t" font-size="12" x="663" y="451">n/a</text>
-<circle class="dev" cx="732" cy="446" r="5"/>
-<text class="t" font-size="12" x="740" y="451">In dev</text>
-<text class="s" style="font-size:11px" x="727" y="468">pin_memory</text>
-<path class="l" d="M0 491.5H800"/>
-<rect class="odd" y="492" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="511">Launch without</text>
-<text class="t b" font-size="12" x="4" y="529">waiting</text>
-<circle class="dev" cx="116" cy="506" r="5"/>
-<text class="t" font-size="12" x="124" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="528">streams</text>
-<circle class="dev" cx="193" cy="506" r="5"/>
-<text class="t" font-size="12" x="201" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="188" y="528">streams</text>
-<circle class="dev" cx="270" cy="506" r="5"/>
-<text class="t" font-size="12" x="278" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="265" y="528">command</text>
-<text class="s" style="font-size:11px" x="265" y="543">lists</text>
-<circle class="dev" cx="347" cy="506" r="5"/>
-<text class="t" font-size="12" x="355" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="342" y="528">command</text>
-<text class="s" style="font-size:11px" x="342" y="543">queues</text>
-<circle class="dev" cx="424" cy="506" r="5"/>
-<text class="t" font-size="12" x="432" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="419" y="528">PJRT</text>
-<circle class="dev" cx="501" cy="506" r="5"/>
-<text class="t" font-size="12" x="509" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="496" y="528">Neuron</text>
-<text class="s" style="font-size:11px" x="496" y="543">runtime</text>
-<circle class="na" cx="578" cy="506" r="4.3"/>
-<text class="t" font-size="12" x="586" y="511">n/a</text>
-<circle class="na" cx="655" cy="506" r="4.3"/>
-<text class="t" font-size="12" x="663" y="511">n/a</text>
-<circle class="dev" cx="732" cy="506" r="5"/>
-<text class="t" font-size="12" x="740" y="511">In dev</text>
-<text class="s" style="font-size:11px" x="727" y="528">device</text>
-<text class="s" style="font-size:11px" x="727" y="543">streams</text>
-<path class="l" d="M0 551.5H800"/>
-<text class="t b" font-size="12" x="4" y="571">Wait for work</text>
-<text class="t b" font-size="12" x="4" y="589">and time it</text>
-<circle class="dev" cx="116" cy="566" r="5"/>
-<text class="t" font-size="12" x="124" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="588">events</text>
-<circle class="dev" cx="193" cy="566" r="5"/>
-<text class="t" font-size="12" x="201" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="188" y="588">events</text>
-<circle class="dev" cx="270" cy="566" r="5"/>
-<text class="t" font-size="12" x="278" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="265" y="588">events</text>
-<circle class="dev" cx="347" cy="566" r="5"/>
-<text class="t" font-size="12" x="355" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="342" y="588">shared</text>
-<text class="s" style="font-size:11px" x="342" y="603">events</text>
-<circle class="dev" cx="424" cy="566" r="5"/>
-<text class="t" font-size="12" x="432" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="419" y="588">PJRT</text>
-<circle class="dev" cx="501" cy="566" r="5"/>
-<text class="t" font-size="12" x="509" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="496" y="588">Neuron</text>
-<text class="s" style="font-size:11px" x="496" y="603">runtime</text>
-<circle class="na" cx="578" cy="566" r="4.3"/>
-<text class="t" font-size="12" x="586" y="571">n/a</text>
-<circle class="na" cx="655" cy="566" r="4.3"/>
-<text class="t" font-size="12" x="663" y="571">n/a</text>
-<circle class="dev" cx="732" cy="566" r="5"/>
-<text class="t" font-size="12" x="740" y="571">In dev</text>
-<text class="s" style="font-size:11px" x="727" y="588">device</text>
-<text class="s" style="font-size:11px" x="727" y="603">events</text>
-<path class="l" d="M0 611.5H800"/>
-<rect class="odd" y="612" width="800" height="60"/>
-<text class="t b" font-size="12" x="4" y="631">Shared memory</text>
-<text class="t b" font-size="12" x="4" y="649">and barriers</text>
-<circle class="dev" cx="116" cy="626" r="5"/>
-<text class="t" font-size="12" x="124" y="631">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="648">thread</text>
-<text class="s" style="font-size:11px" x="111" y="663">blocks</text>
-<circle class="dev" cx="193" cy="626" r="5"/>
-<text class="t" font-size="12" x="201" y="631">In dev</text>
-<text class="s" style="font-size:11px" x="188" y="648">work groups</text>
-<circle class="dev" cx="270" cy="626" r="5"/>
-<text class="t" font-size="12" x="278" y="631">In dev</text>
-<text class="s" style="font-size:11px" x="265" y="648">work groups</text>
-<circle class="dev" cx="347" cy="626" r="5"/>
-<text class="t" font-size="12" x="355" y="631">In dev</text>
-<text class="s" style="font-size:11px" x="342" y="648">thread</text>
-<text class="s" style="font-size:11px" x="342" y="663">groups</text>
-<circle class="na" cx="424" cy="626" r="4.3"/>
-<text class="t" font-size="12" x="432" y="631">n/a</text>
-<circle class="na" cx="501" cy="626" r="4.3"/>
-<text class="t" font-size="12" x="509" y="631">n/a</text>
-<circle class="na" cx="578" cy="626" r="4.3"/>
-<text class="t" font-size="12" x="586" y="631">n/a</text>
-<circle class="na" cx="655" cy="626" r="4.3"/>
-<text class="t" font-size="12" x="663" y="631">n/a</text>
-<circle class="na" cx="732" cy="626" r="4.3"/>
-<text class="t" font-size="12" x="740" y="631">n/a</text>
-<path class="l" d="M0 671.5H800"/>
-<text class="t b" font-size="12" x="4" y="691">Atomic</text>
-<text class="t b" font-size="12" x="4" y="709">operations</text>
-<circle class="dev" cx="116" cy="686" r="5"/>
-<text class="t" font-size="12" x="124" y="691">In dev</text>
-<text class="s" style="font-size:11px" x="111" y="708">model only</text>
-<circle class="dev" cx="193" cy="686" r="5"/>
-<text class="t" font-size="12" x="201" y="691">In dev</text>
-<circle class="dev" cx="270" cy="686" r="5"/>
-<text class="t" font-size="12" x="278" y="691">In dev</text>
-<circle class="dev" cx="347" cy="686" r="5"/>
-<text class="t" font-size="12" x="355" y="691">In dev</text>
-<circle class="na" cx="424" cy="686" r="4.3"/>
-<text class="t" font-size="12" x="432" y="691">n/a</text>
-<circle class="na" cx="501" cy="686" r="4.3"/>
-<text class="t" font-size="12" x="509" y="691">n/a</text>
-<circle class="dev" cx="578" cy="686" r="5"/>
-<text class="t" font-size="12" x="586" y="691">In dev</text>
-<text class="s" style="font-size:11px" x="573" y="708">A extension</text>
-<circle class="na" cx="655" cy="686" r="4.3"/>
-<text class="t" font-size="12" x="663" y="691">n/a</text>
-<circle class="na" cx="732" cy="686" r="4.3"/>
-<text class="t" font-size="12" x="740" y="691">n/a</text>
-<path class="l" d="M0 719.5H800"/>
-<rect class="odd" y="720" width="800" height="48"/>
-<text class="t b" font-size="12" x="4" y="739">Clear errors</text>
-<text class="t b" font-size="12" x="4" y="757">from the chip</text>
-<circle class="plan" cx="116" cy="734" r="5"/>
-<text class="t" font-size="12" x="124" y="739">Roadmap</text>
-<circle class="plan" cx="193" cy="734" r="5"/>
-<text class="t" font-size="12" x="201" y="739">Roadmap</text>
-<circle class="plan" cx="270" cy="734" r="5"/>
-<text class="t" font-size="12" x="278" y="739">Roadmap</text>
-<circle class="plan" cx="347" cy="734" r="5"/>
-<text class="t" font-size="12" x="355" y="739">Roadmap</text>
-<circle class="plan" cx="424" cy="734" r="5"/>
-<text class="t" font-size="12" x="432" y="739">Roadmap</text>
-<circle class="plan" cx="501" cy="734" r="5"/>
-<text class="t" font-size="12" x="509" y="739">Roadmap</text>
-<circle class="na" cx="578" cy="734" r="4.3"/>
-<text class="t" font-size="12" x="586" y="739">n/a</text>
-<circle class="plan" cx="655" cy="734" r="5"/>
-<text class="t" font-size="12" x="663" y="739">Roadmap</text>
-<text class="s" style="font-size:11px" x="650" y="756">exceptions</text>
-<circle class="plan" cx="732" cy="734" r="5"/>
-<text class="t" font-size="12" x="740" y="739">Roadmap</text>
-<text class="s" style="font-size:11px" x="727" y="756">exceptions</text>
-<path class="l" d="M0 767.5H800"/>
-<path class="l" d="M0.5 0V768"/>
-<path class="l" d="M107 0V768"/>
-<path class="l" d="M184 0V768"/>
-<path class="l" d="M261 0V768"/>
-<path class="l" d="M338 0V768"/>
-<path class="l" d="M415 0V768"/>
-<path class="l" d="M492 0V768"/>
-<path class="l" d="M569 0V768"/>
-<path class="l" d="M646 0V768"/>
-<path class="l" d="M723 0V768"/>
-<path class="l" d="M799.5 0V768"/>
+<text class="t" font-size="12" x="740" y="85">2 of 3</text>
+<text class="s" style="font-size:11px" x="727" y="102">steps ·</text>
+<text class="s" style="font-size:11px" x="727" y="117">custom</text>
+<text class="s" style="font-size:11px" x="727" y="132">operator</text>
+<path class="l" d="M0 140.5H800"/>
+<rect class="odd" y="141" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="160">Load a program</text>
+<text class="t b" font-size="12" x="4" y="178">and launch it</text>
+<circle class="dev" cx="116" cy="155" r="5"/>
+<text class="t" font-size="12" x="124" y="160">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="177">steps ·</text>
+<text class="s" style="font-size:11px" x="111" y="192">CUDA driver</text>
+<circle class="plan" cx="193" cy="155" r="5"/>
+<text class="t" font-size="12" x="201" y="160">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="177">HIP</text>
+<circle class="plan" cx="270" cy="155" r="5"/>
+<text class="t" font-size="12" x="278" y="160">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="177">Level Zero</text>
+<circle class="plan" cx="347" cy="155" r="5"/>
+<text class="t" font-size="12" x="355" y="160">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="177">Metal</text>
+<circle class="plan" cx="424" cy="155" r="5"/>
+<text class="t" font-size="12" x="432" y="160">Roadmap</text>
+<text class="s" style="font-size:11px" x="419" y="177">PJRT</text>
+<circle class="plan" cx="501" cy="155" r="5"/>
+<text class="t" font-size="12" x="509" y="160">Roadmap</text>
+<text class="s" style="font-size:11px" x="496" y="177">Neuron</text>
+<text class="s" style="font-size:11px" x="496" y="192">runtime</text>
+<circle class="na" cx="578" cy="155" r="4.3"/>
+<text class="t" font-size="12" x="586" y="160">n/a</text>
+<circle class="dev" cx="655" cy="155" r="5"/>
+<text class="t" font-size="12" x="663" y="160">1 of 4</text>
+<text class="s" style="font-size:11px" x="650" y="177">steps ·</text>
+<text class="s" style="font-size:11px" x="650" y="192">import</text>
+<circle class="dev" cx="732" cy="155" r="5"/>
+<text class="t" font-size="12" x="740" y="160">2 of 3</text>
+<text class="s" style="font-size:11px" x="727" y="177">steps ·</text>
+<text class="s" style="font-size:11px" x="727" y="192">torch.ops</text>
+<path class="l" d="M0 200.5H800"/>
+<text class="t b" font-size="12" x="4" y="220">One kernel</text>
+<text class="t b" font-size="12" x="4" y="238">source for</text>
+<text class="t b" font-size="12" x="4" y="256">every chip</text>
+<circle class="plan" cx="116" cy="215" r="5"/>
+<text class="t" font-size="12" x="124" y="220">Roadmap</text>
+<circle class="plan" cx="193" cy="215" r="5"/>
+<text class="t" font-size="12" x="201" y="220">Roadmap</text>
+<circle class="plan" cx="270" cy="215" r="5"/>
+<text class="t" font-size="12" x="278" y="220">Roadmap</text>
+<circle class="plan" cx="347" cy="215" r="5"/>
+<text class="t" font-size="12" x="355" y="220">Roadmap</text>
+<circle class="plan" cx="424" cy="215" r="5"/>
+<text class="t" font-size="12" x="432" y="220">Roadmap</text>
+<circle class="plan" cx="501" cy="215" r="5"/>
+<text class="t" font-size="12" x="509" y="220">Roadmap</text>
+<circle class="na" cx="578" cy="215" r="4.3"/>
+<text class="t" font-size="12" x="586" y="220">n/a</text>
+<circle class="na" cx="655" cy="215" r="4.3"/>
+<text class="t" font-size="12" x="663" y="220">n/a</text>
+<circle class="plan" cx="732" cy="215" r="5"/>
+<text class="t" font-size="12" x="740" y="220">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="237">CPU and</text>
+<text class="s" style="font-size:11px" x="727" y="252">GPU</text>
+<path class="l" d="M0 266.5H800"/>
+<rect class="odd" y="267" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="286">Hand-tuned</text>
+<text class="t b" font-size="12" x="4" y="304">kernels</text>
+<circle class="dev" cx="116" cy="281" r="5"/>
+<text class="t" font-size="12" x="124" y="286">1 of 2</text>
+<text class="s" style="font-size:11px" x="111" y="303">steps · PTX</text>
+<circle class="plan" cx="193" cy="281" r="5"/>
+<text class="t" font-size="12" x="201" y="286">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="303">HIP</text>
+<circle class="plan" cx="270" cy="281" r="5"/>
+<text class="t" font-size="12" x="278" y="286">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="303">SYCL,</text>
+<text class="s" style="font-size:11px" x="265" y="318">SPIR-V</text>
+<circle class="plan" cx="347" cy="281" r="5"/>
+<text class="t" font-size="12" x="355" y="286">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="303">Metal</text>
+<text class="s" style="font-size:11px" x="342" y="318">shaders</text>
+<circle class="plan" cx="424" cy="281" r="5"/>
+<text class="t" font-size="12" x="432" y="286">Roadmap</text>
+<text class="s" style="font-size:11px" x="419" y="303">Pallas</text>
+<circle class="plan" cx="501" cy="281" r="5"/>
+<text class="t" font-size="12" x="509" y="286">Roadmap</text>
+<text class="s" style="font-size:11px" x="496" y="303">NKI</text>
+<circle class="na" cx="578" cy="281" r="4.3"/>
+<text class="t" font-size="12" x="586" y="286">n/a</text>
+<circle class="na" cx="655" cy="281" r="4.3"/>
+<text class="t" font-size="12" x="663" y="286">n/a</text>
+<circle class="na" cx="732" cy="281" r="4.3"/>
+<text class="t" font-size="12" x="740" y="286">n/a</text>
+<path class="l" d="M0 326.5H800"/>
+<text class="t b" font-size="12" x="4" y="346">Copy data in</text>
+<text class="t b" font-size="12" x="4" y="364">and out</text>
+<circle class="dev" cx="116" cy="341" r="5"/>
+<text class="t" font-size="12" x="124" y="346">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="363">steps ·</text>
+<text class="s" style="font-size:11px" x="111" y="378">CUDA driver</text>
+<circle class="plan" cx="193" cy="341" r="5"/>
+<text class="t" font-size="12" x="201" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="363">HIP</text>
+<circle class="plan" cx="270" cy="341" r="5"/>
+<text class="t" font-size="12" x="278" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="363">Level Zero</text>
+<circle class="plan" cx="347" cy="341" r="5"/>
+<text class="t" font-size="12" x="355" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="363">Metal</text>
+<text class="s" style="font-size:11px" x="342" y="378">buffers</text>
+<circle class="plan" cx="424" cy="341" r="5"/>
+<text class="t" font-size="12" x="432" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="419" y="363">PJRT</text>
+<text class="s" style="font-size:11px" x="419" y="378">buffers</text>
+<circle class="plan" cx="501" cy="341" r="5"/>
+<text class="t" font-size="12" x="509" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="496" y="363">Neuron</text>
+<text class="s" style="font-size:11px" x="496" y="378">runtime</text>
+<circle class="na" cx="578" cy="341" r="4.3"/>
+<text class="t" font-size="12" x="586" y="346">n/a</text>
+<circle class="plan" cx="655" cy="341" r="5"/>
+<text class="t" font-size="12" x="663" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="650" y="363">buffer</text>
+<text class="s" style="font-size:11px" x="650" y="378">protocol</text>
+<circle class="plan" cx="732" cy="341" r="5"/>
+<text class="t" font-size="12" x="740" y="346">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="363">tensors</text>
+<path class="l" d="M0 386.5H800"/>
+<rect class="odd" y="387" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="406">Share memory,</text>
+<text class="t b" font-size="12" x="4" y="424">no copy</text>
+<circle class="plan" cx="116" cy="401" r="5"/>
+<text class="t" font-size="12" x="124" y="406">Roadmap</text>
+<text class="s" style="font-size:11px" x="111" y="423">managed</text>
+<text class="s" style="font-size:11px" x="111" y="438">memory</text>
+<circle class="plan" cx="193" cy="401" r="5"/>
+<text class="t" font-size="12" x="201" y="406">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="423">managed</text>
+<text class="s" style="font-size:11px" x="188" y="438">memory</text>
+<circle class="plan" cx="270" cy="401" r="5"/>
+<text class="t" font-size="12" x="278" y="406">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="423">shared USM</text>
+<circle class="plan" cx="347" cy="401" r="5"/>
+<text class="t" font-size="12" x="355" y="406">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="423">shared</text>
+<text class="s" style="font-size:11px" x="342" y="438">buffers</text>
+<circle class="na" cx="424" cy="401" r="4.3"/>
+<text class="t" font-size="12" x="432" y="406">n/a</text>
+<circle class="na" cx="501" cy="401" r="4.3"/>
+<text class="t" font-size="12" x="509" y="406">n/a</text>
+<circle class="na" cx="578" cy="401" r="4.3"/>
+<text class="t" font-size="12" x="586" y="406">n/a</text>
+<circle class="plan" cx="655" cy="401" r="5"/>
+<text class="t" font-size="12" x="663" y="406">Roadmap</text>
+<text class="s" style="font-size:11px" x="650" y="423">NumPy,</text>
+<text class="s" style="font-size:11px" x="650" y="438">DLPack</text>
+<circle class="plan" cx="732" cy="401" r="5"/>
+<text class="t" font-size="12" x="740" y="406">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="423">DLPack</text>
+<path class="l" d="M0 446.5H800"/>
+<text class="t b" font-size="12" x="4" y="466">Pinned memory</text>
+<text class="t b" font-size="12" x="4" y="484">for fast copies</text>
+<circle class="dev" cx="116" cy="461" r="5"/>
+<text class="t" font-size="12" x="124" y="466">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="483">steps · Rust</text>
+<text class="s" style="font-size:11px" x="111" y="498">host today</text>
+<circle class="plan" cx="193" cy="461" r="5"/>
+<text class="t" font-size="12" x="201" y="466">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="483">HIP</text>
+<circle class="plan" cx="270" cy="461" r="5"/>
+<text class="t" font-size="12" x="278" y="466">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="483">Level Zero</text>
+<circle class="na" cx="347" cy="461" r="4.3"/>
+<text class="t" font-size="12" x="355" y="466">n/a</text>
+<circle class="na" cx="424" cy="461" r="4.3"/>
+<text class="t" font-size="12" x="432" y="466">n/a</text>
+<circle class="na" cx="501" cy="461" r="4.3"/>
+<text class="t" font-size="12" x="509" y="466">n/a</text>
+<circle class="na" cx="578" cy="461" r="4.3"/>
+<text class="t" font-size="12" x="586" y="466">n/a</text>
+<circle class="na" cx="655" cy="461" r="4.3"/>
+<text class="t" font-size="12" x="663" y="466">n/a</text>
+<circle class="plan" cx="732" cy="461" r="5"/>
+<text class="t" font-size="12" x="740" y="466">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="483">pin_memory</text>
+<path class="l" d="M0 506.5H800"/>
+<rect class="odd" y="507" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="526">Launch without</text>
+<text class="t b" font-size="12" x="4" y="544">waiting</text>
+<circle class="dev" cx="116" cy="521" r="5"/>
+<text class="t" font-size="12" x="124" y="526">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="543">steps ·</text>
+<text class="s" style="font-size:11px" x="111" y="558">streams</text>
+<circle class="plan" cx="193" cy="521" r="5"/>
+<text class="t" font-size="12" x="201" y="526">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="543">streams</text>
+<circle class="plan" cx="270" cy="521" r="5"/>
+<text class="t" font-size="12" x="278" y="526">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="543">command</text>
+<text class="s" style="font-size:11px" x="265" y="558">lists</text>
+<circle class="plan" cx="347" cy="521" r="5"/>
+<text class="t" font-size="12" x="355" y="526">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="543">command</text>
+<text class="s" style="font-size:11px" x="342" y="558">queues</text>
+<circle class="plan" cx="424" cy="521" r="5"/>
+<text class="t" font-size="12" x="432" y="526">Roadmap</text>
+<text class="s" style="font-size:11px" x="419" y="543">PJRT</text>
+<circle class="plan" cx="501" cy="521" r="5"/>
+<text class="t" font-size="12" x="509" y="526">Roadmap</text>
+<text class="s" style="font-size:11px" x="496" y="543">Neuron</text>
+<text class="s" style="font-size:11px" x="496" y="558">runtime</text>
+<circle class="na" cx="578" cy="521" r="4.3"/>
+<text class="t" font-size="12" x="586" y="526">n/a</text>
+<circle class="na" cx="655" cy="521" r="4.3"/>
+<text class="t" font-size="12" x="663" y="526">n/a</text>
+<circle class="plan" cx="732" cy="521" r="5"/>
+<text class="t" font-size="12" x="740" y="526">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="543">device</text>
+<text class="s" style="font-size:11px" x="727" y="558">streams</text>
+<path class="l" d="M0 566.5H800"/>
+<text class="t b" font-size="12" x="4" y="586">Wait for work</text>
+<text class="t b" font-size="12" x="4" y="604">and time it</text>
+<circle class="dev" cx="116" cy="581" r="5"/>
+<text class="t" font-size="12" x="124" y="586">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="603">steps ·</text>
+<text class="s" style="font-size:11px" x="111" y="618">events</text>
+<circle class="plan" cx="193" cy="581" r="5"/>
+<text class="t" font-size="12" x="201" y="586">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="603">events</text>
+<circle class="plan" cx="270" cy="581" r="5"/>
+<text class="t" font-size="12" x="278" y="586">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="603">events</text>
+<circle class="plan" cx="347" cy="581" r="5"/>
+<text class="t" font-size="12" x="355" y="586">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="603">shared</text>
+<text class="s" style="font-size:11px" x="342" y="618">events</text>
+<circle class="plan" cx="424" cy="581" r="5"/>
+<text class="t" font-size="12" x="432" y="586">Roadmap</text>
+<text class="s" style="font-size:11px" x="419" y="603">PJRT</text>
+<circle class="plan" cx="501" cy="581" r="5"/>
+<text class="t" font-size="12" x="509" y="586">Roadmap</text>
+<text class="s" style="font-size:11px" x="496" y="603">Neuron</text>
+<text class="s" style="font-size:11px" x="496" y="618">runtime</text>
+<circle class="na" cx="578" cy="581" r="4.3"/>
+<text class="t" font-size="12" x="586" y="586">n/a</text>
+<circle class="na" cx="655" cy="581" r="4.3"/>
+<text class="t" font-size="12" x="663" y="586">n/a</text>
+<circle class="plan" cx="732" cy="581" r="5"/>
+<text class="t" font-size="12" x="740" y="586">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="603">device</text>
+<text class="s" style="font-size:11px" x="727" y="618">events</text>
+<path class="l" d="M0 626.5H800"/>
+<rect class="odd" y="627" width="800" height="75"/>
+<text class="t b" font-size="12" x="4" y="646">Shared memory</text>
+<text class="t b" font-size="12" x="4" y="664">and barriers</text>
+<circle class="dev" cx="116" cy="641" r="5"/>
+<text class="t" font-size="12" x="124" y="646">1 of 2</text>
+<text class="s" style="font-size:11px" x="111" y="663">steps ·</text>
+<text class="s" style="font-size:11px" x="111" y="678">thread</text>
+<text class="s" style="font-size:11px" x="111" y="693">blocks</text>
+<circle class="plan" cx="193" cy="641" r="5"/>
+<text class="t" font-size="12" x="201" y="646">Roadmap</text>
+<text class="s" style="font-size:11px" x="188" y="663">work groups</text>
+<circle class="plan" cx="270" cy="641" r="5"/>
+<text class="t" font-size="12" x="278" y="646">Roadmap</text>
+<text class="s" style="font-size:11px" x="265" y="663">work groups</text>
+<circle class="plan" cx="347" cy="641" r="5"/>
+<text class="t" font-size="12" x="355" y="646">Roadmap</text>
+<text class="s" style="font-size:11px" x="342" y="663">thread</text>
+<text class="s" style="font-size:11px" x="342" y="678">groups</text>
+<circle class="na" cx="424" cy="641" r="4.3"/>
+<text class="t" font-size="12" x="432" y="646">n/a</text>
+<circle class="na" cx="501" cy="641" r="4.3"/>
+<text class="t" font-size="12" x="509" y="646">n/a</text>
+<circle class="na" cx="578" cy="641" r="4.3"/>
+<text class="t" font-size="12" x="586" y="646">n/a</text>
+<circle class="na" cx="655" cy="641" r="4.3"/>
+<text class="t" font-size="12" x="663" y="646">n/a</text>
+<circle class="na" cx="732" cy="641" r="4.3"/>
+<text class="t" font-size="12" x="740" y="646">n/a</text>
+<path class="l" d="M0 701.5H800"/>
+<text class="t b" font-size="12" x="4" y="721">Atomic</text>
+<text class="t b" font-size="12" x="4" y="739">operations</text>
+<circle class="dev" cx="116" cy="716" r="5"/>
+<text class="t" font-size="12" x="124" y="721">1 of 3</text>
+<text class="s" style="font-size:11px" x="111" y="738">steps ·</text>
+<text class="s" style="font-size:11px" x="111" y="753">model only</text>
+<circle class="plan" cx="193" cy="716" r="5"/>
+<text class="t" font-size="12" x="201" y="721">Roadmap</text>
+<circle class="plan" cx="270" cy="716" r="5"/>
+<text class="t" font-size="12" x="278" y="721">Roadmap</text>
+<circle class="plan" cx="347" cy="716" r="5"/>
+<text class="t" font-size="12" x="355" y="721">Roadmap</text>
+<circle class="na" cx="424" cy="716" r="4.3"/>
+<text class="t" font-size="12" x="432" y="721">n/a</text>
+<circle class="na" cx="501" cy="716" r="4.3"/>
+<text class="t" font-size="12" x="509" y="721">n/a</text>
+<circle class="plan" cx="578" cy="716" r="5"/>
+<text class="t" font-size="12" x="586" y="721">Roadmap</text>
+<text class="s" style="font-size:11px" x="573" y="738">A extension</text>
+<circle class="na" cx="655" cy="716" r="4.3"/>
+<text class="t" font-size="12" x="663" y="721">n/a</text>
+<circle class="na" cx="732" cy="716" r="4.3"/>
+<text class="t" font-size="12" x="740" y="721">n/a</text>
+<path class="l" d="M0 761.5H800"/>
+<rect class="odd" y="762" width="800" height="48"/>
+<text class="t b" font-size="12" x="4" y="781">Clear errors</text>
+<text class="t b" font-size="12" x="4" y="799">from the chip</text>
+<circle class="plan" cx="116" cy="776" r="5"/>
+<text class="t" font-size="12" x="124" y="781">Roadmap</text>
+<circle class="plan" cx="193" cy="776" r="5"/>
+<text class="t" font-size="12" x="201" y="781">Roadmap</text>
+<circle class="plan" cx="270" cy="776" r="5"/>
+<text class="t" font-size="12" x="278" y="781">Roadmap</text>
+<circle class="plan" cx="347" cy="776" r="5"/>
+<text class="t" font-size="12" x="355" y="781">Roadmap</text>
+<circle class="plan" cx="424" cy="776" r="5"/>
+<text class="t" font-size="12" x="432" y="781">Roadmap</text>
+<circle class="plan" cx="501" cy="776" r="5"/>
+<text class="t" font-size="12" x="509" y="781">Roadmap</text>
+<circle class="na" cx="578" cy="776" r="4.3"/>
+<text class="t" font-size="12" x="586" y="781">n/a</text>
+<circle class="plan" cx="655" cy="776" r="5"/>
+<text class="t" font-size="12" x="663" y="781">Roadmap</text>
+<text class="s" style="font-size:11px" x="650" y="798">exceptions</text>
+<circle class="plan" cx="732" cy="776" r="5"/>
+<text class="t" font-size="12" x="740" y="781">Roadmap</text>
+<text class="s" style="font-size:11px" x="727" y="798">exceptions</text>
+<path class="l" d="M0 809.5H800"/>
+<path class="l" d="M0.5 0V810"/>
+<path class="l" d="M107 0V810"/>
+<path class="l" d="M184 0V810"/>
+<path class="l" d="M261 0V810"/>
+<path class="l" d="M338 0V810"/>
+<path class="l" d="M415 0V810"/>
+<path class="l" d="M492 0V810"/>
+<path class="l" d="M569 0V810"/>
+<path class="l" d="M646 0V810"/>
+<path class="l" d="M723 0V810"/>
+<path class="l" d="M799.5 0V810"/>
 </svg>

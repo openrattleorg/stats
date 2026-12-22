@@ -16,9 +16,11 @@
 <circle class="yes" cx="181" cy="62" r="5"/>
 <text class="t" x="191" y="67">Done</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">In dev</text>
+<text class="t" x="281" y="67">2 of 3</text>
+<text class="s" x="266" y="84">steps</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
-<text class="t" x="371" y="67">In dev</text>
+<text class="t" x="371" y="67">2 of 3</text>
+<text class="s" x="356" y="84">steps</text>
 <circle class="plan" cx="451" cy="62" r="5"/>
 <text class="t" x="461" y="67">Roadmap</text>
 <circle class="plan" cx="541" cy="62" r="5"/>
@@ -35,9 +37,11 @@
 <circle class="yes" cx="181" cy="128" r="5"/>
 <text class="t" x="191" y="133">Done</text>
 <circle class="dev" cx="271" cy="128" r="5"/>
-<text class="t" x="281" y="133">In dev</text>
+<text class="t" x="281" y="133">2 of 3</text>
+<text class="s" x="266" y="150">steps</text>
 <circle class="dev" cx="361" cy="128" r="5"/>
-<text class="t" x="371" y="133">In dev</text>
+<text class="t" x="371" y="133">2 of 3</text>
+<text class="s" x="356" y="150">steps</text>
 <circle class="plan" cx="451" cy="128" r="5"/>
 <text class="t" x="461" y="133">Roadmap</text>
 <circle class="plan" cx="541" cy="128" r="5"/>
@@ -53,9 +57,11 @@
 <circle class="yes" cx="181" cy="194" r="5"/>
 <text class="t" x="191" y="199">Done</text>
 <circle class="dev" cx="271" cy="194" r="5"/>
-<text class="t" x="281" y="199">In dev</text>
+<text class="t" x="281" y="199">2 of 3</text>
+<text class="s" x="266" y="216">steps</text>
 <circle class="dev" cx="361" cy="194" r="5"/>
-<text class="t" x="371" y="199">In dev</text>
+<text class="t" x="371" y="199">2 of 3</text>
+<text class="s" x="356" y="216">steps</text>
 <circle class="plan" cx="451" cy="194" r="5"/>
 <text class="t" x="461" y="199">Roadmap</text>
 <circle class="plan" cx="541" cy="194" r="5"/>
@@ -73,9 +79,11 @@
 <circle class="yes" cx="181" cy="260" r="5"/>
 <text class="t" x="191" y="265">Done</text>
 <circle class="dev" cx="271" cy="260" r="5"/>
-<text class="t" x="281" y="265">In dev</text>
+<text class="t" x="281" y="265">2 of 3</text>
+<text class="s" x="266" y="282">steps</text>
 <circle class="dev" cx="361" cy="260" r="5"/>
-<text class="t" x="371" y="265">In dev</text>
+<text class="t" x="371" y="265">2 of 3</text>
+<text class="s" x="356" y="282">steps</text>
 <circle class="plan" cx="451" cy="260" r="5"/>
 <text class="t" x="461" y="265">Roadmap</text>
 <circle class="plan" cx="541" cy="260" r="5"/>
@@ -91,9 +99,11 @@
 <circle class="yes" cx="181" cy="344" r="5"/>
 <text class="t" x="191" y="349">Done</text>
 <circle class="dev" cx="271" cy="344" r="5"/>
-<text class="t" x="281" y="349">In dev</text>
+<text class="t" x="281" y="349">2 of 3</text>
+<text class="s" x="266" y="366">steps</text>
 <circle class="dev" cx="361" cy="344" r="5"/>
-<text class="t" x="371" y="349">In dev</text>
+<text class="t" x="371" y="349">2 of 3</text>
+<text class="s" x="356" y="366">steps</text>
 <circle class="plan" cx="451" cy="344" r="5"/>
 <text class="t" x="461" y="349">Roadmap</text>
 <circle class="plan" cx="541" cy="344" r="5"/>
@@ -111,9 +121,11 @@
 <circle class="yes" cx="181" cy="410" r="5"/>
 <text class="t" x="191" y="415">Done</text>
 <circle class="dev" cx="271" cy="410" r="5"/>
-<text class="t" x="281" y="415">In dev</text>
+<text class="t" x="281" y="415">2 of 3</text>
+<text class="s" x="266" y="432">steps</text>
 <circle class="dev" cx="361" cy="410" r="5"/>
-<text class="t" x="371" y="415">In dev</text>
+<text class="t" x="371" y="415">2 of 3</text>
+<text class="s" x="356" y="432">steps</text>
 <circle class="plan" cx="451" cy="410" r="5"/>
 <text class="t" x="461" y="415">Roadmap</text>
 <circle class="plan" cx="541" cy="410" r="5"/>
@@ -128,9 +140,11 @@
 <circle class="yes" cx="181" cy="494" r="5"/>
 <text class="t" x="191" y="499">Done</text>
 <circle class="dev" cx="271" cy="494" r="5"/>
-<text class="t" x="281" y="499">In dev</text>
+<text class="t" x="281" y="499">2 of 3</text>
+<text class="s" x="266" y="516">steps</text>
 <circle class="dev" cx="361" cy="494" r="5"/>
-<text class="t" x="371" y="499">In dev</text>
+<text class="t" x="371" y="499">2 of 3</text>
+<text class="s" x="356" y="516">steps</text>
 <circle class="plan" cx="451" cy="494" r="5"/>
 <text class="t" x="461" y="499">Roadmap</text>
 <circle class="plan" cx="541" cy="494" r="5"/>
@@ -148,9 +162,11 @@
 <circle class="yes" cx="181" cy="542" r="5"/>
 <text class="t" x="191" y="547">Done</text>
 <circle class="dev" cx="271" cy="542" r="5"/>
-<text class="t" x="281" y="547">In dev</text>
+<text class="t" x="281" y="547">2 of 3</text>
+<text class="s" x="266" y="564">steps</text>
 <circle class="dev" cx="361" cy="542" r="5"/>
-<text class="t" x="371" y="547">In dev</text>
+<text class="t" x="371" y="547">2 of 3</text>
+<text class="s" x="356" y="564">steps</text>
 <circle class="plan" cx="451" cy="542" r="5"/>
 <text class="t" x="461" y="547">Roadmap</text>
 <circle class="plan" cx="541" cy="542" r="5"/>
@@ -166,9 +182,11 @@
 <circle class="yes" cx="181" cy="626" r="5"/>
 <text class="t" x="191" y="631">Done</text>
 <circle class="dev" cx="271" cy="626" r="5"/>
-<text class="t" x="281" y="631">In dev</text>
+<text class="t" x="281" y="631">2 of 3</text>
+<text class="s" x="266" y="648">steps</text>
 <circle class="dev" cx="361" cy="626" r="5"/>
-<text class="t" x="371" y="631">In dev</text>
+<text class="t" x="371" y="631">2 of 3</text>
+<text class="s" x="356" y="648">steps</text>
 <circle class="plan" cx="451" cy="626" r="5"/>
 <text class="t" x="461" y="631">Roadmap</text>
 <circle class="plan" cx="541" cy="626" r="5"/>

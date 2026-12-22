@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="612" viewBox="0 0 800 612" role="img"><title>Front end and UI: every feature on every platform, Ready-made components</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="612"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="627" viewBox="0 0 800 627" role="img"><title>Front end and UI: every feature on every platform, Ready-made components</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="627"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="48"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="176" y="19">Shared</text>
@@ -17,9 +17,11 @@
 <circle class="yes" cx="181" cy="62" r="5"/>
 <text class="t" x="191" y="67">Done</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">In dev</text>
+<text class="t" x="281" y="67">2 of 3</text>
+<text class="s" x="266" y="84">steps</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
-<text class="t" x="371" y="67">In dev</text>
+<text class="t" x="371" y="67">2 of 3</text>
+<text class="s" x="356" y="84">steps</text>
 <circle class="plan" cx="451" cy="62" r="5"/>
 <text class="t" x="461" y="67">Roadmap</text>
 <circle class="plan" cx="541" cy="62" r="5"/>
@@ -29,14 +31,16 @@
 <circle class="plan" cx="721" cy="62" r="5"/>
 <text class="t" x="731" y="67">Roadmap</text>
 <path class="l" d="M0 131.5H800"/>
-<rect class="odd" y="132" width="800" height="30"/>
+<rect class="odd" y="132" width="800" height="45"/>
 <text class="t b" x="6" y="151">Accessible tabs</text>
 <circle class="yes" cx="181" cy="146" r="5"/>
 <text class="t" x="191" y="151">Done</text>
 <circle class="dev" cx="271" cy="146" r="5"/>
-<text class="t" x="281" y="151">In dev</text>
+<text class="t" x="281" y="151">2 of 3</text>
+<text class="s" x="266" y="168">steps</text>
 <circle class="dev" cx="361" cy="146" r="5"/>
-<text class="t" x="371" y="151">In dev</text>
+<text class="t" x="371" y="151">2 of 3</text>
+<text class="s" x="356" y="168">steps</text>
 <circle class="plan" cx="451" cy="146" r="5"/>
 <text class="t" x="461" y="151">Roadmap</text>
 <circle class="plan" cx="541" cy="146" r="5"/>
@@ -45,217 +49,219 @@
 <text class="t" x="641" y="151">Roadmap</text>
 <circle class="plan" cx="721" cy="146" r="5"/>
 <text class="t" x="731" y="151">Roadmap</text>
-<path class="l" d="M0 161.5H800"/>
-<text class="t b" x="6" y="181">An accessible</text>
-<text class="t b" x="6" y="199">accordion</text>
-<circle class="yes" cx="181" cy="176" r="5"/>
-<text class="t" x="191" y="181">Done</text>
-<circle class="dev" cx="271" cy="176" r="5"/>
-<text class="t" x="281" y="181">In dev</text>
-<circle class="dev" cx="361" cy="176" r="5"/>
-<text class="t" x="371" y="181">In dev</text>
-<circle class="plan" cx="451" cy="176" r="5"/>
-<text class="t" x="461" y="181">Roadmap</text>
-<circle class="plan" cx="541" cy="176" r="5"/>
-<text class="t" x="551" y="181">Roadmap</text>
-<circle class="plan" cx="631" cy="176" r="5"/>
-<text class="t" x="641" y="181">Roadmap</text>
-<circle class="plan" cx="721" cy="176" r="5"/>
-<text class="t" x="731" y="181">Roadmap</text>
-<path class="l" d="M0 209.5H800"/>
-<rect class="odd" y="210" width="800" height="30"/>
-<text class="t b" x="6" y="229">Progress bar</text>
-<circle class="plan" cx="181" cy="224" r="5"/>
-<text class="t" x="191" y="229">Roadmap</text>
-<circle class="plan" cx="271" cy="224" r="5"/>
-<text class="t" x="281" y="229">Roadmap</text>
-<circle class="plan" cx="361" cy="224" r="5"/>
-<text class="t" x="371" y="229">Roadmap</text>
-<circle class="plan" cx="451" cy="224" r="5"/>
-<text class="t" x="461" y="229">Roadmap</text>
-<circle class="plan" cx="541" cy="224" r="5"/>
-<text class="t" x="551" y="229">Roadmap</text>
-<circle class="plan" cx="631" cy="224" r="5"/>
-<text class="t" x="641" y="229">Roadmap</text>
-<circle class="plan" cx="721" cy="224" r="5"/>
-<text class="t" x="731" y="229">Roadmap</text>
-<path class="l" d="M0 239.5H800"/>
-<text class="t b" x="6" y="259">Loading spinner and</text>
-<text class="t b" x="6" y="277">skeleton</text>
-<circle class="plan" cx="181" cy="254" r="5"/>
-<text class="t" x="191" y="259">Roadmap</text>
-<circle class="plan" cx="271" cy="254" r="5"/>
-<text class="t" x="281" y="259">Roadmap</text>
-<circle class="plan" cx="361" cy="254" r="5"/>
-<text class="t" x="371" y="259">Roadmap</text>
-<circle class="plan" cx="451" cy="254" r="5"/>
-<text class="t" x="461" y="259">Roadmap</text>
-<circle class="plan" cx="541" cy="254" r="5"/>
-<text class="t" x="551" y="259">Roadmap</text>
-<circle class="plan" cx="631" cy="254" r="5"/>
-<text class="t" x="641" y="259">Roadmap</text>
-<circle class="plan" cx="721" cy="254" r="5"/>
-<text class="t" x="731" y="259">Roadmap</text>
-<path class="l" d="M0 287.5H800"/>
-<rect class="odd" y="288" width="800" height="30"/>
-<text class="t b" x="6" y="307">Avatar and badge</text>
-<circle class="plan" cx="181" cy="302" r="5"/>
-<text class="t" x="191" y="307">Roadmap</text>
-<circle class="plan" cx="271" cy="302" r="5"/>
-<text class="t" x="281" y="307">Roadmap</text>
-<circle class="plan" cx="361" cy="302" r="5"/>
-<text class="t" x="371" y="307">Roadmap</text>
-<circle class="plan" cx="451" cy="302" r="5"/>
-<text class="t" x="461" y="307">Roadmap</text>
-<circle class="plan" cx="541" cy="302" r="5"/>
-<text class="t" x="551" y="307">Roadmap</text>
-<circle class="plan" cx="631" cy="302" r="5"/>
-<text class="t" x="641" y="307">Roadmap</text>
-<circle class="plan" cx="721" cy="302" r="5"/>
-<text class="t" x="731" y="307">Roadmap</text>
-<path class="l" d="M0 317.5H800"/>
-<text class="t b" x="6" y="337">Breadcrumb</text>
-<circle class="plan" cx="181" cy="332" r="5"/>
-<text class="t" x="191" y="337">Roadmap</text>
-<circle class="plan" cx="271" cy="332" r="5"/>
-<text class="t" x="281" y="337">Roadmap</text>
-<circle class="plan" cx="361" cy="332" r="5"/>
-<text class="t" x="371" y="337">Roadmap</text>
-<circle class="plan" cx="451" cy="332" r="5"/>
-<text class="t" x="461" y="337">Roadmap</text>
-<circle class="plan" cx="541" cy="332" r="5"/>
-<text class="t" x="551" y="337">Roadmap</text>
-<circle class="plan" cx="631" cy="332" r="5"/>
-<text class="t" x="641" y="337">Roadmap</text>
-<circle class="plan" cx="721" cy="332" r="5"/>
-<text class="t" x="731" y="337">Roadmap</text>
-<path class="l" d="M0 347.5H800"/>
-<rect class="odd" y="348" width="800" height="30"/>
-<text class="t b" x="6" y="367">Pagination</text>
-<circle class="plan" cx="181" cy="362" r="5"/>
-<text class="t" x="191" y="367">Roadmap</text>
-<circle class="plan" cx="271" cy="362" r="5"/>
-<text class="t" x="281" y="367">Roadmap</text>
-<circle class="plan" cx="361" cy="362" r="5"/>
-<text class="t" x="371" y="367">Roadmap</text>
-<circle class="plan" cx="451" cy="362" r="5"/>
-<text class="t" x="461" y="367">Roadmap</text>
-<circle class="plan" cx="541" cy="362" r="5"/>
-<text class="t" x="551" y="367">Roadmap</text>
-<circle class="plan" cx="631" cy="362" r="5"/>
-<text class="t" x="641" y="367">Roadmap</text>
-<circle class="plan" cx="721" cy="362" r="5"/>
-<text class="t" x="731" y="367">Roadmap</text>
-<path class="l" d="M0 377.5H800"/>
-<text class="t b" x="6" y="397">Navigation menu and</text>
-<text class="t b" x="6" y="415">sidebar</text>
-<circle class="plan" cx="181" cy="392" r="5"/>
-<text class="t" x="191" y="397">Roadmap</text>
-<circle class="plan" cx="271" cy="392" r="5"/>
-<text class="t" x="281" y="397">Roadmap</text>
-<circle class="plan" cx="361" cy="392" r="5"/>
-<text class="t" x="371" y="397">Roadmap</text>
-<circle class="plan" cx="451" cy="392" r="5"/>
-<text class="t" x="461" y="397">Roadmap</text>
-<circle class="plan" cx="541" cy="392" r="5"/>
-<text class="t" x="551" y="397">Roadmap</text>
-<circle class="plan" cx="631" cy="392" r="5"/>
-<text class="t" x="641" y="397">Roadmap</text>
-<circle class="plan" cx="721" cy="392" r="5"/>
-<text class="t" x="731" y="397">Roadmap</text>
-<path class="l" d="M0 425.5H800"/>
-<rect class="odd" y="426" width="800" height="48"/>
-<text class="t b" x="6" y="445">Toolbar and toggle</text>
-<text class="t b" x="6" y="463">group</text>
-<circle class="plan" cx="181" cy="440" r="5"/>
-<text class="t" x="191" y="445">Roadmap</text>
-<circle class="plan" cx="271" cy="440" r="5"/>
-<text class="t" x="281" y="445">Roadmap</text>
-<circle class="plan" cx="361" cy="440" r="5"/>
-<text class="t" x="371" y="445">Roadmap</text>
-<circle class="plan" cx="451" cy="440" r="5"/>
-<text class="t" x="461" y="445">Roadmap</text>
-<circle class="plan" cx="541" cy="440" r="5"/>
-<text class="t" x="551" y="445">Roadmap</text>
-<circle class="plan" cx="631" cy="440" r="5"/>
-<text class="t" x="641" y="445">Roadmap</text>
-<circle class="plan" cx="721" cy="440" r="5"/>
-<text class="t" x="731" y="445">Roadmap</text>
-<path class="l" d="M0 473.5H800"/>
-<text class="t b" x="6" y="493">Table with sorting</text>
-<text class="t b" x="6" y="511">and filters</text>
-<circle class="plan" cx="181" cy="488" r="5"/>
-<text class="t" x="191" y="493">Roadmap</text>
-<circle class="plan" cx="271" cy="488" r="5"/>
-<text class="t" x="281" y="493">Roadmap</text>
-<circle class="plan" cx="361" cy="488" r="5"/>
-<text class="t" x="371" y="493">Roadmap</text>
-<circle class="plan" cx="451" cy="488" r="5"/>
-<text class="t" x="461" y="493">Roadmap</text>
-<circle class="plan" cx="541" cy="488" r="5"/>
-<text class="t" x="551" y="493">Roadmap</text>
-<circle class="plan" cx="631" cy="488" r="5"/>
-<text class="t" x="641" y="493">Roadmap</text>
-<circle class="plan" cx="721" cy="488" r="5"/>
-<text class="t" x="731" y="493">Roadmap</text>
-<path class="l" d="M0 521.5H800"/>
-<rect class="odd" y="522" width="800" height="30"/>
-<text class="t b" x="6" y="541">Tree view</text>
-<circle class="plan" cx="181" cy="536" r="5"/>
-<text class="t" x="191" y="541">Roadmap</text>
-<circle class="plan" cx="271" cy="536" r="5"/>
-<text class="t" x="281" y="541">Roadmap</text>
-<circle class="plan" cx="361" cy="536" r="5"/>
-<text class="t" x="371" y="541">Roadmap</text>
-<circle class="plan" cx="451" cy="536" r="5"/>
-<text class="t" x="461" y="541">Roadmap</text>
-<circle class="plan" cx="541" cy="536" r="5"/>
-<text class="t" x="551" y="541">Roadmap</text>
-<circle class="plan" cx="631" cy="536" r="5"/>
-<text class="t" x="641" y="541">Roadmap</text>
-<circle class="plan" cx="721" cy="536" r="5"/>
-<text class="t" x="731" y="541">Roadmap</text>
-<path class="l" d="M0 551.5H800"/>
-<text class="t b" x="6" y="571">Carousel</text>
-<circle class="plan" cx="181" cy="566" r="5"/>
-<text class="t" x="191" y="571">Roadmap</text>
-<circle class="plan" cx="271" cy="566" r="5"/>
-<text class="t" x="281" y="571">Roadmap</text>
-<circle class="plan" cx="361" cy="566" r="5"/>
-<text class="t" x="371" y="571">Roadmap</text>
-<circle class="plan" cx="451" cy="566" r="5"/>
-<text class="t" x="461" y="571">Roadmap</text>
-<circle class="plan" cx="541" cy="566" r="5"/>
-<text class="t" x="551" y="571">Roadmap</text>
-<circle class="plan" cx="631" cy="566" r="5"/>
-<text class="t" x="641" y="571">Roadmap</text>
-<circle class="plan" cx="721" cy="566" r="5"/>
-<text class="t" x="731" y="571">Roadmap</text>
-<path class="l" d="M0 581.5H800"/>
-<rect class="odd" y="582" width="800" height="30"/>
-<text class="t b" x="6" y="601">Chart components</text>
-<circle class="plan" cx="181" cy="596" r="5"/>
-<text class="t" x="191" y="601">Roadmap</text>
-<circle class="plan" cx="271" cy="596" r="5"/>
-<text class="t" x="281" y="601">Roadmap</text>
-<circle class="plan" cx="361" cy="596" r="5"/>
-<text class="t" x="371" y="601">Roadmap</text>
-<circle class="plan" cx="451" cy="596" r="5"/>
-<text class="t" x="461" y="601">Roadmap</text>
-<circle class="plan" cx="541" cy="596" r="5"/>
-<text class="t" x="551" y="601">Roadmap</text>
-<circle class="plan" cx="631" cy="596" r="5"/>
-<text class="t" x="641" y="601">Roadmap</text>
-<circle class="plan" cx="721" cy="596" r="5"/>
-<text class="t" x="731" y="601">Roadmap</text>
-<path class="l" d="M0 611.5H800"/>
-<path class="l" d="M0.5 0V612"/>
-<path class="l" d="M170 0V612"/>
-<path class="l" d="M260 0V612"/>
-<path class="l" d="M350 0V612"/>
-<path class="l" d="M440 0V612"/>
-<path class="l" d="M530 0V612"/>
-<path class="l" d="M620 0V612"/>
-<path class="l" d="M710 0V612"/>
-<path class="l" d="M799.5 0V612"/>
+<path class="l" d="M0 176.5H800"/>
+<text class="t b" x="6" y="196">An accessible</text>
+<text class="t b" x="6" y="214">accordion</text>
+<circle class="yes" cx="181" cy="191" r="5"/>
+<text class="t" x="191" y="196">Done</text>
+<circle class="dev" cx="271" cy="191" r="5"/>
+<text class="t" x="281" y="196">2 of 3</text>
+<text class="s" x="266" y="213">steps</text>
+<circle class="dev" cx="361" cy="191" r="5"/>
+<text class="t" x="371" y="196">2 of 3</text>
+<text class="s" x="356" y="213">steps</text>
+<circle class="plan" cx="451" cy="191" r="5"/>
+<text class="t" x="461" y="196">Roadmap</text>
+<circle class="plan" cx="541" cy="191" r="5"/>
+<text class="t" x="551" y="196">Roadmap</text>
+<circle class="plan" cx="631" cy="191" r="5"/>
+<text class="t" x="641" y="196">Roadmap</text>
+<circle class="plan" cx="721" cy="191" r="5"/>
+<text class="t" x="731" y="196">Roadmap</text>
+<path class="l" d="M0 224.5H800"/>
+<rect class="odd" y="225" width="800" height="30"/>
+<text class="t b" x="6" y="244">Progress bar</text>
+<circle class="plan" cx="181" cy="239" r="5"/>
+<text class="t" x="191" y="244">Roadmap</text>
+<circle class="plan" cx="271" cy="239" r="5"/>
+<text class="t" x="281" y="244">Roadmap</text>
+<circle class="plan" cx="361" cy="239" r="5"/>
+<text class="t" x="371" y="244">Roadmap</text>
+<circle class="plan" cx="451" cy="239" r="5"/>
+<text class="t" x="461" y="244">Roadmap</text>
+<circle class="plan" cx="541" cy="239" r="5"/>
+<text class="t" x="551" y="244">Roadmap</text>
+<circle class="plan" cx="631" cy="239" r="5"/>
+<text class="t" x="641" y="244">Roadmap</text>
+<circle class="plan" cx="721" cy="239" r="5"/>
+<text class="t" x="731" y="244">Roadmap</text>
+<path class="l" d="M0 254.5H800"/>
+<text class="t b" x="6" y="274">Loading spinner and</text>
+<text class="t b" x="6" y="292">skeleton</text>
+<circle class="plan" cx="181" cy="269" r="5"/>
+<text class="t" x="191" y="274">Roadmap</text>
+<circle class="plan" cx="271" cy="269" r="5"/>
+<text class="t" x="281" y="274">Roadmap</text>
+<circle class="plan" cx="361" cy="269" r="5"/>
+<text class="t" x="371" y="274">Roadmap</text>
+<circle class="plan" cx="451" cy="269" r="5"/>
+<text class="t" x="461" y="274">Roadmap</text>
+<circle class="plan" cx="541" cy="269" r="5"/>
+<text class="t" x="551" y="274">Roadmap</text>
+<circle class="plan" cx="631" cy="269" r="5"/>
+<text class="t" x="641" y="274">Roadmap</text>
+<circle class="plan" cx="721" cy="269" r="5"/>
+<text class="t" x="731" y="274">Roadmap</text>
+<path class="l" d="M0 302.5H800"/>
+<rect class="odd" y="303" width="800" height="30"/>
+<text class="t b" x="6" y="322">Avatar and badge</text>
+<circle class="plan" cx="181" cy="317" r="5"/>
+<text class="t" x="191" y="322">Roadmap</text>
+<circle class="plan" cx="271" cy="317" r="5"/>
+<text class="t" x="281" y="322">Roadmap</text>
+<circle class="plan" cx="361" cy="317" r="5"/>
+<text class="t" x="371" y="322">Roadmap</text>
+<circle class="plan" cx="451" cy="317" r="5"/>
+<text class="t" x="461" y="322">Roadmap</text>
+<circle class="plan" cx="541" cy="317" r="5"/>
+<text class="t" x="551" y="322">Roadmap</text>
+<circle class="plan" cx="631" cy="317" r="5"/>
+<text class="t" x="641" y="322">Roadmap</text>
+<circle class="plan" cx="721" cy="317" r="5"/>
+<text class="t" x="731" y="322">Roadmap</text>
+<path class="l" d="M0 332.5H800"/>
+<text class="t b" x="6" y="352">Breadcrumb</text>
+<circle class="plan" cx="181" cy="347" r="5"/>
+<text class="t" x="191" y="352">Roadmap</text>
+<circle class="plan" cx="271" cy="347" r="5"/>
+<text class="t" x="281" y="352">Roadmap</text>
+<circle class="plan" cx="361" cy="347" r="5"/>
+<text class="t" x="371" y="352">Roadmap</text>
+<circle class="plan" cx="451" cy="347" r="5"/>
+<text class="t" x="461" y="352">Roadmap</text>
+<circle class="plan" cx="541" cy="347" r="5"/>
+<text class="t" x="551" y="352">Roadmap</text>
+<circle class="plan" cx="631" cy="347" r="5"/>
+<text class="t" x="641" y="352">Roadmap</text>
+<circle class="plan" cx="721" cy="347" r="5"/>
+<text class="t" x="731" y="352">Roadmap</text>
+<path class="l" d="M0 362.5H800"/>
+<rect class="odd" y="363" width="800" height="30"/>
+<text class="t b" x="6" y="382">Pagination</text>
+<circle class="plan" cx="181" cy="377" r="5"/>
+<text class="t" x="191" y="382">Roadmap</text>
+<circle class="plan" cx="271" cy="377" r="5"/>
+<text class="t" x="281" y="382">Roadmap</text>
+<circle class="plan" cx="361" cy="377" r="5"/>
+<text class="t" x="371" y="382">Roadmap</text>
+<circle class="plan" cx="451" cy="377" r="5"/>
+<text class="t" x="461" y="382">Roadmap</text>
+<circle class="plan" cx="541" cy="377" r="5"/>
+<text class="t" x="551" y="382">Roadmap</text>
+<circle class="plan" cx="631" cy="377" r="5"/>
+<text class="t" x="641" y="382">Roadmap</text>
+<circle class="plan" cx="721" cy="377" r="5"/>
+<text class="t" x="731" y="382">Roadmap</text>
+<path class="l" d="M0 392.5H800"/>
+<text class="t b" x="6" y="412">Navigation menu and</text>
+<text class="t b" x="6" y="430">sidebar</text>
+<circle class="plan" cx="181" cy="407" r="5"/>
+<text class="t" x="191" y="412">Roadmap</text>
+<circle class="plan" cx="271" cy="407" r="5"/>
+<text class="t" x="281" y="412">Roadmap</text>
+<circle class="plan" cx="361" cy="407" r="5"/>
+<text class="t" x="371" y="412">Roadmap</text>
+<circle class="plan" cx="451" cy="407" r="5"/>
+<text class="t" x="461" y="412">Roadmap</text>
+<circle class="plan" cx="541" cy="407" r="5"/>
+<text class="t" x="551" y="412">Roadmap</text>
+<circle class="plan" cx="631" cy="407" r="5"/>
+<text class="t" x="641" y="412">Roadmap</text>
+<circle class="plan" cx="721" cy="407" r="5"/>
+<text class="t" x="731" y="412">Roadmap</text>
+<path class="l" d="M0 440.5H800"/>
+<rect class="odd" y="441" width="800" height="48"/>
+<text class="t b" x="6" y="460">Toolbar and toggle</text>
+<text class="t b" x="6" y="478">group</text>
+<circle class="plan" cx="181" cy="455" r="5"/>
+<text class="t" x="191" y="460">Roadmap</text>
+<circle class="plan" cx="271" cy="455" r="5"/>
+<text class="t" x="281" y="460">Roadmap</text>
+<circle class="plan" cx="361" cy="455" r="5"/>
+<text class="t" x="371" y="460">Roadmap</text>
+<circle class="plan" cx="451" cy="455" r="5"/>
+<text class="t" x="461" y="460">Roadmap</text>
+<circle class="plan" cx="541" cy="455" r="5"/>
+<text class="t" x="551" y="460">Roadmap</text>
+<circle class="plan" cx="631" cy="455" r="5"/>
+<text class="t" x="641" y="460">Roadmap</text>
+<circle class="plan" cx="721" cy="455" r="5"/>
+<text class="t" x="731" y="460">Roadmap</text>
+<path class="l" d="M0 488.5H800"/>
+<text class="t b" x="6" y="508">Table with sorting</text>
+<text class="t b" x="6" y="526">and filters</text>
+<circle class="plan" cx="181" cy="503" r="5"/>
+<text class="t" x="191" y="508">Roadmap</text>
+<circle class="plan" cx="271" cy="503" r="5"/>
+<text class="t" x="281" y="508">Roadmap</text>
+<circle class="plan" cx="361" cy="503" r="5"/>
+<text class="t" x="371" y="508">Roadmap</text>
+<circle class="plan" cx="451" cy="503" r="5"/>
+<text class="t" x="461" y="508">Roadmap</text>
+<circle class="plan" cx="541" cy="503" r="5"/>
+<text class="t" x="551" y="508">Roadmap</text>
+<circle class="plan" cx="631" cy="503" r="5"/>
+<text class="t" x="641" y="508">Roadmap</text>
+<circle class="plan" cx="721" cy="503" r="5"/>
+<text class="t" x="731" y="508">Roadmap</text>
+<path class="l" d="M0 536.5H800"/>
+<rect class="odd" y="537" width="800" height="30"/>
+<text class="t b" x="6" y="556">Tree view</text>
+<circle class="plan" cx="181" cy="551" r="5"/>
+<text class="t" x="191" y="556">Roadmap</text>
+<circle class="plan" cx="271" cy="551" r="5"/>
+<text class="t" x="281" y="556">Roadmap</text>
+<circle class="plan" cx="361" cy="551" r="5"/>
+<text class="t" x="371" y="556">Roadmap</text>
+<circle class="plan" cx="451" cy="551" r="5"/>
+<text class="t" x="461" y="556">Roadmap</text>
+<circle class="plan" cx="541" cy="551" r="5"/>
+<text class="t" x="551" y="556">Roadmap</text>
+<circle class="plan" cx="631" cy="551" r="5"/>
+<text class="t" x="641" y="556">Roadmap</text>
+<circle class="plan" cx="721" cy="551" r="5"/>
+<text class="t" x="731" y="556">Roadmap</text>
+<path class="l" d="M0 566.5H800"/>
+<text class="t b" x="6" y="586">Carousel</text>
+<circle class="plan" cx="181" cy="581" r="5"/>
+<text class="t" x="191" y="586">Roadmap</text>
+<circle class="plan" cx="271" cy="581" r="5"/>
+<text class="t" x="281" y="586">Roadmap</text>
+<circle class="plan" cx="361" cy="581" r="5"/>
+<text class="t" x="371" y="586">Roadmap</text>
+<circle class="plan" cx="451" cy="581" r="5"/>
+<text class="t" x="461" y="586">Roadmap</text>
+<circle class="plan" cx="541" cy="581" r="5"/>
+<text class="t" x="551" y="586">Roadmap</text>
+<circle class="plan" cx="631" cy="581" r="5"/>
+<text class="t" x="641" y="586">Roadmap</text>
+<circle class="plan" cx="721" cy="581" r="5"/>
+<text class="t" x="731" y="586">Roadmap</text>
+<path class="l" d="M0 596.5H800"/>
+<rect class="odd" y="597" width="800" height="30"/>
+<text class="t b" x="6" y="616">Chart components</text>
+<circle class="plan" cx="181" cy="611" r="5"/>
+<text class="t" x="191" y="616">Roadmap</text>
+<circle class="plan" cx="271" cy="611" r="5"/>
+<text class="t" x="281" y="616">Roadmap</text>
+<circle class="plan" cx="361" cy="611" r="5"/>
+<text class="t" x="371" y="616">Roadmap</text>
+<circle class="plan" cx="451" cy="611" r="5"/>
+<text class="t" x="461" y="616">Roadmap</text>
+<circle class="plan" cx="541" cy="611" r="5"/>
+<text class="t" x="551" y="616">Roadmap</text>
+<circle class="plan" cx="631" cy="611" r="5"/>
+<text class="t" x="641" y="616">Roadmap</text>
+<circle class="plan" cx="721" cy="611" r="5"/>
+<text class="t" x="731" y="616">Roadmap</text>
+<path class="l" d="M0 626.5H800"/>
+<path class="l" d="M0.5 0V627"/>
+<path class="l" d="M170 0V627"/>
+<path class="l" d="M260 0V627"/>
+<path class="l" d="M350 0V627"/>
+<path class="l" d="M440 0V627"/>
+<path class="l" d="M530 0V627"/>
+<path class="l" d="M620 0V627"/>
+<path class="l" d="M710 0V627"/>
+<path class="l" d="M799.5 0V627"/>
 </svg>

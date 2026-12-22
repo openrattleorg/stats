@@ -1,0 +1,449 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img"><title>Front end and UI: every feature on every platform, How much works, counted</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="900"/><path class="l" d="M0 .5H800"/>
+<rect class="head" y="0" width="800" height="48"/>
+<text class="t b" font-size="13" x="6" y="19">Feature</text>
+<text class="t b" font-size="13" x="176" y="19">Shared</text>
+<text class="t b" font-size="13" x="176" y="37">code</text>
+<text class="t b" font-size="13" x="266" y="19">Web</text>
+<text class="t b" font-size="13" x="356" y="19">macOS</text>
+<text class="t b" font-size="13" x="446" y="19">Windows</text>
+<text class="t b" font-size="13" x="536" y="19">Linux</text>
+<text class="t b" font-size="13" x="626" y="19">iOS</text>
+<text class="t b" font-size="13" x="716" y="19">Android</text>
+<path class="l" d="M0 47.5H800"/>
+<text class="t b" x="6" y="67">Everything</text>
+<circle class="dev" cx="181" cy="62" r="5"/>
+<text class="t" x="191" y="67">112 of</text>
+<text class="t" x="191" y="85">165</text>
+<text class="s" x="176" y="102">features</text>
+<circle class="dev" cx="271" cy="62" r="5"/>
+<text class="t" x="281" y="67">73 of 157</text>
+<text class="s" x="266" y="84">features</text>
+<circle class="dev" cx="361" cy="62" r="5"/>
+<text class="t" x="371" y="67">4 of 154</text>
+<text class="s" x="356" y="84">features</text>
+<circle class="dev" cx="451" cy="62" r="5"/>
+<text class="t" x="461" y="67">1 of 154</text>
+<text class="s" x="446" y="84">features</text>
+<circle class="dev" cx="541" cy="62" r="5"/>
+<text class="t" x="551" y="67">1 of 153</text>
+<text class="s" x="536" y="84">features</text>
+<circle class="plan" cx="631" cy="62" r="5"/>
+<text class="t" x="641" y="67">0 of 151</text>
+<text class="s" x="626" y="84">features</text>
+<circle class="plan" cx="721" cy="62" r="5"/>
+<text class="t" x="731" y="67">0 of 150</text>
+<text class="s" x="716" y="84">features</text>
+<path class="l" d="M0 110.5H800"/>
+<rect class="odd" y="111" width="800" height="48"/>
+<text class="t b" x="6" y="130">Mouse, trackpad and</text>
+<text class="t b" x="6" y="148">pen</text>
+<circle class="yes" cx="181" cy="125" r="5"/>
+<text class="t" x="191" y="130">9 of 9</text>
+<text class="s" x="176" y="147">features</text>
+<circle class="dev" cx="271" cy="125" r="5"/>
+<text class="t" x="281" y="130">8 of 10</text>
+<text class="s" x="266" y="147">features</text>
+<circle class="dev" cx="361" cy="125" r="5"/>
+<text class="t" x="371" y="130">1 of 10</text>
+<text class="s" x="356" y="147">features</text>
+<circle class="plan" cx="451" cy="125" r="5"/>
+<text class="t" x="461" y="130">0 of 10</text>
+<text class="s" x="446" y="147">features</text>
+<circle class="plan" cx="541" cy="125" r="5"/>
+<text class="t" x="551" y="130">0 of 10</text>
+<text class="s" x="536" y="147">features</text>
+<circle class="plan" cx="631" cy="125" r="5"/>
+<text class="t" x="641" y="130">0 of 10</text>
+<text class="s" x="626" y="147">features</text>
+<circle class="plan" cx="721" cy="125" r="5"/>
+<text class="t" x="731" y="130">0 of 10</text>
+<text class="s" x="716" y="147">features</text>
+<path class="l" d="M0 158.5H800"/>
+<text class="t b" x="6" y="178">Touch screens</text>
+<circle class="dev" cx="181" cy="173" r="5"/>
+<text class="t" x="191" y="178">1 of 8</text>
+<text class="s" x="176" y="195">features</text>
+<circle class="dev" cx="271" cy="173" r="5"/>
+<text class="t" x="281" y="178">1 of 8</text>
+<text class="s" x="266" y="195">features</text>
+<circle class="plan" cx="361" cy="173" r="5"/>
+<text class="t" x="371" y="178">0 of 8</text>
+<text class="s" x="356" y="195">features</text>
+<circle class="plan" cx="451" cy="173" r="5"/>
+<text class="t" x="461" y="178">0 of 8</text>
+<text class="s" x="446" y="195">features</text>
+<circle class="plan" cx="541" cy="173" r="5"/>
+<text class="t" x="551" y="178">0 of 8</text>
+<text class="s" x="536" y="195">features</text>
+<circle class="plan" cx="631" cy="173" r="5"/>
+<text class="t" x="641" y="178">0 of 8</text>
+<text class="s" x="626" y="195">features</text>
+<circle class="plan" cx="721" cy="173" r="5"/>
+<text class="t" x="731" y="178">0 of 8</text>
+<text class="s" x="716" y="195">features</text>
+<path class="l" d="M0 203.5H800"/>
+<rect class="odd" y="204" width="800" height="48"/>
+<text class="t b" x="6" y="223">Keyboard, text and</text>
+<text class="t b" x="6" y="241">clipboard</text>
+<circle class="yes" cx="181" cy="218" r="5"/>
+<text class="t" x="191" y="223">7 of 7</text>
+<text class="s" x="176" y="240">features</text>
+<circle class="dev" cx="271" cy="218" r="5"/>
+<text class="t" x="281" y="223">5 of 7</text>
+<text class="s" x="266" y="240">features</text>
+<circle class="plan" cx="361" cy="218" r="5"/>
+<text class="t" x="371" y="223">0 of 8</text>
+<text class="s" x="356" y="240">features</text>
+<circle class="plan" cx="451" cy="218" r="5"/>
+<text class="t" x="461" y="223">0 of 8</text>
+<text class="s" x="446" y="240">features</text>
+<circle class="plan" cx="541" cy="218" r="5"/>
+<text class="t" x="551" y="223">0 of 8</text>
+<text class="s" x="536" y="240">features</text>
+<circle class="plan" cx="631" cy="218" r="5"/>
+<text class="t" x="641" y="223">0 of 7</text>
+<text class="s" x="626" y="240">features</text>
+<circle class="plan" cx="721" cy="218" r="5"/>
+<text class="t" x="731" y="223">0 of 7</text>
+<text class="s" x="716" y="240">features</text>
+<path class="l" d="M0 251.5H800"/>
+<text class="t b" x="6" y="271">Form fields</text>
+<circle class="dev" cx="181" cy="266" r="5"/>
+<text class="t" x="191" y="271">9 of 14</text>
+<text class="s" x="176" y="288">features</text>
+<circle class="dev" cx="271" cy="266" r="5"/>
+<text class="t" x="281" y="271">6 of 14</text>
+<text class="s" x="266" y="288">features</text>
+<circle class="plan" cx="361" cy="266" r="5"/>
+<text class="t" x="371" y="271">0 of 14</text>
+<text class="s" x="356" y="288">features</text>
+<circle class="plan" cx="451" cy="266" r="5"/>
+<text class="t" x="461" y="271">0 of 14</text>
+<text class="s" x="446" y="288">features</text>
+<circle class="plan" cx="541" cy="266" r="5"/>
+<text class="t" x="551" y="271">0 of 14</text>
+<text class="s" x="536" y="288">features</text>
+<circle class="plan" cx="631" cy="266" r="5"/>
+<text class="t" x="641" y="271">0 of 14</text>
+<text class="s" x="626" y="288">features</text>
+<circle class="plan" cx="721" cy="266" r="5"/>
+<text class="t" x="731" y="271">0 of 14</text>
+<text class="s" x="716" y="288">features</text>
+<path class="l" d="M0 296.5H800"/>
+<rect class="odd" y="297" width="800" height="45"/>
+<text class="t b" x="6" y="316">Scrolling and layout</text>
+<circle class="dev" cx="181" cy="311" r="5"/>
+<text class="t" x="191" y="316">5 of 10</text>
+<text class="s" x="176" y="333">features</text>
+<circle class="dev" cx="271" cy="311" r="5"/>
+<text class="t" x="281" y="316">2 of 10</text>
+<text class="s" x="266" y="333">features</text>
+<circle class="dev" cx="361" cy="311" r="5"/>
+<text class="t" x="371" y="316">1 of 9</text>
+<text class="s" x="356" y="333">features</text>
+<circle class="plan" cx="451" cy="311" r="5"/>
+<text class="t" x="461" y="316">0 of 9</text>
+<text class="s" x="446" y="333">features</text>
+<circle class="plan" cx="541" cy="311" r="5"/>
+<text class="t" x="551" y="316">0 of 9</text>
+<text class="s" x="536" y="333">features</text>
+<circle class="plan" cx="631" cy="311" r="5"/>
+<text class="t" x="641" y="316">0 of 9</text>
+<text class="s" x="626" y="333">features</text>
+<circle class="plan" cx="721" cy="311" r="5"/>
+<text class="t" x="731" y="316">0 of 9</text>
+<text class="s" x="716" y="333">features</text>
+<path class="l" d="M0 341.5H800"/>
+<text class="t b" x="6" y="361">Menus, dialogs and</text>
+<text class="t b" x="6" y="379">pop-ups</text>
+<circle class="dev" cx="181" cy="356" r="5"/>
+<text class="t" x="191" y="361">5 of 8</text>
+<text class="s" x="176" y="378">features</text>
+<circle class="plan" cx="271" cy="356" r="5"/>
+<text class="t" x="281" y="361">0 of 8</text>
+<text class="s" x="266" y="378">features</text>
+<circle class="plan" cx="361" cy="356" r="5"/>
+<text class="t" x="371" y="361">0 of 8</text>
+<text class="s" x="356" y="378">features</text>
+<circle class="plan" cx="451" cy="356" r="5"/>
+<text class="t" x="461" y="361">0 of 8</text>
+<text class="s" x="446" y="378">features</text>
+<circle class="plan" cx="541" cy="356" r="5"/>
+<text class="t" x="551" y="361">0 of 8</text>
+<text class="s" x="536" y="378">features</text>
+<circle class="plan" cx="631" cy="356" r="5"/>
+<text class="t" x="641" y="361">0 of 8</text>
+<text class="s" x="626" y="378">features</text>
+<circle class="plan" cx="721" cy="356" r="5"/>
+<text class="t" x="731" y="361">0 of 8</text>
+<text class="s" x="716" y="378">features</text>
+<path class="l" d="M0 389.5H800"/>
+<rect class="odd" y="390" width="800" height="48"/>
+<text class="t b" x="6" y="409">Ready-made</text>
+<text class="t b" x="6" y="427">components</text>
+<circle class="dev" cx="181" cy="404" r="5"/>
+<text class="t" x="191" y="409">3 of 14</text>
+<text class="s" x="176" y="426">features</text>
+<circle class="plan" cx="271" cy="404" r="5"/>
+<text class="t" x="281" y="409">0 of 14</text>
+<text class="s" x="266" y="426">features</text>
+<circle class="plan" cx="361" cy="404" r="5"/>
+<text class="t" x="371" y="409">0 of 14</text>
+<text class="s" x="356" y="426">features</text>
+<circle class="plan" cx="451" cy="404" r="5"/>
+<text class="t" x="461" y="409">0 of 14</text>
+<text class="s" x="446" y="426">features</text>
+<circle class="plan" cx="541" cy="404" r="5"/>
+<text class="t" x="551" y="409">0 of 14</text>
+<text class="s" x="536" y="426">features</text>
+<circle class="plan" cx="631" cy="404" r="5"/>
+<text class="t" x="641" y="409">0 of 14</text>
+<text class="s" x="626" y="426">features</text>
+<circle class="plan" cx="721" cy="404" r="5"/>
+<text class="t" x="731" y="409">0 of 14</text>
+<text class="s" x="716" y="426">features</text>
+<path class="l" d="M0 437.5H800"/>
+<text class="t b" x="6" y="457">Look, media and</text>
+<text class="t b" x="6" y="475">animation</text>
+<circle class="dev" cx="181" cy="452" r="5"/>
+<text class="t" x="191" y="457">8 of 11</text>
+<text class="s" x="176" y="474">features</text>
+<circle class="dev" cx="271" cy="452" r="5"/>
+<text class="t" x="281" y="457">8 of 11</text>
+<text class="s" x="266" y="474">features</text>
+<circle class="plan" cx="361" cy="452" r="5"/>
+<text class="t" x="371" y="457">0 of 11</text>
+<text class="s" x="356" y="474">features</text>
+<circle class="plan" cx="451" cy="452" r="5"/>
+<text class="t" x="461" y="457">0 of 11</text>
+<text class="s" x="446" y="474">features</text>
+<circle class="plan" cx="541" cy="452" r="5"/>
+<text class="t" x="551" y="457">0 of 11</text>
+<text class="s" x="536" y="474">features</text>
+<circle class="plan" cx="631" cy="452" r="5"/>
+<text class="t" x="641" y="457">0 of 11</text>
+<text class="s" x="626" y="474">features</text>
+<circle class="plan" cx="721" cy="452" r="5"/>
+<text class="t" x="731" y="457">0 of 11</text>
+<text class="s" x="716" y="474">features</text>
+<path class="l" d="M0 485.5H800"/>
+<rect class="odd" y="486" width="800" height="48"/>
+<text class="t b" x="6" y="505">Accessibility and</text>
+<text class="t b" x="6" y="523">languages</text>
+<circle class="dev" cx="181" cy="500" r="5"/>
+<text class="t" x="191" y="505">1 of 3</text>
+<text class="s" x="176" y="522">features</text>
+<circle class="dev" cx="271" cy="500" r="5"/>
+<text class="t" x="281" y="505">1 of 3</text>
+<text class="s" x="266" y="522">features</text>
+<circle class="plan" cx="361" cy="500" r="5"/>
+<text class="t" x="371" y="505">0 of 3</text>
+<text class="s" x="356" y="522">features</text>
+<circle class="plan" cx="451" cy="500" r="5"/>
+<text class="t" x="461" y="505">0 of 3</text>
+<text class="s" x="446" y="522">features</text>
+<circle class="plan" cx="541" cy="500" r="5"/>
+<text class="t" x="551" y="505">0 of 3</text>
+<text class="s" x="536" y="522">features</text>
+<circle class="plan" cx="631" cy="500" r="5"/>
+<text class="t" x="641" y="505">0 of 3</text>
+<text class="s" x="626" y="522">features</text>
+<circle class="plan" cx="721" cy="500" r="5"/>
+<text class="t" x="731" y="505">0 of 3</text>
+<text class="s" x="716" y="522">features</text>
+<path class="l" d="M0 533.5H800"/>
+<text class="t b" x="6" y="553">Components</text>
+<circle class="dev" cx="181" cy="548" r="5"/>
+<text class="t" x="191" y="553">11 of 12</text>
+<text class="s" x="176" y="570">features</text>
+<circle class="dev" cx="271" cy="548" r="5"/>
+<text class="t" x="281" y="553">11 of 12</text>
+<text class="s" x="266" y="570">features</text>
+<circle class="plan" cx="361" cy="548" r="5"/>
+<text class="t" x="371" y="553">0 of 12</text>
+<text class="s" x="356" y="570">features</text>
+<circle class="plan" cx="451" cy="548" r="5"/>
+<text class="t" x="461" y="553">0 of 12</text>
+<text class="s" x="446" y="570">features</text>
+<circle class="plan" cx="541" cy="548" r="5"/>
+<text class="t" x="551" y="553">0 of 12</text>
+<text class="s" x="536" y="570">features</text>
+<circle class="plan" cx="631" cy="548" r="5"/>
+<text class="t" x="641" y="553">0 of 12</text>
+<text class="s" x="626" y="570">features</text>
+<circle class="plan" cx="721" cy="548" r="5"/>
+<text class="t" x="731" y="553">0 of 12</text>
+<text class="s" x="716" y="570">features</text>
+<path class="l" d="M0 578.5H800"/>
+<rect class="odd" y="579" width="800" height="45"/>
+<text class="t b" x="6" y="598">Signals and state</text>
+<circle class="yes" cx="181" cy="593" r="5"/>
+<text class="t" x="191" y="598">14 of 14</text>
+<text class="s" x="176" y="615">features</text>
+<circle class="dev" cx="271" cy="593" r="5"/>
+<text class="t" x="281" y="598">13 of 14</text>
+<text class="s" x="266" y="615">features</text>
+<circle class="plan" cx="361" cy="593" r="5"/>
+<text class="t" x="371" y="598">0 of 14</text>
+<text class="s" x="356" y="615">features</text>
+<circle class="plan" cx="451" cy="593" r="5"/>
+<text class="t" x="461" y="598">0 of 14</text>
+<text class="s" x="446" y="615">features</text>
+<circle class="plan" cx="541" cy="593" r="5"/>
+<text class="t" x="551" y="598">0 of 14</text>
+<text class="s" x="536" y="615">features</text>
+<circle class="plan" cx="631" cy="593" r="5"/>
+<text class="t" x="641" y="598">0 of 14</text>
+<text class="s" x="626" y="615">features</text>
+<circle class="plan" cx="721" cy="593" r="5"/>
+<text class="t" x="731" y="598">0 of 14</text>
+<text class="s" x="716" y="615">features</text>
+<path class="l" d="M0 623.5H800"/>
+<text class="t b" x="6" y="643">Async work and</text>
+<text class="t b" x="6" y="661">timers</text>
+<circle class="dev" cx="181" cy="638" r="5"/>
+<text class="t" x="191" y="643">6 of 7</text>
+<text class="s" x="176" y="660">features</text>
+<circle class="plan" cx="271" cy="638" r="5"/>
+<text class="t" x="281" y="643">0 of 7</text>
+<text class="s" x="266" y="660">features</text>
+<circle class="plan" cx="361" cy="638" r="5"/>
+<text class="t" x="371" y="643">0 of 7</text>
+<text class="s" x="356" y="660">features</text>
+<circle class="plan" cx="451" cy="638" r="5"/>
+<text class="t" x="461" y="643">0 of 7</text>
+<text class="s" x="446" y="660">features</text>
+<circle class="plan" cx="541" cy="638" r="5"/>
+<text class="t" x="551" y="643">0 of 7</text>
+<text class="s" x="536" y="660">features</text>
+<circle class="plan" cx="631" cy="638" r="5"/>
+<text class="t" x="641" y="643">0 of 7</text>
+<text class="s" x="626" y="660">features</text>
+<circle class="plan" cx="721" cy="638" r="5"/>
+<text class="t" x="731" y="643">0 of 7</text>
+<text class="s" x="716" y="660">features</text>
+<path class="l" d="M0 671.5H800"/>
+<rect class="odd" y="672" width="800" height="45"/>
+<text class="t b" x="6" y="691">Pages and routing</text>
+<circle class="dev" cx="181" cy="686" r="5"/>
+<text class="t" x="191" y="691">6 of 7</text>
+<text class="s" x="176" y="708">features</text>
+<circle class="dev" cx="271" cy="686" r="5"/>
+<text class="t" x="281" y="691">6 of 7</text>
+<text class="s" x="266" y="708">features</text>
+<circle class="plan" cx="361" cy="686" r="5"/>
+<text class="t" x="371" y="691">0 of 7</text>
+<text class="s" x="356" y="708">features</text>
+<circle class="plan" cx="451" cy="686" r="5"/>
+<text class="t" x="461" y="691">0 of 7</text>
+<text class="s" x="446" y="708">features</text>
+<circle class="plan" cx="541" cy="686" r="5"/>
+<text class="t" x="551" y="691">0 of 7</text>
+<text class="s" x="536" y="708">features</text>
+<circle class="plan" cx="631" cy="686" r="5"/>
+<text class="t" x="641" y="691">0 of 7</text>
+<text class="s" x="626" y="708">features</text>
+<circle class="plan" cx="721" cy="686" r="5"/>
+<text class="t" x="731" y="691">0 of 7</text>
+<text class="s" x="716" y="708">features</text>
+<path class="l" d="M0 716.5H800"/>
+<text class="t b" x="6" y="736">Web pages</text>
+<circle class="yes" cx="181" cy="731" r="5"/>
+<text class="t" x="191" y="736">12 of 12</text>
+<text class="s" x="176" y="753">features</text>
+<circle class="yes" cx="271" cy="731" r="5"/>
+<text class="t" x="281" y="736">12 of 12</text>
+<text class="s" x="266" y="753">features</text>
+<circle class="na" cx="361" cy="731" r="4.3"/>
+<text class="t" x="371" y="736">n/a</text>
+<circle class="na" cx="451" cy="731" r="4.3"/>
+<text class="t" x="461" y="736">n/a</text>
+<circle class="na" cx="541" cy="731" r="4.3"/>
+<text class="t" x="551" y="736">n/a</text>
+<circle class="na" cx="631" cy="731" r="4.3"/>
+<text class="t" x="641" y="736">n/a</text>
+<circle class="na" cx="721" cy="731" r="4.3"/>
+<text class="t" x="731" y="736">n/a</text>
+<path class="l" d="M0 761.5H800"/>
+<rect class="odd" y="762" width="800" height="45"/>
+<text class="t b" x="6" y="781">Server functions</text>
+<circle class="dev" cx="181" cy="776" r="5"/>
+<text class="t" x="191" y="781">9 of 10</text>
+<text class="s" x="176" y="798">features</text>
+<circle class="plan" cx="271" cy="776" r="5"/>
+<text class="t" x="281" y="781">0 of 10</text>
+<text class="s" x="266" y="798">features</text>
+<circle class="plan" cx="361" cy="776" r="5"/>
+<text class="t" x="371" y="781">0 of 10</text>
+<text class="s" x="356" y="798">features</text>
+<circle class="plan" cx="451" cy="776" r="5"/>
+<text class="t" x="461" y="781">0 of 10</text>
+<text class="s" x="446" y="798">features</text>
+<circle class="plan" cx="541" cy="776" r="5"/>
+<text class="t" x="551" y="781">0 of 10</text>
+<text class="s" x="536" y="798">features</text>
+<circle class="plan" cx="631" cy="776" r="5"/>
+<text class="t" x="641" y="781">0 of 10</text>
+<text class="s" x="626" y="798">features</text>
+<circle class="plan" cx="721" cy="776" r="5"/>
+<text class="t" x="731" y="781">0 of 10</text>
+<text class="s" x="716" y="798">features</text>
+<path class="l" d="M0 806.5H800"/>
+<text class="t b" x="6" y="826">Apps on a computer</text>
+<text class="t b" x="6" y="844">or phone</text>
+<circle class="dev" cx="181" cy="821" r="5"/>
+<text class="t" x="191" y="826">1 of 6</text>
+<text class="s" x="176" y="843">features</text>
+<circle class="plan" cx="271" cy="821" r="5"/>
+<text class="t" x="281" y="826">0 of 6</text>
+<text class="s" x="266" y="843">features</text>
+<circle class="dev" cx="361" cy="821" r="5"/>
+<text class="t" x="371" y="826">2 of 15</text>
+<text class="s" x="356" y="843">features</text>
+<circle class="dev" cx="451" cy="821" r="5"/>
+<text class="t" x="461" y="826">1 of 15</text>
+<text class="s" x="446" y="843">features</text>
+<circle class="dev" cx="541" cy="821" r="5"/>
+<text class="t" x="551" y="826">1 of 14</text>
+<text class="s" x="536" y="843">features</text>
+<circle class="plan" cx="631" cy="821" r="5"/>
+<text class="t" x="641" y="826">0 of 13</text>
+<text class="s" x="626" y="843">features</text>
+<circle class="plan" cx="721" cy="821" r="5"/>
+<text class="t" x="731" y="826">0 of 12</text>
+<text class="s" x="716" y="843">features</text>
+<path class="l" d="M0 854.5H800"/>
+<rect class="odd" y="855" width="800" height="45"/>
+<text class="t b" x="6" y="874">Developer tools</text>
+<circle class="dev" cx="181" cy="869" r="5"/>
+<text class="t" x="191" y="874">5 of 13</text>
+<text class="s" x="176" y="891">features</text>
+<circle class="plan" cx="271" cy="869" r="5"/>
+<text class="t" x="281" y="874">0 of 4</text>
+<text class="s" x="266" y="891">features</text>
+<circle class="plan" cx="361" cy="869" r="5"/>
+<text class="t" x="371" y="874">0 of 4</text>
+<text class="s" x="356" y="891">features</text>
+<circle class="plan" cx="451" cy="869" r="5"/>
+<text class="t" x="461" y="874">0 of 4</text>
+<text class="s" x="446" y="891">features</text>
+<circle class="plan" cx="541" cy="869" r="5"/>
+<text class="t" x="551" y="874">0 of 4</text>
+<text class="s" x="536" y="891">features</text>
+<circle class="plan" cx="631" cy="869" r="5"/>
+<text class="t" x="641" y="874">0 of 4</text>
+<text class="s" x="626" y="891">features</text>
+<circle class="plan" cx="721" cy="869" r="5"/>
+<text class="t" x="731" y="874">0 of 4</text>
+<text class="s" x="716" y="891">features</text>
+<path class="l" d="M0 899.5H800"/>
+<path class="l" d="M0.5 0V900"/>
+<path class="l" d="M170 0V900"/>
+<path class="l" d="M260 0V900"/>
+<path class="l" d="M350 0V900"/>
+<path class="l" d="M440 0V900"/>
+<path class="l" d="M530 0V900"/>
+<path class="l" d="M620 0V900"/>
+<path class="l" d="M710 0V900"/>
+<path class="l" d="M799.5 0V900"/>
+</svg>

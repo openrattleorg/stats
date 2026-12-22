@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1140" viewBox="0 0 800 1140" role="img"><title>GPUs, accelerators and Python: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1140"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1281" viewBox="0 0 800 1281" role="img"><title>GPUs, accelerators and Python: every feature, Part done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1281"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -10,171 +10,199 @@
 <text class="t b" x="6" y="67">(CUDA-compatible PTX, not a CUDA</text>
 <text class="t b" x="6" y="85">clone)</text>
 <circle class="dev" cx="283" cy="44" r="5"/>
-<text class="t" x="293" y="49">In dev</text>
-<text class="t" x="390" y="49">Not finished</text>
+<text class="t" x="293" y="49">1 of 3</text>
+<text class="s" x="278" y="66">steps</text>
+<text class="t" x="390" y="49">Left: a run on Linux; PTX made</text>
+<text class="t" x="390" y="67">from Rattle code</text>
 <text class="t" x="740" y="49">#297</text>
 <path class="l" d="M0 95.5H800"/>
-<rect class="odd" y="96" width="800" height="66"/>
+<rect class="odd" y="96" width="800" height="48"/>
 <text class="t b" x="6" y="115">Write Python extension modules</text>
 <text class="t b" x="6" y="133">and ship wheels</text>
 <circle class="dev" cx="283" cy="110" r="5"/>
-<text class="t" x="293" y="115">In dev</text>
-<text class="t" x="390" y="115">Designed in</text>
-<text class="t" x="390" y="133">rfcs/0000-python-interop.md; needs</text>
-<text class="t" x="390" y="151">repr(C).</text>
+<text class="t" x="293" y="115">1 of 4</text>
+<text class="s" x="278" y="132">steps</text>
+<text class="t" x="390" y="115">Left: C layout for structs; an</text>
+<text class="t" x="390" y="133">extension module; a wheel</text>
 <text class="t" x="740" y="115">#302</text>
-<path class="l" d="M0 161.5H800"/>
-<text class="t b" x="6" y="181">PyTorch operators written in Rattle</text>
-<text class="t b" x="6" y="199">(torch.library)</text>
-<circle class="dev" cx="283" cy="176" r="5"/>
-<text class="t" x="293" y="181">In dev</text>
-<text class="t" x="390" y="181">CPU example in</text>
-<text class="t" x="390" y="199">rattle/examples/pytorch needs</text>
-<text class="t" x="390" y="217">test_ops.py run against the joined</text>
-<text class="t" x="390" y="235">Rattle library on x86-64 Linux.</text>
-<text class="t" x="740" y="181">#303</text>
-<path class="l" d="M0 245.5H800"/>
-<rect class="odd" y="246" width="800" height="66"/>
-<text class="t b" x="6" y="265">NVIDIA: load a kernel, copy memory</text>
-<text class="t b" x="6" y="283">and launch it</text>
-<circle class="dev" cx="283" cy="260" r="5"/>
-<text class="t" x="293" y="265">In dev</text>
-<text class="t" x="390" y="265">rattle/examples/ptx-host does it</text>
-<text class="t" x="390" y="283">from a Rust host; a Rattle host is</text>
-<text class="t" x="390" y="301">not built yet.</text>
-<text class="t" x="740" y="265">#22</text>
-<path class="l" d="M0 311.5H800"/>
-<text class="t b" x="6" y="331">NVIDIA: call cuBLAS</text>
-<circle class="dev" cx="283" cy="326" r="5"/>
-<text class="t" x="293" y="331">In dev</text>
-<text class="t" x="390" y="331">rattle/examples/ptx-host calls</text>
-<text class="t" x="390" y="349">cuBLAS from a Rust host; a Rattle</text>
-<text class="t" x="390" y="367">host is not built yet.</text>
-<text class="t" x="740" y="331">#22</text>
-<path class="l" d="M0 377.5H800"/>
-<rect class="odd" y="378" width="800" height="48"/>
-<text class="t b" x="6" y="397">A formal model of PTX, for proofs</text>
-<text class="t b" x="6" y="415">about kernels</text>
-<circle class="dev" cx="283" cy="392" r="5"/>
-<text class="t" x="293" y="397">In dev</text>
-<text class="t" x="390" y="397">Not finished.</text>
-<text class="t" x="740" y="397">#22</text>
-<path class="l" d="M0 425.5H800"/>
-<text class="t b" x="6" y="445">Hand-tuned kernels in each chip</text>
-<text class="t b" x="6" y="463">maker's own kernel language</text>
-<circle class="dev" cx="283" cy="440" r="5"/>
-<text class="t" x="293" y="445">In dev</text>
-<text class="t" x="390" y="445">Only hand-written PTX exists, in</text>
-<text class="t" x="390" y="463">rattle/examples/ptx.</text>
-<text class="t" x="740" y="445">#22</text>
-<path class="l" d="M0 473.5H800"/>
-<rect class="odd" y="474" width="800" height="48"/>
-<text class="t b" x="6" y="493">Copy data to a chip and back</text>
-<circle class="dev" cx="283" cy="488" r="5"/>
-<text class="t" x="293" y="493">In dev</text>
-<text class="t" x="390" y="493">rattle/examples/ptx-host does it for</text>
-<text class="t" x="390" y="511">NVIDIA from a Rust host.</text>
-<text class="t" x="740" y="493">#22</text>
-<path class="l" d="M0 521.5H800"/>
-<text class="t b" x="6" y="541">Pinned host memory, for faster</text>
-<text class="t b" x="6" y="559">copies to a GPU</text>
-<circle class="dev" cx="283" cy="536" r="5"/>
-<text class="t" x="293" y="541">In dev</text>
-<text class="t" x="390" y="541">rattle/examples/ptx-host uses it for</text>
-<text class="t" x="390" y="559">NVIDIA from a Rust host.</text>
-<text class="t" x="740" y="541">#22</text>
-<path class="l" d="M0 569.5H800"/>
-<rect class="odd" y="570" width="800" height="48"/>
-<text class="t b" x="6" y="589">Start work on a chip and go on</text>
-<text class="t b" x="6" y="607">without waiting for it</text>
-<circle class="dev" cx="283" cy="584" r="5"/>
-<text class="t" x="293" y="589">In dev</text>
-<text class="t" x="390" y="589">rattle/examples/ptx-host uses</text>
-<text class="t" x="390" y="607">CUDA streams from a Rust host.</text>
-<text class="t" x="740" y="589">#22</text>
-<path class="l" d="M0 617.5H800"/>
-<text class="t b" x="6" y="637">Wait for work on a chip to finish,</text>
-<text class="t b" x="6" y="655">and time it</text>
-<circle class="dev" cx="283" cy="632" r="5"/>
-<text class="t" x="293" y="637">In dev</text>
-<text class="t" x="390" y="637">rattle/examples/ptx-host uses</text>
-<text class="t" x="390" y="655">CUDA events from a Rust host.</text>
-<text class="t" x="740" y="637">#22</text>
-<path class="l" d="M0 665.5H800"/>
-<rect class="odd" y="666" width="800" height="66"/>
-<text class="t b" x="6" y="685">Memory and barriers shared by a</text>
-<text class="t b" x="6" y="703">group of GPU threads</text>
-<circle class="dev" cx="283" cy="680" r="5"/>
-<text class="t" x="293" y="685">In dev</text>
-<text class="t" x="390" y="685">The kernels of</text>
-<text class="t" x="390" y="703">rattle/examples/ptx-host use both;</text>
-<text class="t" x="390" y="721">Rattle code cannot yet.</text>
-<text class="t" x="740" y="685">#22</text>
-<path class="l" d="M0 731.5H800"/>
-<text class="t b" x="6" y="751">Atomic operations inside a kernel</text>
-<circle class="dev" cx="283" cy="746" r="5"/>
-<text class="t" x="293" y="751">In dev</text>
-<text class="t" x="390" y="751">ptx-model covers one of them,</text>
-<text class="t" x="390" y="769">atom.add; Rattle kernels do not</text>
-<text class="t" x="390" y="787">exist yet.</text>
-<text class="t" x="740" y="751">#22</text>
-<path class="l" d="M0 797.5H800"/>
-<rect class="odd" y="798" width="800" height="66"/>
-<text class="t b" x="6" y="817">32-bit float maths in kernels</text>
-<circle class="dev" cx="283" cy="812" r="5"/>
-<text class="t" x="293" y="817">In dev</text>
-<text class="t" x="390" y="817">The kernels of</text>
-<text class="t" x="390" y="835">rattle/examples/ptx-host use it;</text>
-<text class="t" x="390" y="853">Rattle code cannot yet.</text>
-<text class="t" x="740" y="817">#22</text>
-<path class="l" d="M0 863.5H800"/>
-<text class="t b" x="6" y="883">16-bit float maths in kernels (FP16</text>
-<text class="t b" x="6" y="901">and BF16)</text>
-<circle class="dev" cx="283" cy="878" r="5"/>
-<text class="t" x="293" y="883">In dev</text>
-<text class="t" x="390" y="883">rattle/examples/ptx-host has FP16</text>
-<text class="t" x="390" y="901">matrix products through cuBLAS,</text>
-<text class="t" x="390" y="919">from a Rust host.</text>
-<text class="t" x="740" y="883">#22</text>
-<path class="l" d="M0 929.5H800"/>
-<rect class="odd" y="930" width="800" height="66"/>
-<text class="t b" x="6" y="949">Use the matrix units of a chip</text>
-<circle class="dev" cx="283" cy="944" r="5"/>
-<text class="t" x="293" y="949">In dev</text>
-<text class="t" x="390" y="949">rattle/examples/ptx-host reaches</text>
-<text class="t" x="390" y="967">NVIDIA's tensor cores from a Rust</text>
-<text class="t" x="390" y="985">host.</text>
-<text class="t" x="740" y="949">#22</text>
-<path class="l" d="M0 995.5H800"/>
-<text class="t b" x="6" y="1015">Reductions: one result from a</text>
-<text class="t b" x="6" y="1033">whole array</text>
-<circle class="dev" cx="283" cy="1010" r="5"/>
-<text class="t" x="293" y="1015">In dev</text>
-<text class="t" x="390" y="1015">rattle/examples/ptx-host has a sum</text>
-<text class="t" x="390" y="1033">for NVIDIA; Rattle code cannot yet.</text>
-<text class="t" x="740" y="1015">#22</text>
-<path class="l" d="M0 1043.5H800"/>
-<rect class="odd" y="1044" width="800" height="48"/>
-<text class="t b" x="6" y="1063">Test a kernel on a computer</text>
-<text class="t b" x="6" y="1081">without the chip</text>
-<circle class="dev" cx="283" cy="1058" r="5"/>
-<text class="t" x="293" y="1063">In dev</text>
-<text class="t" x="390" y="1063">ptx-model runs a small part of PTX;</text>
-<text class="t" x="390" y="1081">nothing for the others yet.</text>
-<text class="t" x="740" y="1063">#22</text>
-<path class="l" d="M0 1091.5H800"/>
-<text class="t b" x="6" y="1111">A kernel is checked to have no data</text>
-<text class="t b" x="6" y="1129">races</text>
-<circle class="dev" cx="283" cy="1106" r="5"/>
-<text class="t" x="293" y="1111">In dev</text>
-<text class="t" x="390" y="1111">ptx-model checks small launches;</text>
-<text class="t" x="390" y="1129">no Rattle kernel exists yet.</text>
-<text class="t" x="740" y="1111">#22</text>
-<path class="l" d="M0 1139.5H800"/>
-<path class="l" d="M0.5 0V1140"/>
-<path class="l" d="M272 0V1140"/>
-<path class="l" d="M384 0V1140"/>
-<path class="l" d="M640 0V1140"/>
-<path class="l" d="M734 0V1140"/>
-<path class="l" d="M799.5 0V1140"/>
+<path class="l" d="M0 143.5H800"/>
+<text class="t b" x="6" y="163">PyTorch operators written in Rattle</text>
+<text class="t b" x="6" y="181">(torch.library)</text>
+<circle class="dev" cx="283" cy="158" r="5"/>
+<text class="t" x="293" y="163">2 of 3</text>
+<text class="s" x="278" y="180">steps</text>
+<text class="t" x="390" y="163">Left: the test run against the joined</text>
+<text class="t" x="390" y="181">library</text>
+<text class="t" x="740" y="163">#303</text>
+<path class="l" d="M0 191.5H800"/>
+<rect class="odd" y="192" width="800" height="48"/>
+<text class="t b" x="6" y="211">NVIDIA: load a kernel, copy memory</text>
+<text class="t b" x="6" y="229">and launch it</text>
+<circle class="dev" cx="283" cy="206" r="5"/>
+<text class="t" x="293" y="211">1 of 3</text>
+<text class="s" x="278" y="228">steps</text>
+<text class="t" x="390" y="211">Left: a run on Linux; the same from</text>
+<text class="t" x="390" y="229">a Rattle program</text>
+<text class="t" x="740" y="211">#22</text>
+<path class="l" d="M0 239.5H800"/>
+<text class="t b" x="6" y="259">NVIDIA: call cuBLAS</text>
+<circle class="dev" cx="283" cy="254" r="5"/>
+<text class="t" x="293" y="259">1 of 2</text>
+<text class="s" x="278" y="276">steps</text>
+<text class="t" x="390" y="259">Left: called from a Rattle program</text>
+<text class="t" x="740" y="259">#22</text>
+<path class="l" d="M0 284.5H800"/>
+<rect class="odd" y="285" width="800" height="48"/>
+<text class="t b" x="6" y="304">A formal model of PTX, for proofs</text>
+<text class="t b" x="6" y="322">about kernels</text>
+<circle class="dev" cx="283" cy="299" r="5"/>
+<text class="t" x="293" y="304">3 of 5</text>
+<text class="s" x="278" y="321">steps</text>
+<text class="t" x="390" y="304">Left: the rest of PTX; the weaker</text>
+<text class="t" x="390" y="322">order of memory</text>
+<text class="t" x="740" y="304">#22</text>
+<path class="l" d="M0 332.5H800"/>
+<text class="t b" x="6" y="352">Hand-tuned kernels in each chip</text>
+<text class="t b" x="6" y="370">maker's own kernel language</text>
+<circle class="dev" cx="283" cy="347" r="5"/>
+<text class="t" x="293" y="352">1 of 3</text>
+<text class="s" x="278" y="369">steps</text>
+<text class="t" x="390" y="352">Left: NVIDIA - the same from</text>
+<text class="t" x="390" y="370">Rattle code; Other chips - the same</text>
+<text class="t" x="390" y="388">for the other makers</text>
+<text class="t" x="740" y="352">#22</text>
+<path class="l" d="M0 398.5H800"/>
+<rect class="odd" y="399" width="800" height="84"/>
+<text class="t b" x="6" y="418">Copy data to a chip and back</text>
+<circle class="dev" cx="283" cy="413" r="5"/>
+<text class="t" x="293" y="418">1 of 4</text>
+<text class="s" x="278" y="435">steps</text>
+<text class="t" x="390" y="418">Left: NVIDIA - a run on Linux;</text>
+<text class="t" x="390" y="436">NVIDIA - the same from a Rattle</text>
+<text class="t" x="390" y="454">program; Other chips - the same for</text>
+<text class="t" x="390" y="472">the other makers</text>
+<text class="t" x="740" y="418">#22</text>
+<path class="l" d="M0 482.5H800"/>
+<text class="t b" x="6" y="502">Pinned host memory, for faster</text>
+<text class="t b" x="6" y="520">copies to a GPU</text>
+<circle class="dev" cx="283" cy="497" r="5"/>
+<text class="t" x="293" y="502">1 of 4</text>
+<text class="s" x="278" y="519">steps</text>
+<text class="t" x="390" y="502">Left: NVIDIA - a run on Linux;</text>
+<text class="t" x="390" y="520">NVIDIA - the same from a Rattle</text>
+<text class="t" x="390" y="538">program; Other chips - the same for</text>
+<text class="t" x="390" y="556">the other makers</text>
+<text class="t" x="740" y="502">#22</text>
+<path class="l" d="M0 566.5H800"/>
+<rect class="odd" y="567" width="800" height="84"/>
+<text class="t b" x="6" y="586">Start work on a chip and go on</text>
+<text class="t b" x="6" y="604">without waiting for it</text>
+<circle class="dev" cx="283" cy="581" r="5"/>
+<text class="t" x="293" y="586">1 of 4</text>
+<text class="s" x="278" y="603">steps</text>
+<text class="t" x="390" y="586">Left: NVIDIA - a run on Linux;</text>
+<text class="t" x="390" y="604">NVIDIA - the same from a Rattle</text>
+<text class="t" x="390" y="622">program; Other chips - the same for</text>
+<text class="t" x="390" y="640">the other makers</text>
+<text class="t" x="740" y="586">#22</text>
+<path class="l" d="M0 650.5H800"/>
+<text class="t b" x="6" y="670">Wait for work on a chip to finish,</text>
+<text class="t b" x="6" y="688">and time it</text>
+<circle class="dev" cx="283" cy="665" r="5"/>
+<text class="t" x="293" y="670">1 of 4</text>
+<text class="s" x="278" y="687">steps</text>
+<text class="t" x="390" y="670">Left: NVIDIA - a run on Linux;</text>
+<text class="t" x="390" y="688">NVIDIA - the same from a Rattle</text>
+<text class="t" x="390" y="706">program; Other chips - the same for</text>
+<text class="t" x="390" y="724">the other makers</text>
+<text class="t" x="740" y="670">#22</text>
+<path class="l" d="M0 734.5H800"/>
+<rect class="odd" y="735" width="800" height="66"/>
+<text class="t b" x="6" y="754">Memory and barriers shared by a</text>
+<text class="t b" x="6" y="772">group of GPU threads</text>
+<circle class="dev" cx="283" cy="749" r="5"/>
+<text class="t" x="293" y="754">1 of 3</text>
+<text class="s" x="278" y="771">steps</text>
+<text class="t" x="390" y="754">Left: NVIDIA - the same from</text>
+<text class="t" x="390" y="772">Rattle code; Other chips - the same</text>
+<text class="t" x="390" y="790">for the other makers</text>
+<text class="t" x="740" y="754">#22</text>
+<path class="l" d="M0 800.5H800"/>
+<text class="t b" x="6" y="820">Atomic operations inside a kernel</text>
+<circle class="dev" cx="283" cy="815" r="5"/>
+<text class="t" x="293" y="820">1 of 4</text>
+<text class="s" x="278" y="837">steps</text>
+<text class="t" x="390" y="820">Left: NVIDIA - the other operations;</text>
+<text class="t" x="390" y="838">NVIDIA - the same from Rattle</text>
+<text class="t" x="390" y="856">code; Other chips - the same for</text>
+<text class="t" x="390" y="874">the other makers</text>
+<text class="t" x="740" y="820">#22</text>
+<path class="l" d="M0 884.5H800"/>
+<rect class="odd" y="885" width="800" height="66"/>
+<text class="t b" x="6" y="904">32-bit float maths in kernels</text>
+<circle class="dev" cx="283" cy="899" r="5"/>
+<text class="t" x="293" y="904">1 of 3</text>
+<text class="s" x="278" y="921">steps</text>
+<text class="t" x="390" y="904">Left: NVIDIA - the same from</text>
+<text class="t" x="390" y="922">Rattle code; Other chips - the same</text>
+<text class="t" x="390" y="940">for the other makers</text>
+<text class="t" x="740" y="904">#22</text>
+<path class="l" d="M0 950.5H800"/>
+<text class="t b" x="6" y="970">16-bit float maths in kernels (FP16</text>
+<text class="t b" x="6" y="988">and BF16)</text>
+<circle class="dev" cx="283" cy="965" r="5"/>
+<text class="t" x="293" y="970">1 of 4</text>
+<text class="s" x="278" y="987">steps</text>
+<text class="t" x="390" y="970">Left: NVIDIA - BF16; NVIDIA - the</text>
+<text class="t" x="390" y="988">same from Rattle code; Other chips</text>
+<text class="t" x="390" y="1006">- the same for the other makers</text>
+<text class="t" x="740" y="970">#22</text>
+<path class="l" d="M0 1016.5H800"/>
+<rect class="odd" y="1017" width="800" height="66"/>
+<text class="t b" x="6" y="1036">Use the matrix units of a chip</text>
+<circle class="dev" cx="283" cy="1031" r="5"/>
+<text class="t" x="293" y="1036">1 of 3</text>
+<text class="s" x="278" y="1053">steps</text>
+<text class="t" x="390" y="1036">Left: NVIDIA - the same from</text>
+<text class="t" x="390" y="1054">Rattle code; Other chips - the same</text>
+<text class="t" x="390" y="1072">for the other makers</text>
+<text class="t" x="740" y="1036">#22</text>
+<path class="l" d="M0 1082.5H800"/>
+<text class="t b" x="6" y="1102">Reductions: one result from a</text>
+<text class="t b" x="6" y="1120">whole array</text>
+<circle class="dev" cx="283" cy="1097" r="5"/>
+<text class="t" x="293" y="1102">1 of 3</text>
+<text class="s" x="278" y="1119">steps</text>
+<text class="t" x="390" y="1102">Left: NVIDIA - the same from</text>
+<text class="t" x="390" y="1120">Rattle code; Other chips - the same</text>
+<text class="t" x="390" y="1138">for the other makers</text>
+<text class="t" x="740" y="1102">#22</text>
+<path class="l" d="M0 1148.5H800"/>
+<rect class="odd" y="1149" width="800" height="66"/>
+<text class="t b" x="6" y="1168">Test a kernel on a computer</text>
+<text class="t b" x="6" y="1186">without the chip</text>
+<circle class="dev" cx="283" cy="1163" r="5"/>
+<text class="t" x="293" y="1168">1 of 3</text>
+<text class="s" x="278" y="1185">steps</text>
+<text class="t" x="390" y="1168">Left: NVIDIA - the rest of PTX;</text>
+<text class="t" x="390" y="1186">Other chips - the same for the other</text>
+<text class="t" x="390" y="1204">makers</text>
+<text class="t" x="740" y="1168">#22</text>
+<path class="l" d="M0 1214.5H800"/>
+<text class="t b" x="6" y="1234">A kernel is checked to have no data</text>
+<text class="t b" x="6" y="1252">races</text>
+<circle class="dev" cx="283" cy="1229" r="5"/>
+<text class="t" x="293" y="1234">1 of 3</text>
+<text class="s" x="278" y="1251">steps</text>
+<text class="t" x="390" y="1234">Left: NVIDIA - kernels written in</text>
+<text class="t" x="390" y="1252">Rattle; Other chips - the same for</text>
+<text class="t" x="390" y="1270">the other makers</text>
+<text class="t" x="740" y="1234">#22</text>
+<path class="l" d="M0 1280.5H800"/>
+<path class="l" d="M0.5 0V1281"/>
+<path class="l" d="M272 0V1281"/>
+<path class="l" d="M384 0V1281"/>
+<path class="l" d="M640 0V1281"/>
+<path class="l" d="M734 0V1281"/>
+<path class="l" d="M799.5 0V1281"/>
 </svg>

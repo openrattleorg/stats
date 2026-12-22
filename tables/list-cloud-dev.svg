@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="456" viewBox="0 0 800 456" role="img"><title>Cloud and infrastructure: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="456"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="426" viewBox="0 0 800 426" role="img"><title>Cloud and infrastructure: every feature, Part done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="426"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -6,75 +6,71 @@
 <text class="t b" font-size="13" x="646" y="19">Done on</text>
 <text class="t b" font-size="13" x="740" y="19">Issue</text>
 <path class="l" d="M0 29.5H800"/>
-<text class="t b" x="6" y="49">Google Cloud: read and write Cloud</text>
-<text class="t b" x="6" y="67">Storage from a Rattle server</text>
+<text class="t b" x="6" y="49">AWS: read and write S3 with</text>
+<text class="t b" x="6" y="67">signed requests from a Rattle</text>
+<text class="t b" x="6" y="85">server</text>
 <circle class="dev" cx="283" cy="44" r="5"/>
-<text class="t" x="293" y="49">In dev</text>
-<text class="t" x="390" y="49">The Cloud Run deploy file works</text>
-<text class="t" x="390" y="67">(cloud-deploy-templates); no</text>
-<text class="t" x="390" y="85">storage client yet.</text>
+<text class="t" x="293" y="49">2 of 4</text>
+<text class="s" x="278" y="66">steps</text>
+<text class="t" x="390" y="49">Left: https; a run against AWS</text>
 <text class="t" x="740" y="49">#70</text>
 <path class="l" d="M0 95.5H800"/>
-<rect class="odd" y="96" width="800" height="66"/>
-<text class="t b" x="6" y="115">AWS: read and write S3 with</text>
-<text class="t b" x="6" y="133">signed requests from a Rattle</text>
-<text class="t b" x="6" y="151">server</text>
+<rect class="odd" y="96" width="800" height="48"/>
+<text class="t b" x="6" y="115">Oracle Cloud: read and write Object</text>
+<text class="t b" x="6" y="133">Storage</text>
 <circle class="dev" cx="283" cy="110" r="5"/>
-<text class="t" x="293" y="115">In dev</text>
-<text class="t" x="390" y="115">The Lambda runtime works</text>
-<text class="t" x="390" y="133">(cloud-serverless); no request</text>
-<text class="t" x="390" y="151">signing or S3 client yet.</text>
+<text class="t" x="293" y="115">1 of 3</text>
+<text class="s" x="278" y="132">steps</text>
+<text class="t" x="390" y="115">Left: https; a run against Oracle</text>
+<text class="t" x="390" y="133">Cloud</text>
 <text class="t" x="740" y="115">#70</text>
-<path class="l" d="M0 161.5H800"/>
-<text class="t b" x="6" y="181">Oracle Cloud: read and write Object</text>
-<text class="t b" x="6" y="199">Storage</text>
-<circle class="dev" cx="283" cy="176" r="5"/>
-<text class="t" x="293" y="181">In dev</text>
-<text class="t" x="390" y="181">Needs the S3 client of infra-aws</text>
-<text class="t" x="390" y="199">first; Oracle offers the same API.</text>
-<text class="t" x="740" y="181">#70</text>
-<path class="l" d="M0 209.5H800"/>
-<rect class="odd" y="210" width="800" height="48"/>
-<text class="t b" x="6" y="229">Backblaze: read and write B2</text>
-<text class="t b" x="6" y="247">storage</text>
-<circle class="dev" cx="283" cy="224" r="5"/>
-<text class="t" x="293" y="229">In dev</text>
-<text class="t" x="390" y="229">Needs the S3 client of infra-aws</text>
-<text class="t" x="390" y="247">first; B2 offers the same API.</text>
-<text class="t" x="740" y="229">#70</text>
-<path class="l" d="M0 257.5H800"/>
-<text class="t b" x="6" y="277">The Kubernetes deploy file run on</text>
-<text class="t b" x="6" y="295">GKE, EKS, AKS and OKE</text>
-<circle class="dev" cx="283" cy="272" r="5"/>
-<text class="t" x="293" y="277">In dev</text>
-<text class="t" x="390" y="277">The deploy file is made and tested</text>
-<text class="t" x="390" y="295">as text (cloud-deploy-templates);</text>
-<text class="t" x="390" y="313">no managed cluster has run it.</text>
-<text class="t" x="740" y="277">#70</text>
-<path class="l" d="M0 323.5H800"/>
-<rect class="odd" y="324" width="800" height="66"/>
-<text class="t b" x="6" y="343">Managed Postgres on each cloud,</text>
-<text class="t b" x="6" y="361">over TLS</text>
-<circle class="dev" cx="283" cy="338" r="5"/>
-<text class="t" x="293" y="343">In dev</text>
-<text class="t" x="390" y="343">stack/postgres works without TLS,</text>
-<text class="t" x="390" y="361">so only on a private network;</text>
-<text class="t" x="390" y="379">managed databases want TLS.</text>
-<text class="t" x="740" y="343">#70</text>
-<path class="l" d="M0 389.5H800"/>
-<text class="t b" x="6" y="409">Cloudflare: read and write R2</text>
-<text class="t b" x="6" y="427">storage</text>
-<circle class="dev" cx="283" cy="404" r="5"/>
-<text class="t" x="293" y="409">In dev</text>
-<text class="t" x="390" y="409">The S3 client (stack/object-store)</text>
-<text class="t" x="390" y="427">has no TLS yet, and R2 is reached</text>
-<text class="t" x="390" y="445">over https only.</text>
-<text class="t" x="740" y="409">#70</text>
-<path class="l" d="M0 455.5H800"/>
-<path class="l" d="M0.5 0V456"/>
-<path class="l" d="M272 0V456"/>
-<path class="l" d="M384 0V456"/>
-<path class="l" d="M640 0V456"/>
-<path class="l" d="M734 0V456"/>
-<path class="l" d="M799.5 0V456"/>
+<path class="l" d="M0 143.5H800"/>
+<text class="t b" x="6" y="163">Backblaze: read and write B2</text>
+<text class="t b" x="6" y="181">storage</text>
+<circle class="dev" cx="283" cy="158" r="5"/>
+<text class="t" x="293" y="163">1 of 3</text>
+<text class="s" x="278" y="180">steps</text>
+<text class="t" x="390" y="163">Left: https; a run against Backblaze</text>
+<text class="t" x="740" y="163">#70</text>
+<path class="l" d="M0 191.5H800"/>
+<rect class="odd" y="192" width="800" height="84"/>
+<text class="t b" x="6" y="211">The Kubernetes deploy file run on</text>
+<text class="t b" x="6" y="229">GKE, EKS, AKS and OKE</text>
+<circle class="dev" cx="283" cy="206" r="5"/>
+<text class="t" x="293" y="211">1 of 5</text>
+<text class="s" x="278" y="228">steps</text>
+<text class="t" x="390" y="211">Left: Google Cloud - a run on GKE;</text>
+<text class="t" x="390" y="229">AWS - a run on EKS; Azure - a run</text>
+<text class="t" x="390" y="247">on AKS; Oracle Cloud - a run on</text>
+<text class="t" x="390" y="265">OKE</text>
+<text class="t" x="740" y="211">#70</text>
+<path class="l" d="M0 275.5H800"/>
+<text class="t b" x="6" y="295">Managed Postgres on each cloud,</text>
+<text class="t b" x="6" y="313">over TLS</text>
+<circle class="dev" cx="283" cy="290" r="5"/>
+<text class="t" x="293" y="295">2 of 6</text>
+<text class="s" x="278" y="312">steps</text>
+<text class="t" x="390" y="295">Left: Google Cloud - a run against</text>
+<text class="t" x="390" y="313">Cloud SQL; AWS - a run against</text>
+<text class="t" x="390" y="331">RDS; Azure - a run against Azure</text>
+<text class="t" x="390" y="349">Database; Oracle Cloud - a run</text>
+<text class="t" x="390" y="367">against OCI PostgreSQL</text>
+<text class="t" x="740" y="295">#70</text>
+<path class="l" d="M0 377.5H800"/>
+<rect class="odd" y="378" width="800" height="48"/>
+<text class="t b" x="6" y="397">Cloudflare: read and write R2</text>
+<text class="t b" x="6" y="415">storage</text>
+<circle class="dev" cx="283" cy="392" r="5"/>
+<text class="t" x="293" y="397">1 of 3</text>
+<text class="s" x="278" y="414">steps</text>
+<text class="t" x="390" y="397">Left: https; a run against</text>
+<text class="t" x="390" y="415">Cloudflare</text>
+<text class="t" x="740" y="397">#70</text>
+<path class="l" d="M0 425.5H800"/>
+<path class="l" d="M0.5 0V426"/>
+<path class="l" d="M272 0V426"/>
+<path class="l" d="M384 0V426"/>
+<path class="l" d="M640 0V426"/>
+<path class="l" d="M734 0V426"/>
+<path class="l" d="M799.5 0V426"/>
 </svg>

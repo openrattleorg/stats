@@ -37,12 +37,12 @@
 <text class="t" x="191" y="133">n/a</text>
 <circle class="na" cx="271" cy="128" r="4.3"/>
 <text class="t" x="281" y="133">n/a</text>
-<circle class="dev" cx="361" cy="128" r="5"/>
-<text class="t" x="371" y="133">In dev</text>
-<circle class="dev" cx="451" cy="128" r="5"/>
-<text class="t" x="461" y="133">In dev</text>
-<circle class="dev" cx="541" cy="128" r="5"/>
-<text class="t" x="551" y="133">In dev</text>
+<circle class="yes" cx="361" cy="128" r="5"/>
+<text class="t" x="371" y="133">Done</text>
+<circle class="plan" cx="451" cy="128" r="5"/>
+<text class="t" x="461" y="133">Roadmap</text>
+<circle class="plan" cx="541" cy="128" r="5"/>
+<text class="t" x="551" y="133">Roadmap</text>
 <circle class="na" cx="631" cy="128" r="4.3"/>
 <text class="t" x="641" y="133">n/a</text>
 <circle class="na" cx="721" cy="128" r="4.3"/>

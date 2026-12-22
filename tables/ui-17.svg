@@ -104,7 +104,8 @@
 <text class="t b" x="6" y="361">logging and a dev</text>
 <text class="t b" x="6" y="379">overlay</text>
 <circle class="dev" cx="181" cy="338" r="5"/>
-<text class="t" x="191" y="343">In dev</text>
+<text class="t" x="191" y="343">3 of 4</text>
+<text class="s" x="176" y="360">steps</text>
 <circle class="na" cx="271" cy="338" r="4.3"/>
 <text class="t" x="281" y="343">n/a</text>
 <circle class="na" cx="361" cy="338" r="4.3"/>
@@ -122,7 +123,8 @@
 <text class="t b" x="6" y="427">headless and end to</text>
 <text class="t b" x="6" y="445">end in a browser</text>
 <circle class="dev" cx="181" cy="404" r="5"/>
-<text class="t" x="191" y="409">In dev</text>
+<text class="t" x="191" y="409">1 of 3</text>
+<text class="s" x="176" y="426">steps</text>
 <circle class="na" cx="271" cy="404" r="4.3"/>
 <text class="t" x="281" y="409">n/a</text>
 <circle class="na" cx="361" cy="404" r="4.3"/>

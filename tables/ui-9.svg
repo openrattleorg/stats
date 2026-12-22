@@ -18,7 +18,8 @@
 <circle class="yes" cx="271" cy="62" r="5"/>
 <text class="t" x="281" y="67">Done</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
-<text class="t" x="371" y="67">In dev</text>
+<text class="t" x="371" y="67">2 of 3</text>
+<text class="s" x="356" y="84">steps</text>
 <circle class="plan" cx="451" cy="62" r="5"/>
 <text class="t" x="461" y="67">Roadmap</text>
 <circle class="plan" cx="541" cy="62" r="5"/>
@@ -32,9 +33,11 @@
 <text class="t b" x="6" y="133">Translations for apps</text>
 <text class="t b" x="6" y="151">in several languages</text>
 <circle class="dev" cx="181" cy="128" r="5"/>
-<text class="t" x="191" y="133">In dev</text>
+<text class="t" x="191" y="133">4 of 5</text>
+<text class="s" x="176" y="150">steps</text>
 <circle class="dev" cx="271" cy="128" r="5"/>
-<text class="t" x="281" y="133">In dev</text>
+<text class="t" x="281" y="133">4 of 5</text>
+<text class="s" x="266" y="150">steps</text>
 <circle class="plan" cx="361" cy="128" r="5"/>
 <text class="t" x="371" y="133">Roadmap</text>
 <circle class="plan" cx="451" cy="128" r="5"/>
