@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="555" viewBox="0 0 800 555" role="img"><title>What we added to the original Rattle</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="555"/><path class="l" d="M0 .5H800"/>
+<rect class="head" y="0" width="800" height="30"/>
+<text class="t b" font-size="13" x="6" y="19">Part</text>
+<text class="t b" font-size="13" x="326" y="19">Original Rattle</text>
+<text class="t b" font-size="13" x="566" y="19">Open Rattle</text>
+<path class="l" d="M0 29.5H800"/>
+<text class="t b" x="6" y="49">Language</text>
+<text class="t" x="326" y="49">65/78</text>
+<text class="s" x="326" y="66">features</text>
+<text class="t" x="566" y="49">68/78</text>
+<text class="s" x="566" y="66">features</text>
+<path class="l" d="M0 74.5H800"/>
+<rect class="odd" y="75" width="800" height="45"/>
+<text class="t b" x="6" y="94">Standard library</text>
+<text class="t" x="326" y="94">37/45</text>
+<text class="s" x="326" y="111">features</text>
+<text class="t" x="566" y="94">41/45</text>
+<text class="s" x="566" y="111">features</text>
+<path class="l" d="M0 119.5H800"/>
+<text class="t b" x="6" y="139">Compiler</text>
+<text class="t" x="326" y="139">5/18</text>
+<text class="s" x="326" y="156">features</text>
+<text class="t" x="566" y="139">6/18</text>
+<text class="s" x="566" y="156">features</text>
+<path class="l" d="M0 164.5H800"/>
+<rect class="odd" y="165" width="800" height="45"/>
+<text class="t b" x="6" y="184">Proofs</text>
+<text class="t" x="326" y="184">4/8</text>
+<text class="s" x="326" y="201">features</text>
+<text class="t" x="566" y="184">4/8</text>
+<text class="s" x="566" y="201">features</text>
+<path class="l" d="M0 209.5H800"/>
+<text class="t b" x="6" y="229">Developer tools</text>
+<text class="t" x="326" y="229">6/30</text>
+<text class="s" x="326" y="246">features</text>
+<text class="t" x="566" y="229">11/30</text>
+<text class="s" x="566" y="246">features</text>
+<path class="l" d="M0 254.5H800"/>
+<rect class="odd" y="255" width="800" height="45"/>
+<text class="t b" x="6" y="274">Front end and UI</text>
+<text class="t" x="326" y="274">0/177</text>
+<text class="s" x="326" y="291">features</text>
+<text class="t" x="566" y="274">115/177</text>
+<text class="s" x="566" y="291">features</text>
+<path class="l" d="M0 299.5H800"/>
+<text class="t b" x="6" y="319">Web server and databases</text>
+<text class="t" x="326" y="319">1/30</text>
+<text class="s" x="326" y="336">features</text>
+<text class="t" x="566" y="319">26/30</text>
+<text class="s" x="566" y="336">features</text>
+<path class="l" d="M0 344.5H800"/>
+<rect class="odd" y="345" width="800" height="45"/>
+<text class="t b" x="6" y="364">Cloud, deploy and sign-in</text>
+<text class="t" x="326" y="364">0/72</text>
+<text class="s" x="326" y="381">features</text>
+<text class="t" x="566" y="364">6/72</text>
+<text class="s" x="566" y="381">features</text>
+<path class="l" d="M0 389.5H800"/>
+<text class="t b" x="6" y="409">Systems it runs on</text>
+<text class="t" x="326" y="409">1/23</text>
+<text class="s" x="326" y="426">features</text>
+<text class="t" x="566" y="409">3/23</text>
+<text class="s" x="566" y="426">features</text>
+<path class="l" d="M0 434.5H800"/>
+<rect class="odd" y="435" width="800" height="45"/>
+<text class="t b" x="6" y="454">GPUs, AI chips and Python</text>
+<text class="t" x="326" y="454">0/52</text>
+<text class="s" x="326" y="471">features</text>
+<text class="t" x="566" y="454">0/52</text>
+<text class="s" x="566" y="471">features</text>
+<path class="l" d="M0 479.5H800"/>
+<text class="t b" x="6" y="499">Everything</text>
+<text class="t" x="326" y="499">119/533</text>
+<text class="s" x="326" y="516">features</text>
+<text class="t" x="566" y="499">280/533</text>
+<text class="s" x="566" y="516">features</text>
+<path class="l" d="M0 524.5H800"/>
+<rect class="odd" y="525" width="800" height="30"/>
+<text class="t b" x="6" y="544">Takes contributions</text>
+<text class="t" x="326" y="544">No</text>
+<text class="t" x="566" y="544">Yes</text>
+<path class="l" d="M0 554.5H800"/>
+<path class="l" d="M0.5 0V555"/>
+<path class="l" d="M320 0V555"/>
+<path class="l" d="M560 0V555"/>
+<path class="l" d="M799.5 0V555"/>
+</svg>
