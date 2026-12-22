@@ -1,3 +1,31 @@
-# stats
+# Open Rattle in numbers
 
-The numbers [openrattle.org](https://openrattle.org/) shows, in `stats.json`. A GitHub Action rewrites it every five minutes from the public GitHub API. The code and its tests are reviewed in [openrattleorg/rattle](https://github.com/openrattleorg/rattle/tree/main/tools/site-stats). Apache-2.0.
+Counted 22 December 2026, 01:28 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+
+| Open Rattle | Count |
+|---|--:|
+| Commits ahead of upstream | 2228 |
+| Contributors | 35 |
+| Pull requests merged | 827 |
+| Stars | 70 |
+
+## Every fork of Rattle, ranked by its own commits
+
+| Fork | Its own work |
+|---|---|
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2228&nbsp;commits · 35&nbsp;people · 70&nbsp;stars |
+| 2. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 180&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
+| 3. [springmin/rattle](https://github.com/springmin/rattle) | 128&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 4. [davesnx/rattle](https://github.com/davesnx/rattle) | 114&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
+| 5. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 111&nbsp;commits · 16&nbsp;people · 6&nbsp;stars |
+| 6. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 7. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 71&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
+| 8. [0xSufi/rattle](https://github.com/0xSufi/rattle) | 48&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 9. [wcygan/rattle](https://github.com/wcygan/rattle) | 47&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 10. [and3rn3t/rattle](https://github.com/and3rn3t/rattle) | 41&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
+
+Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
+
+## About this repository
+
+It holds the numbers [openrattle.org](https://openrattle.org/#forks) shows: [`stats.json`](stats.json) for programs, and this page for people. A GitHub Action rewrites both from the public GitHub API, so an edit made here by hand is overwritten. The code and its tests are reviewed in [openrattleorg/rattle](https://github.com/openrattleorg/rattle/tree/main/tools/site-stats). Apache-2.0.
