@@ -25,13 +25,13 @@
 <text class="t" x="390" y="127">Rattle's own test suite</text>
 <path class="l" d="M0 155.5H800"/>
 <rect class="odd" y="156" width="800" height="66"/>
-<text class="t b" x="6" y="175">antt check writes the project</text>
-<text class="t b" x="6" y="193">YAML notes a new repository</text>
-<text class="t b" x="6" y="211">needs</text>
+<text class="t b" x="6" y="175">antt init --project-notes writes the</text>
+<text class="t b" x="6" y="193">project YAML notes a repository</text>
+<text class="t b" x="6" y="211">lacks, only when asked</text>
 <circle class="yes" cx="283" cy="170" r="5"/>
 <text class="t" x="293" y="175">Done</text>
-<text class="t" x="390" y="175">the_files_are_the_templates</text>
-<text class="t" x="646" y="175">2026-12-20</text>
+<text class="t" x="390" y="175">a_check_writes_no_project_notes</text>
+<text class="t" x="646" y="175">2026-12-22</text>
 <path class="l" d="M0 221.5H800"/>
 <text class="t b" x="6" y="241">Profiles that name inlined</text>
 <text class="t b" x="6" y="259">functions</text>
