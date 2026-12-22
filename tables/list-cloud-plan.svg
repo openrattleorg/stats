@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2406" viewBox="0 0 800 2406" role="img"><title>Cloud and infrastructure: every feature, On the roadmap</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2406"/><path class="l" d="M0 .5H800"/>
+<rect class="head" y="0" width="800" height="30"/>
+<text class="t b" font-size="13" x="6" y="19">Feature</text>
+<text class="t b" font-size="13" x="278" y="19">Status</text>
+<text class="t b" font-size="13" x="390" y="19">Proved by, or what is missing</text>
+<text class="t b" font-size="13" x="646" y="19">Done on</text>
+<text class="t b" font-size="13" x="740" y="19">Issue</text>
+<path class="l" d="M0 29.5H800"/>
+<text class="t b" x="6" y="49">Publish signed images to a registry</text>
+<circle class="plan" cx="283" cy="44" r="5"/>
+<text class="t" x="293" y="49">Roadmap</text>
+<text class="t" x="390" y="49">Publishing needs the owner's</text>
+<text class="t" x="390" y="67">approval; nothing is pushed today.</text>
+<text class="t" x="740" y="49">#285</text>
+<path class="l" d="M0 77.5H800"/>
+<rect class="odd" y="78" width="800" height="48"/>
+<text class="t b" x="6" y="97">Azure: a deploy file for Container</text>
+<text class="t b" x="6" y="115">Apps</text>
+<circle class="plan" cx="283" cy="92" r="5"/>
+<text class="t" x="293" y="97">Roadmap</text>
+<text class="t" x="390" y="97">No Azure deploy file yet.</text>
+<text class="t" x="740" y="97">#70</text>
+<path class="l" d="M0 125.5H800"/>
+<text class="t b" x="6" y="145">Azure: read and write Blob Storage</text>
+<circle class="plan" cx="283" cy="140" r="5"/>
+<text class="t" x="293" y="145">Roadmap</text>
+<text class="t" x="390" y="145">No Azure storage client yet.</text>
+<text class="t" x="740" y="145">#70</text>
+<path class="l" d="M0 155.5H800"/>
+<rect class="odd" y="156" width="800" height="48"/>
+<text class="t b" x="6" y="175">AWS: a deploy file for containers</text>
+<text class="t b" x="6" y="193">on ECS</text>
+<circle class="plan" cx="283" cy="170" r="5"/>
+<text class="t" x="293" y="175">Roadmap</text>
+<text class="t" x="390" y="175">No ECS deploy file yet.</text>
+<text class="t" x="740" y="175">#70</text>
+<path class="l" d="M0 203.5H800"/>
+<text class="t b" x="6" y="223">Oracle Cloud: a deploy file for</text>
+<text class="t b" x="6" y="241">Container Instances</text>
+<circle class="plan" cx="283" cy="218" r="5"/>
+<text class="t" x="293" y="223">Roadmap</text>
+<text class="t" x="390" y="223">No Oracle Cloud deploy file yet.</text>
+<text class="t" x="740" y="223">#70</text>
+<path class="l" d="M0 251.5H800"/>
+<rect class="odd" y="252" width="800" height="48"/>
+<text class="t b" x="6" y="271">Google Cloud: serverless functions</text>
+<circle class="plan" cx="283" cy="266" r="5"/>
+<text class="t" x="293" y="271">Roadmap</text>
+<text class="t" x="390" y="271">Only the AWS Lambda loop exists</text>
+<text class="t" x="390" y="289">(cloud-serverless).</text>
+<text class="t" x="740" y="271">#70</text>
+<path class="l" d="M0 299.5H800"/>
+<text class="t b" x="6" y="319">Azure: serverless functions</text>
+<circle class="plan" cx="283" cy="314" r="5"/>
+<text class="t" x="293" y="319">Roadmap</text>
+<text class="t" x="390" y="319">Only the AWS Lambda loop exists</text>
+<text class="t" x="390" y="337">(cloud-serverless).</text>
+<text class="t" x="740" y="319">#70</text>
+<path class="l" d="M0 347.5H800"/>
+<rect class="odd" y="348" width="800" height="48"/>
+<text class="t b" x="6" y="367">Oracle Cloud: serverless functions</text>
+<circle class="plan" cx="283" cy="362" r="5"/>
+<text class="t" x="293" y="367">Roadmap</text>
+<text class="t" x="390" y="367">Only the AWS Lambda loop exists</text>
+<text class="t" x="390" y="385">(cloud-serverless).</text>
+<text class="t" x="740" y="367">#70</text>
+<path class="l" d="M0 395.5H800"/>
+<text class="t b" x="6" y="415">Push images to each cloud's own</text>
+<text class="t b" x="6" y="433">registry</text>
+<circle class="plan" cx="283" cy="410" r="5"/>
+<text class="t" x="293" y="415">Roadmap</text>
+<text class="t" x="390" y="415">Nothing is pushed today, see</text>
+<text class="t" x="390" y="433">cloud-registry.</text>
+<text class="t" x="740" y="415">#70</text>
+<path class="l" d="M0 443.5H800"/>
+<rect class="odd" y="444" width="800" height="66"/>
+<text class="t b" x="6" y="463">Read secrets from each cloud's</text>
+<text class="t b" x="6" y="481">secret store</text>
+<circle class="plan" cx="283" cy="458" r="5"/>
+<text class="t" x="293" y="463">Roadmap</text>
+<text class="t" x="390" y="463">Configuration comes from the</text>
+<text class="t" x="390" y="481">environment only</text>
+<text class="t" x="390" y="499">(backend-config-env).</text>
+<text class="t" x="740" y="463">#70</text>
+<path class="l" d="M0 509.5H800"/>
+<text class="t b" x="6" y="529">Message queues: send and receive</text>
+<text class="t b" x="6" y="547">jobs</text>
+<circle class="plan" cx="283" cy="524" r="5"/>
+<text class="t" x="293" y="529">Roadmap</text>
+<text class="t" x="390" y="529">Background jobs run inside one</text>
+<text class="t" x="390" y="547">server (backend-jobs); no queue</text>
+<text class="t" x="390" y="565">client yet.</text>
+<text class="t" x="740" y="529">#70</text>
+<path class="l" d="M0 575.5H800"/>
+<rect class="odd" y="576" width="800" height="48"/>
+<text class="t b" x="6" y="595">Run a job on a schedule from the</text>
+<text class="t b" x="6" y="613">cloud</text>
+<circle class="plan" cx="283" cy="590" r="5"/>
+<text class="t" x="293" y="595">Roadmap</text>
+<text class="t" x="390" y="595">Schedules run inside one server</text>
+<text class="t" x="390" y="613">only (backend-jobs).</text>
+<text class="t" x="740" y="595">#70</text>
+<path class="l" d="M0 623.5H800"/>
+<text class="t b" x="6" y="643">Publish a static site to storage</text>
+<text class="t b" x="6" y="661">behind a CDN</text>
+<circle class="plan" cx="283" cy="638" r="5"/>
+<text class="t" x="293" y="643">Roadmap</text>
+<text class="t" x="390" y="643">Static pages build (ui-ssg); no</text>
+<text class="t" x="390" y="661">command publishes them.</text>
+<text class="t" x="740" y="643">#70</text>
+<path class="l" d="M0 671.5H800"/>
+<rect class="odd" y="672" width="800" height="84"/>
+<text class="t b" x="6" y="691">Send logs and metrics to each</text>
+<text class="t b" x="6" y="709">cloud's monitoring</text>
+<circle class="plan" cx="283" cy="686" r="5"/>
+<text class="t" x="293" y="691">Roadmap</text>
+<text class="t" x="390" y="691">Logs are JSON lines and a metrics</text>
+<text class="t" x="390" y="709">endpoint exists</text>
+<text class="t" x="390" y="727">(cloud-health-metrics); nothing</text>
+<text class="t" x="390" y="745">sends them on.</text>
+<text class="t" x="740" y="691">#70</text>
+<path class="l" d="M0 755.5H800"/>
+<text class="t b" x="6" y="775">Deploy from GitHub Actions to each</text>
+<text class="t b" x="6" y="793">cloud</text>
+<circle class="plan" cx="283" cy="770" r="5"/>
+<text class="t" x="293" y="775">Roadmap</text>
+<text class="t" x="390" y="775">CI builds and tests the image</text>
+<text class="t" x="390" y="793">(cloud-multi-arch-ci); no step</text>
+<text class="t" x="390" y="811">deploys it.</text>
+<text class="t" x="740" y="775">#70</text>
+<path class="l" d="M0 821.5H800"/>
+<rect class="odd" y="822" width="800" height="30"/>
+<text class="t b" x="6" y="841">Describe the whole setup as code</text>
+<circle class="plan" cx="283" cy="836" r="5"/>
+<text class="t" x="293" y="841">Roadmap</text>
+<text class="t" x="390" y="841">No templates yet.</text>
+<text class="t" x="740" y="841">#70</text>
+<path class="l" d="M0 851.5H800"/>
+<text class="t b" x="6" y="871">Document and key-value databases</text>
+<text class="t b" x="6" y="889">of the clouds</text>
+<circle class="plan" cx="283" cy="866" r="5"/>
+<text class="t" x="293" y="871">Roadmap</text>
+<text class="t" x="390" y="871">No client yet.</text>
+<text class="t" x="740" y="871">#70</text>
+<path class="l" d="M0 899.5H800"/>
+<rect class="odd" y="900" width="800" height="48"/>
+<text class="t b" x="6" y="919">Data warehouses: load rows and</text>
+<text class="t b" x="6" y="937">run queries</text>
+<circle class="plan" cx="283" cy="914" r="5"/>
+<text class="t" x="293" y="919">Roadmap</text>
+<text class="t" x="390" y="919">No client yet.</text>
+<text class="t" x="740" y="919">#70</text>
+<path class="l" d="M0 947.5H800"/>
+<text class="t b" x="6" y="967">AI models hosted by a cloud, called</text>
+<text class="t b" x="6" y="985">from a server</text>
+<circle class="plan" cx="283" cy="962" r="5"/>
+<text class="t" x="293" y="967">Roadmap</text>
+<text class="t" x="390" y="967">No client yet.</text>
+<text class="t" x="740" y="967">#70</text>
+<path class="l" d="M0 995.5H800"/>
+<rect class="odd" y="996" width="800" height="30"/>
+<text class="t b" x="6" y="1015">Google Cloud: Spanner database</text>
+<circle class="plan" cx="283" cy="1010" r="5"/>
+<text class="t" x="293" y="1015">Roadmap</text>
+<text class="t" x="390" y="1015">No client yet.</text>
+<text class="t" x="740" y="1015">#70</text>
+<path class="l" d="M0 1025.5H800"/>
+<text class="t b" x="6" y="1045">AWS: Aurora DSQL database</text>
+<circle class="plan" cx="283" cy="1040" r="5"/>
+<text class="t" x="293" y="1045">Roadmap</text>
+<text class="t" x="390" y="1045">No client yet, and no signed sign-in</text>
+<text class="t" x="390" y="1063">tokens for it.</text>
+<text class="t" x="740" y="1045">#70</text>
+<path class="l" d="M0 1073.5H800"/>
+<rect class="odd" y="1074" width="800" height="66"/>
+<text class="t b" x="6" y="1093">AWS: Lambda@Edge functions</text>
+<text class="t b" x="6" y="1111">beside the CDN</text>
+<circle class="plan" cx="283" cy="1088" r="5"/>
+<text class="t" x="293" y="1093">Roadmap</text>
+<text class="t" x="390" y="1093">The Lambda runtime works</text>
+<text class="t" x="390" y="1111">(cloud-serverless); nothing handles</text>
+<text class="t" x="390" y="1129">its CDN events yet.</text>
+<text class="t" x="740" y="1093">#70</text>
+<path class="l" d="M0 1139.5H800"/>
+<text class="t b" x="6" y="1159">Azure: sign in with Entra ID</text>
+<circle class="plan" cx="283" cy="1154" r="5"/>
+<text class="t" x="293" y="1159">Roadmap</text>
+<text class="t" x="390" y="1159">No client yet.</text>
+<text class="t" x="740" y="1159">#70</text>
+<path class="l" d="M0 1169.5H800"/>
+<rect class="odd" y="1170" width="800" height="48"/>
+<text class="t b" x="6" y="1189">Oracle Cloud: Autonomous</text>
+<text class="t b" x="6" y="1207">Database</text>
+<circle class="plan" cx="283" cy="1184" r="5"/>
+<text class="t" x="293" y="1189">Roadmap</text>
+<text class="t" x="390" y="1189">No Oracle Database driver yet.</text>
+<text class="t" x="740" y="1189">#70</text>
+<path class="l" d="M0 1217.5H800"/>
+<text class="t b" x="6" y="1237">Backblaze: the native B2 API,</text>
+<text class="t b" x="6" y="1255">beside the S3 one</text>
+<circle class="plan" cx="283" cy="1232" r="5"/>
+<text class="t" x="293" y="1237">Roadmap</text>
+<text class="t" x="390" y="1237">No client yet.</text>
+<text class="t" x="740" y="1237">#70</text>
+<path class="l" d="M0 1265.5H800"/>
+<rect class="odd" y="1266" width="800" height="30"/>
+<text class="t b" x="6" y="1285">GitHub: sign in with GitHub</text>
+<circle class="plan" cx="283" cy="1280" r="5"/>
+<text class="t" x="293" y="1285">Roadmap</text>
+<text class="t" x="390" y="1285">No client yet.</text>
+<text class="t" x="740" y="1285">#70</text>
+<path class="l" d="M0 1295.5H800"/>
+<text class="t b" x="6" y="1315">GitHub: publish built programs as a</text>
+<text class="t b" x="6" y="1333">release</text>
+<circle class="plan" cx="283" cy="1310" r="5"/>
+<text class="t" x="293" y="1315">Roadmap</text>
+<text class="t" x="390" y="1315">No action or command publishes an</text>
+<text class="t" x="390" y="1333">app yet.</text>
+<text class="t" x="740" y="1315">#70</text>
+<path class="l" d="M0 1343.5H800"/>
+<rect class="odd" y="1344" width="800" height="30"/>
+<text class="t b" x="6" y="1363">Sign in with Google on a website</text>
+<circle class="plan" cx="283" cy="1358" r="5"/>
+<text class="t" x="293" y="1363">Roadmap</text>
+<text class="t" x="390" y="1363">No client yet.</text>
+<text class="t" x="740" y="1363">#70</text>
+<path class="l" d="M0 1373.5H800"/>
+<text class="t b" x="6" y="1393">Sign in with Apple on a website</text>
+<circle class="plan" cx="283" cy="1388" r="5"/>
+<text class="t" x="293" y="1393">Roadmap</text>
+<text class="t" x="390" y="1393">No client yet.</text>
+<text class="t" x="740" y="1393">#70</text>
+<path class="l" d="M0 1403.5H800"/>
+<rect class="odd" y="1404" width="800" height="30"/>
+<text class="t b" x="6" y="1423">Sign in with Facebook</text>
+<circle class="plan" cx="283" cy="1418" r="5"/>
+<text class="t" x="293" y="1423">Roadmap</text>
+<text class="t" x="390" y="1423">No client yet.</text>
+<text class="t" x="740" y="1423">#70</text>
+<path class="l" d="M0 1433.5H800"/>
+<text class="t b" x="6" y="1453">Sign in with Amazon</text>
+<circle class="plan" cx="283" cy="1448" r="5"/>
+<text class="t" x="293" y="1453">Roadmap</text>
+<text class="t" x="390" y="1453">No client yet.</text>
+<text class="t" x="740" y="1453">#70</text>
+<path class="l" d="M0 1463.5H800"/>
+<rect class="odd" y="1464" width="800" height="30"/>
+<text class="t b" x="6" y="1483">Sign in with X</text>
+<circle class="plan" cx="283" cy="1478" r="5"/>
+<text class="t" x="293" y="1483">Roadmap</text>
+<text class="t" x="390" y="1483">No client yet.</text>
+<text class="t" x="740" y="1483">#70</text>
+<path class="l" d="M0 1493.5H800"/>
+<text class="t b" x="6" y="1513">Sign in with Discord</text>
+<circle class="plan" cx="283" cy="1508" r="5"/>
+<text class="t" x="293" y="1513">Roadmap</text>
+<text class="t" x="390" y="1513">No client yet.</text>
+<text class="t" x="740" y="1513">#70</text>
+<path class="l" d="M0 1523.5H800"/>
+<rect class="odd" y="1524" width="800" height="30"/>
+<text class="t b" x="6" y="1543">Sign in with LinkedIn</text>
+<circle class="plan" cx="283" cy="1538" r="5"/>
+<text class="t" x="293" y="1543">Roadmap</text>
+<text class="t" x="390" y="1543">No client yet.</text>
+<text class="t" x="740" y="1543">#70</text>
+<path class="l" d="M0 1553.5H800"/>
+<text class="t b" x="6" y="1573">Sign in with GitLab</text>
+<circle class="plan" cx="283" cy="1568" r="5"/>
+<text class="t" x="293" y="1573">Roadmap</text>
+<text class="t" x="390" y="1573">No client yet.</text>
+<text class="t" x="740" y="1573">#70</text>
+<path class="l" d="M0 1583.5H800"/>
+<rect class="odd" y="1584" width="800" height="48"/>
+<text class="t b" x="6" y="1603">Sign in with Steam: website,</text>
+<text class="t b" x="6" y="1621">session tickets, player name</text>
+<circle class="plan" cx="283" cy="1598" r="5"/>
+<text class="t" x="293" y="1603">Roadmap</text>
+<text class="t" x="390" y="1603">No client yet.</text>
+<text class="t" x="740" y="1603">#70</text>
+<path class="l" d="M0 1631.5H800"/>
+<text class="t b" x="6" y="1651">Sign in with any OpenID Connect</text>
+<text class="t b" x="6" y="1669">provider</text>
+<circle class="plan" cx="283" cy="1646" r="5"/>
+<text class="t" x="293" y="1651">Roadmap</text>
+<text class="t" x="390" y="1651">No client yet.</text>
+<text class="t" x="740" y="1651">#70</text>
+<path class="l" d="M0 1679.5H800"/>
+<rect class="odd" y="1680" width="800" height="48"/>
+<text class="t b" x="6" y="1699">Sign in from an app through the</text>
+<text class="t b" x="6" y="1717">system's browser</text>
+<circle class="plan" cx="283" cy="1694" r="5"/>
+<text class="t" x="293" y="1699">Roadmap</text>
+<text class="t" x="390" y="1699">No client yet.</text>
+<text class="t" x="740" y="1699">#70</text>
+<path class="l" d="M0 1727.5H800"/>
+<text class="t b" x="6" y="1747">Sign in with Google from an app</text>
+<circle class="plan" cx="283" cy="1742" r="5"/>
+<text class="t" x="293" y="1747">Roadmap</text>
+<text class="t" x="390" y="1747">No client yet.</text>
+<text class="t" x="740" y="1747">#70</text>
+<path class="l" d="M0 1757.5H800"/>
+<rect class="odd" y="1758" width="800" height="48"/>
+<text class="t b" x="6" y="1777">Sign in with Apple from an app,</text>
+<text class="t b" x="6" y="1795">with the system's own sheet</text>
+<circle class="plan" cx="283" cy="1772" r="5"/>
+<text class="t" x="293" y="1777">Roadmap</text>
+<text class="t" x="390" y="1777">No client yet.</text>
+<text class="t" x="740" y="1777">#70</text>
+<path class="l" d="M0 1805.5H800"/>
+<text class="t b" x="6" y="1825">Check a provider's ID token (RS256</text>
+<text class="t b" x="6" y="1843">and ES256 signatures)</text>
+<circle class="plan" cx="283" cy="1820" r="5"/>
+<text class="t" x="293" y="1825">Roadmap</text>
+<text class="t" x="390" y="1825">The signatures these tokens use,</text>
+<text class="t" x="390" y="1843">RS256 and ES256, are not checked</text>
+<text class="t" x="390" y="1861">yet; HS256 is.</text>
+<text class="t" x="740" y="1825">#70</text>
+<path class="l" d="M0 1871.5H800"/>
+<rect class="odd" y="1872" width="800" height="48"/>
+<text class="t b" x="6" y="1891">Read the signed-in person's name</text>
+<text class="t b" x="6" y="1909">and email from the provider</text>
+<circle class="plan" cx="283" cy="1886" r="5"/>
+<text class="t" x="293" y="1891">Roadmap</text>
+<text class="t" x="390" y="1891">No client yet.</text>
+<text class="t" x="740" y="1891">#70</text>
+<path class="l" d="M0 1919.5H800"/>
+<text class="t b" x="6" y="1939">Stay signed in: renew a provider's</text>
+<text class="t b" x="6" y="1957">token</text>
+<circle class="plan" cx="283" cy="1934" r="5"/>
+<text class="t" x="293" y="1939">Roadmap</text>
+<text class="t" x="390" y="1939">No client yet.</text>
+<text class="t" x="740" y="1939">#70</text>
+<path class="l" d="M0 1967.5H800"/>
+<rect class="odd" y="1968" width="800" height="48"/>
+<text class="t b" x="6" y="1987">Sign out at the provider: revoke its</text>
+<text class="t b" x="6" y="2005">token</text>
+<circle class="plan" cx="283" cy="1982" r="5"/>
+<text class="t" x="293" y="1987">Roadmap</text>
+<text class="t" x="390" y="1987">No client yet.</text>
+<text class="t" x="740" y="1987">#70</text>
+<path class="l" d="M0 2015.5H800"/>
+<text class="t b" x="6" y="2035">Sign in with a passkey (WebAuthn)</text>
+<circle class="plan" cx="283" cy="2030" r="5"/>
+<text class="t" x="293" y="2035">Roadmap</text>
+<text class="t" x="390" y="2035">No client yet.</text>
+<text class="t" x="740" y="2035">#70</text>
+<path class="l" d="M0 2045.5H800"/>
+<rect class="odd" y="2046" width="800" height="48"/>
+<text class="t b" x="6" y="2065">Cloud save: Google Drive app folder</text>
+<text class="t b" x="6" y="2083">and Play Games</text>
+<circle class="plan" cx="283" cy="2060" r="5"/>
+<text class="t" x="293" y="2065">Roadmap</text>
+<text class="t" x="390" y="2065">No client yet.</text>
+<text class="t" x="740" y="2065">#70</text>
+<path class="l" d="M0 2093.5H800"/>
+<text class="t b" x="6" y="2113">Cloud save: iCloud and Game</text>
+<text class="t b" x="6" y="2131">Center</text>
+<circle class="plan" cx="283" cy="2108" r="5"/>
+<text class="t" x="293" y="2113">Roadmap</text>
+<text class="t" x="390" y="2113">No client yet.</text>
+<text class="t" x="740" y="2113">#70</text>
+<path class="l" d="M0 2141.5H800"/>
+<rect class="odd" y="2142" width="800" height="48"/>
+<text class="t b" x="6" y="2161">Cloud save: OneDrive app folder</text>
+<text class="t b" x="6" y="2179">and Xbox</text>
+<circle class="plan" cx="283" cy="2156" r="5"/>
+<text class="t" x="293" y="2161">Roadmap</text>
+<text class="t" x="390" y="2161">No client yet.</text>
+<text class="t" x="740" y="2161">#70</text>
+<path class="l" d="M0 2189.5H800"/>
+<text class="t b" x="6" y="2209">Cloud save: Steam Cloud</text>
+<circle class="plan" cx="283" cy="2204" r="5"/>
+<text class="t" x="293" y="2209">Roadmap</text>
+<text class="t" x="390" y="2209">No client yet.</text>
+<text class="t" x="740" y="2209">#70</text>
+<path class="l" d="M0 2219.5H800"/>
+<rect class="odd" y="2220" width="800" height="30"/>
+<text class="t b" x="6" y="2239">Cloud save on your own server</text>
+<circle class="plan" cx="283" cy="2234" r="5"/>
+<text class="t" x="293" y="2239">Roadmap</text>
+<text class="t" x="390" y="2239">No client yet.</text>
+<text class="t" x="740" y="2239">#70</text>
+<path class="l" d="M0 2249.5H800"/>
+<text class="t b" x="6" y="2269">Scores and achievements: Google</text>
+<text class="t b" x="6" y="2287">Play Games</text>
+<circle class="plan" cx="283" cy="2264" r="5"/>
+<text class="t" x="293" y="2269">Roadmap</text>
+<text class="t" x="390" y="2269">No client yet.</text>
+<text class="t" x="740" y="2269">#70</text>
+<path class="l" d="M0 2297.5H800"/>
+<rect class="odd" y="2298" width="800" height="48"/>
+<text class="t b" x="6" y="2317">Scores and achievements: Game</text>
+<text class="t b" x="6" y="2335">Center</text>
+<circle class="plan" cx="283" cy="2312" r="5"/>
+<text class="t" x="293" y="2317">Roadmap</text>
+<text class="t" x="390" y="2317">No client yet.</text>
+<text class="t" x="740" y="2317">#70</text>
+<path class="l" d="M0 2345.5H800"/>
+<text class="t b" x="6" y="2365">Scores and achievements: Xbox</text>
+<circle class="plan" cx="283" cy="2360" r="5"/>
+<text class="t" x="293" y="2365">Roadmap</text>
+<text class="t" x="390" y="2365">No client yet.</text>
+<text class="t" x="740" y="2365">#70</text>
+<path class="l" d="M0 2375.5H800"/>
+<rect class="odd" y="2376" width="800" height="30"/>
+<text class="t b" x="6" y="2395">Scores and achievements: Steam</text>
+<circle class="plan" cx="283" cy="2390" r="5"/>
+<text class="t" x="293" y="2395">Roadmap</text>
+<text class="t" x="390" y="2395">No client yet.</text>
+<text class="t" x="740" y="2395">#70</text>
+<path class="l" d="M0 2405.5H800"/>
+<path class="l" d="M0.5 0V2406"/>
+<path class="l" d="M272 0V2406"/>
+<path class="l" d="M384 0V2406"/>
+<path class="l" d="M640 0V2406"/>
+<path class="l" d="M734 0V2406"/>
+<path class="l" d="M799.5 0V2406"/>
+</svg>

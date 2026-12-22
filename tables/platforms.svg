@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img"><title>Operating systems and processors</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="450"/><path class="l" d="M0 .5H800"/>
+<rect class="head" y="0" width="800" height="66"/>
+<text class="t b" font-size="12" x="111" y="19">Linux</text>
+<text class="t b" font-size="12" x="111" y="37">x86-64</text>
+<text class="t b" font-size="12" x="188" y="19">Linux</text>
+<text class="t b" font-size="12" x="188" y="37">ARM64</text>
+<text class="t b" font-size="12" x="265" y="19">Linux</text>
+<text class="t b" font-size="12" x="265" y="37">RISC-V</text>
+<text class="t b" font-size="12" x="342" y="19">macOS</text>
+<text class="t b" font-size="12" x="342" y="37">Apple</text>
+<text class="t b" font-size="12" x="342" y="55">silicon</text>
+<text class="t b" font-size="12" x="419" y="19">Windows</text>
+<text class="t b" font-size="12" x="419" y="37">x86-64</text>
+<text class="t b" font-size="12" x="496" y="19">Windows</text>
+<text class="t b" font-size="12" x="496" y="37">ARM64</text>
+<text class="t b" font-size="12" x="573" y="19">iOS /</text>
+<text class="t b" font-size="12" x="573" y="37">iPadOS</text>
+<text class="t b" font-size="12" x="650" y="19">Android</text>
+<text class="t b" font-size="12" x="727" y="19">Web</text>
+<text class="t b" font-size="12" x="727" y="37">(Wasm)</text>
+<path class="l" d="M0 65.5H800"/>
+<text class="t b" font-size="12" x="4" y="85">AnTT proof</text>
+<text class="t b" font-size="12" x="4" y="103">checker runs on</text>
+<text class="t b" font-size="12" x="4" y="121">it</text>
+<circle class="dev" cx="116" cy="80" r="5"/>
+<text class="t" font-size="12" x="124" y="85">4 of 8</text>
+<text class="s" style="font-size:11px" x="111" y="102">features ·</text>
+<text class="s" style="font-size:11px" x="111" y="117">runs today</text>
+<circle class="dev" cx="193" cy="80" r="5"/>
+<text class="t" font-size="12" x="201" y="85">4 of 8</text>
+<text class="s" style="font-size:11px" x="188" y="102">features ·</text>
+<text class="s" style="font-size:11px" x="188" y="117">runs today</text>
+<circle class="dev" cx="270" cy="80" r="5"/>
+<text class="t" font-size="12" x="278" y="85">0 of 8</text>
+<text class="s" style="font-size:11px" x="265" y="102">features</text>
+<circle class="dev" cx="347" cy="80" r="5"/>
+<text class="t" font-size="12" x="355" y="85">4 of 8</text>
+<text class="s" style="font-size:11px" x="342" y="102">features ·</text>
+<text class="s" style="font-size:11px" x="342" y="117">runs today</text>
+<circle class="dev" cx="424" cy="80" r="5"/>
+<text class="t" font-size="12" x="432" y="85">0 of 8</text>
+<text class="s" style="font-size:11px" x="419" y="102">features</text>
+<circle class="dev" cx="501" cy="80" r="5"/>
+<text class="t" font-size="12" x="509" y="85">0 of 8</text>
+<text class="s" style="font-size:11px" x="496" y="102">features</text>
+<circle class="no" cx="578" cy="80" r="5"/>
+<text class="t" font-size="12" x="586" y="85">Not</text>
+<text class="t" font-size="12" x="586" y="103">planned</text>
+<text class="s" style="font-size:11px" x="573" y="120">check on a</text>
+<text class="s" style="font-size:11px" x="573" y="135">computer</text>
+<circle class="no" cx="655" cy="80" r="5"/>
+<text class="t" font-size="12" x="663" y="85">Not</text>
+<text class="t" font-size="12" x="663" y="103">planned</text>
+<text class="s" style="font-size:11px" x="650" y="120">check on a</text>
+<text class="s" style="font-size:11px" x="650" y="135">computer</text>
+<circle class="no" cx="732" cy="80" r="5"/>
+<text class="t" font-size="12" x="740" y="85">Not</text>
+<text class="t" font-size="12" x="740" y="103">planned</text>
+<text class="s" style="font-size:11px" x="727" y="120">check on a</text>
+<text class="s" style="font-size:11px" x="727" y="135">computer</text>
+<path class="l" d="M0 143.5H800"/>
+<rect class="odd" y="144" width="800" height="78"/>
+<text class="t b" font-size="12" x="4" y="163">Rattle compiler</text>
+<text class="t b" font-size="12" x="4" y="181">runs on it</text>
+<circle class="dev" cx="116" cy="158" r="5"/>
+<text class="t" font-size="12" x="124" y="163">16 of 42</text>
+<text class="s" style="font-size:11px" x="111" y="180">features ·</text>
+<text class="s" style="font-size:11px" x="111" y="195">runs today</text>
+<circle class="dev" cx="193" cy="158" r="5"/>
+<text class="t" font-size="12" x="201" y="163">0 of 42</text>
+<text class="s" style="font-size:11px" x="188" y="180">features</text>
+<circle class="dev" cx="270" cy="158" r="5"/>
+<text class="t" font-size="12" x="278" y="163">0 of 42</text>
+<text class="s" style="font-size:11px" x="265" y="180">features</text>
+<circle class="dev" cx="347" cy="158" r="5"/>
+<text class="t" font-size="12" x="355" y="163">0 of 42</text>
+<text class="s" style="font-size:11px" x="342" y="180">features ·</text>
+<text class="s" style="font-size:11px" x="342" y="195">use a Linux</text>
+<text class="s" style="font-size:11px" x="342" y="210">VM today</text>
+<circle class="dev" cx="424" cy="158" r="5"/>
+<text class="t" font-size="12" x="432" y="163">0 of 42</text>
+<text class="s" style="font-size:11px" x="419" y="180">features</text>
+<circle class="dev" cx="501" cy="158" r="5"/>
+<text class="t" font-size="12" x="509" y="163">0 of 42</text>
+<text class="s" style="font-size:11px" x="496" y="180">features</text>
+<circle class="no" cx="578" cy="158" r="5"/>
+<text class="t" font-size="12" x="586" y="163">Not</text>
+<text class="t" font-size="12" x="586" y="181">planned</text>
+<text class="s" style="font-size:11px" x="573" y="198">compile on a</text>
+<text class="s" style="font-size:11px" x="573" y="213">computer</text>
+<circle class="no" cx="655" cy="158" r="5"/>
+<text class="t" font-size="12" x="663" y="163">Not</text>
+<text class="t" font-size="12" x="663" y="181">planned</text>
+<text class="s" style="font-size:11px" x="650" y="198">compile on a</text>
+<text class="s" style="font-size:11px" x="650" y="213">computer</text>
+<circle class="no" cx="732" cy="158" r="5"/>
+<text class="t" font-size="12" x="740" y="163">Not</text>
+<text class="t" font-size="12" x="740" y="181">planned</text>
+<text class="s" style="font-size:11px" x="727" y="198">compile on a</text>
+<text class="s" style="font-size:11px" x="727" y="213">computer</text>
+<path class="l" d="M0 221.5H800"/>
+<text class="t b" font-size="12" x="4" y="241">Compiles</text>
+<text class="t b" font-size="12" x="4" y="259">programs for it</text>
+<circle class="dev" cx="116" cy="236" r="5"/>
+<text class="t" font-size="12" x="124" y="241">113 of</text>
+<text class="t" font-size="12" x="124" y="259">138</text>
+<text class="s" style="font-size:11px" x="111" y="276">features ·</text>
+<text class="s" style="font-size:11px" x="111" y="291">runs today</text>
+<circle class="dev" cx="193" cy="236" r="5"/>
+<text class="t" font-size="12" x="201" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="188" y="258">features</text>
+<circle class="dev" cx="270" cy="236" r="5"/>
+<text class="t" font-size="12" x="278" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="265" y="258">features</text>
+<circle class="dev" cx="347" cy="236" r="5"/>
+<text class="t" font-size="12" x="355" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="342" y="258">features</text>
+<circle class="dev" cx="424" cy="236" r="5"/>
+<text class="t" font-size="12" x="432" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="419" y="258">features</text>
+<circle class="dev" cx="501" cy="236" r="5"/>
+<text class="t" font-size="12" x="509" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="496" y="258">features</text>
+<circle class="dev" cx="578" cy="236" r="5"/>
+<text class="t" font-size="12" x="586" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="573" y="258">features ·</text>
+<text class="s" style="font-size:11px" x="573" y="273">libraries</text>
+<circle class="dev" cx="655" cy="236" r="5"/>
+<text class="t" font-size="12" x="663" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="650" y="258">features ·</text>
+<text class="s" style="font-size:11px" x="650" y="273">.so with JNI</text>
+<circle class="dev" cx="732" cy="236" r="5"/>
+<text class="t" font-size="12" x="740" y="241">0 of 138</text>
+<text class="s" style="font-size:11px" x="727" y="258">features ·</text>
+<text class="s" style="font-size:11px" x="727" y="273">wasm32 +</text>
+<text class="s" style="font-size:11px" x="727" y="288">WASI, 2027</text>
+<path class="l" d="M0 299.5H800"/>
+<rect class="odd" y="300" width="800" height="90"/>
+<text class="t b" font-size="12" x="4" y="319">Proofs reach</text>
+<circle class="dev" cx="116" cy="314" r="5"/>
+<text class="t" font-size="12" x="124" y="319">4 of 8</text>
+<text class="s" style="font-size:11px" x="111" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="111" y="351">machine</text>
+<text class="s" style="font-size:11px" x="111" y="366">code</text>
+<circle class="dev" cx="193" cy="314" r="5"/>
+<text class="t" font-size="12" x="201" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="188" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="188" y="351">machine</text>
+<text class="s" style="font-size:11px" x="188" y="366">code</text>
+<circle class="dev" cx="270" cy="314" r="5"/>
+<text class="t" font-size="12" x="278" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="265" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="265" y="351">machine</text>
+<text class="s" style="font-size:11px" x="265" y="366">code</text>
+<circle class="dev" cx="347" cy="314" r="5"/>
+<text class="t" font-size="12" x="355" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="342" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="342" y="351">machine</text>
+<text class="s" style="font-size:11px" x="342" y="366">code, OS</text>
+<text class="s" style="font-size:11px" x="342" y="381">assumed</text>
+<circle class="dev" cx="424" cy="314" r="5"/>
+<text class="t" font-size="12" x="432" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="419" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="419" y="351">up to the OS</text>
+<circle class="dev" cx="501" cy="314" r="5"/>
+<text class="t" font-size="12" x="509" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="496" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="496" y="351">up to the OS</text>
+<circle class="dev" cx="578" cy="314" r="5"/>
+<text class="t" font-size="12" x="586" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="573" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="573" y="351">the program</text>
+<circle class="dev" cx="655" cy="314" r="5"/>
+<text class="t" font-size="12" x="663" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="650" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="650" y="351">up to the OS</text>
+<circle class="dev" cx="732" cy="314" r="5"/>
+<text class="t" font-size="12" x="740" y="319">0 of 8</text>
+<text class="s" style="font-size:11px" x="727" y="336">features ·</text>
+<text class="s" style="font-size:11px" x="727" y="351">up to the OS</text>
+<path class="l" d="M0 389.5H800"/>
+<text class="t b" font-size="12" x="4" y="409">CI on every pull</text>
+<text class="t b" font-size="12" x="4" y="427">request</text>
+<circle class="yes" cx="116" cy="404" r="5"/>
+<text class="t" font-size="12" x="124" y="409">5 of 5</text>
+<text class="s" style="font-size:11px" x="111" y="426">checks</text>
+<circle class="dev" cx="193" cy="404" r="5"/>
+<text class="t" font-size="12" x="201" y="409">3 of 5</text>
+<text class="s" style="font-size:11px" x="188" y="426">checks ·</text>
+<text class="s" style="font-size:11px" x="188" y="441">AnTT build</text>
+<circle class="dev" cx="270" cy="404" r="5"/>
+<text class="t" font-size="12" x="278" y="409">0 of 5</text>
+<text class="s" style="font-size:11px" x="265" y="426">checks</text>
+<circle class="dev" cx="347" cy="404" r="5"/>
+<text class="t" font-size="12" x="355" y="409">2 of 5</text>
+<text class="s" style="font-size:11px" x="342" y="426">checks ·</text>
+<text class="s" style="font-size:11px" x="342" y="441">AnTT build</text>
+<circle class="dev" cx="424" cy="404" r="5"/>
+<text class="t" font-size="12" x="432" y="409">2 of 5</text>
+<text class="s" style="font-size:11px" x="419" y="426">checks</text>
+<circle class="dev" cx="501" cy="404" r="5"/>
+<text class="t" font-size="12" x="509" y="409">2 of 5</text>
+<text class="s" style="font-size:11px" x="496" y="426">checks</text>
+<circle class="dev" cx="578" cy="404" r="5"/>
+<text class="t" font-size="12" x="586" y="409">0 of 5</text>
+<text class="s" style="font-size:11px" x="573" y="426">checks</text>
+<circle class="dev" cx="655" cy="404" r="5"/>
+<text class="t" font-size="12" x="663" y="409">0 of 5</text>
+<text class="s" style="font-size:11px" x="650" y="426">checks</text>
+<circle class="dev" cx="732" cy="404" r="5"/>
+<text class="t" font-size="12" x="740" y="409">0 of 5</text>
+<text class="s" style="font-size:11px" x="727" y="426">checks</text>
+<path class="l" d="M0 449.5H800"/>
+<path class="l" d="M0.5 0V450"/>
+<path class="l" d="M107 0V450"/>
+<path class="l" d="M184 0V450"/>
+<path class="l" d="M261 0V450"/>
+<path class="l" d="M338 0V450"/>
+<path class="l" d="M415 0V450"/>
+<path class="l" d="M492 0V450"/>
+<path class="l" d="M569 0V450"/>
+<path class="l" d="M646 0V450"/>
+<path class="l" d="M723 0V450"/>
+<path class="l" d="M799.5 0V450"/>
+</svg>
