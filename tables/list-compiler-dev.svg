@@ -21,7 +21,7 @@
 <text class="t" x="390" y="193">loaded, the compiler is unverified,</text>
 <text class="t" x="390" y="211">and the issue's comment and</text>
 <text class="t" x="390" y="229">tutorial PR are not done.</text>
-<text class="t" x="740" y="49">#10</text>
+<text class="t" x="740" y="49">#1371</text>
 <path class="l" d="M0 239.5H800"/>
 <rect class="odd" y="240" width="800" height="84"/>
 <text class="t b" x="6" y="259">Cross-compile to every Rust target</text>
@@ -40,7 +40,7 @@
 <circle class="dev" cx="283" cy="338" r="5"/>
 <text class="t" x="293" y="343">In dev</text>
 <text class="t" x="390" y="343">Not finished</text>
-<text class="t" x="740" y="343">#10</text>
+<text class="t" x="740" y="343">#1371</text>
 <path class="l" d="M0 371.5H800"/>
 <path class="l" d="M0.5 0V372"/>
 <path class="l" d="M272 0V372"/>

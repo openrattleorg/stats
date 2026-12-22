@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2460" viewBox="0 0 800 2460" role="img"><title>Language: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2460"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2520" viewBox="0 0 800 2520" role="img"><title>Language: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2520"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -61,345 +61,360 @@
 <text class="t" x="646" y="361">2026-12-21</text>
 <text class="t" x="740" y="361">#227</text>
 <path class="l" d="M0 371.5H800"/>
-<rect class="odd" y="372" width="800" height="48"/>
-<text class="t b" x="6" y="391">Call C functions, and be called from</text>
-<text class="t b" x="6" y="409">C</text>
+<rect class="odd" y="372" width="800" height="30"/>
+<text class="t b" x="6" y="391">include_bytes! and include_str!</text>
 <circle class="yes" cx="283" cy="386" r="5"/>
 <text class="t" x="293" y="391">Done</text>
-<text class="t" x="390" y="391">Rattle's own test suite</text>
-<path class="l" d="M0 419.5H800"/>
-<text class="t b" x="6" y="439">Modules, use paths, glob imports</text>
-<text class="t b" x="6" y="457">and pub(crate) visibility</text>
-<circle class="yes" cx="283" cy="434" r="5"/>
-<text class="t" x="293" y="439">Done</text>
-<text class="t" x="390" y="439">Rattle's own test suite</text>
-<path class="l" d="M0 467.5H800"/>
-<rect class="odd" y="468" width="800" height="48"/>
-<text class="t b" x="6" y="487">extern crate and paths into other</text>
-<text class="t b" x="6" y="505">crates</text>
-<circle class="yes" cx="283" cy="482" r="5"/>
-<text class="t" x="293" y="487">Done</text>
-<text class="t" x="390" y="487">Rattle's own test suite</text>
-<path class="l" d="M0 515.5H800"/>
-<text class="t b" x="6" y="535">Type aliases</text>
-<circle class="yes" cx="283" cy="530" r="5"/>
-<text class="t" x="293" y="535">Done</text>
-<text class="t" x="390" y="535">Rattle's own test suite</text>
+<text class="t" x="390" y="391">include_bytes</text>
+<text class="t" x="646" y="391">2026-12-22</text>
+<text class="t" x="740" y="391">#231</text>
+<path class="l" d="M0 401.5H800"/>
+<text class="t b" x="6" y="421">Call C functions, and be called from</text>
+<text class="t b" x="6" y="439">C</text>
+<circle class="yes" cx="283" cy="416" r="5"/>
+<text class="t" x="293" y="421">Done</text>
+<text class="t" x="390" y="421">Rattle's own test suite</text>
+<path class="l" d="M0 449.5H800"/>
+<rect class="odd" y="450" width="800" height="48"/>
+<text class="t b" x="6" y="469">Modules, use paths, glob imports</text>
+<text class="t b" x="6" y="487">and pub(crate) visibility</text>
+<circle class="yes" cx="283" cy="464" r="5"/>
+<text class="t" x="293" y="469">Done</text>
+<text class="t" x="390" y="469">Rattle's own test suite</text>
+<path class="l" d="M0 497.5H800"/>
+<text class="t b" x="6" y="517">extern crate and paths into other</text>
+<text class="t b" x="6" y="535">crates</text>
+<circle class="yes" cx="283" cy="512" r="5"/>
+<text class="t" x="293" y="517">Done</text>
+<text class="t" x="390" y="517">Rattle's own test suite</text>
 <path class="l" d="M0 545.5H800"/>
 <rect class="odd" y="546" width="800" height="30"/>
-<text class="t b" x="6" y="565">const and static items</text>
+<text class="t b" x="6" y="565">Type aliases</text>
 <circle class="yes" cx="283" cy="560" r="5"/>
 <text class="t" x="293" y="565">Done</text>
 <text class="t" x="390" y="565">Rattle's own test suite</text>
 <path class="l" d="M0 575.5H800"/>
-<text class="t b" x="6" y="595">Thread-local statics</text>
+<text class="t b" x="6" y="595">const and static items</text>
 <circle class="yes" cx="283" cy="590" r="5"/>
 <text class="t" x="293" y="595">Done</text>
 <text class="t" x="390" y="595">Rattle's own test suite</text>
 <path class="l" d="M0 605.5H800"/>
 <rect class="odd" y="606" width="800" height="30"/>
-<text class="t b" x="6" y="625">const fn evaluated at compile time</text>
+<text class="t b" x="6" y="625">Thread-local statics</text>
 <circle class="yes" cx="283" cy="620" r="5"/>
 <text class="t" x="293" y="625">Done</text>
 <text class="t" x="390" y="625">Rattle's own test suite</text>
 <path class="l" d="M0 635.5H800"/>
-<text class="t b" x="6" y="655">Inline const blocks</text>
+<text class="t b" x="6" y="655">const fn evaluated at compile time</text>
 <circle class="yes" cx="283" cy="650" r="5"/>
 <text class="t" x="293" y="655">Done</text>
 <text class="t" x="390" y="655">Rattle's own test suite</text>
 <path class="l" d="M0 665.5H800"/>
 <rect class="odd" y="666" width="800" height="30"/>
-<text class="t b" x="6" y="685">Const generic parameters</text>
+<text class="t b" x="6" y="685">Inline const blocks</text>
 <circle class="yes" cx="283" cy="680" r="5"/>
 <text class="t" x="293" y="685">Done</text>
 <text class="t" x="390" y="685">Rattle's own test suite</text>
 <path class="l" d="M0 695.5H800"/>
-<text class="t b" x="6" y="715">Default type parameters</text>
+<text class="t b" x="6" y="715">Const generic parameters</text>
 <circle class="yes" cx="283" cy="710" r="5"/>
 <text class="t" x="293" y="715">Done</text>
 <text class="t" x="390" y="715">Rattle's own test suite</text>
 <path class="l" d="M0 725.5H800"/>
 <rect class="odd" y="726" width="800" height="30"/>
-<text class="t b" x="6" y="745">where clauses and supertraits</text>
+<text class="t b" x="6" y="745">Default type parameters</text>
 <circle class="yes" cx="283" cy="740" r="5"/>
 <text class="t" x="293" y="745">Done</text>
 <text class="t" x="390" y="745">Rattle's own test suite</text>
 <path class="l" d="M0 755.5H800"/>
-<text class="t b" x="6" y="775">Associated types and constants</text>
+<text class="t b" x="6" y="775">where clauses and supertraits</text>
 <circle class="yes" cx="283" cy="770" r="5"/>
 <text class="t" x="293" y="775">Done</text>
 <text class="t" x="390" y="775">Rattle's own test suite</text>
 <path class="l" d="M0 785.5H800"/>
-<rect class="odd" y="786" width="800" height="48"/>
-<text class="t b" x="6" y="805">Bounds on associated types in</text>
-<text class="t b" x="6" y="823">place</text>
+<rect class="odd" y="786" width="800" height="30"/>
+<text class="t b" x="6" y="805">Associated types and constants</text>
 <circle class="yes" cx="283" cy="800" r="5"/>
 <text class="t" x="293" y="805">Done</text>
 <text class="t" x="390" y="805">Rattle's own test suite</text>
-<path class="l" d="M0 833.5H800"/>
-<text class="t b" x="6" y="853">Generic associated types</text>
-<circle class="yes" cx="283" cy="848" r="5"/>
-<text class="t" x="293" y="853">Done</text>
-<text class="t" x="390" y="853">Rattle's own test suite</text>
+<path class="l" d="M0 815.5H800"/>
+<text class="t b" x="6" y="835">Bounds on associated types in</text>
+<text class="t b" x="6" y="853">place</text>
+<circle class="yes" cx="283" cy="830" r="5"/>
+<text class="t" x="293" y="835">Done</text>
+<text class="t" x="390" y="835">Rattle's own test suite</text>
 <path class="l" d="M0 863.5H800"/>
 <rect class="odd" y="864" width="800" height="30"/>
-<text class="t b" x="6" y="883">Higher-ranked trait bounds</text>
+<text class="t b" x="6" y="883">Generic associated types</text>
 <circle class="yes" cx="283" cy="878" r="5"/>
 <text class="t" x="293" y="883">Done</text>
 <text class="t" x="390" y="883">Rattle's own test suite</text>
 <path class="l" d="M0 893.5H800"/>
-<text class="t b" x="6" y="913">impl Trait in argument and return</text>
-<text class="t b" x="6" y="931">position</text>
+<text class="t b" x="6" y="913">Higher-ranked trait bounds</text>
 <circle class="yes" cx="283" cy="908" r="5"/>
 <text class="t" x="293" y="913">Done</text>
 <text class="t" x="390" y="913">Rattle's own test suite</text>
-<path class="l" d="M0 941.5H800"/>
-<rect class="odd" y="942" width="800" height="30"/>
-<text class="t b" x="6" y="961">Precise capturing of impl Trait</text>
-<circle class="yes" cx="283" cy="956" r="5"/>
-<text class="t" x="293" y="961">Done</text>
-<text class="t" x="390" y="961">Rattle's own test suite</text>
+<path class="l" d="M0 923.5H800"/>
+<rect class="odd" y="924" width="800" height="48"/>
+<text class="t b" x="6" y="943">impl Trait in argument and return</text>
+<text class="t b" x="6" y="961">position</text>
+<circle class="yes" cx="283" cy="938" r="5"/>
+<text class="t" x="293" y="943">Done</text>
+<text class="t" x="390" y="943">Rattle's own test suite</text>
 <path class="l" d="M0 971.5H800"/>
-<text class="t b" x="6" y="991">impl Trait and async fn in traits</text>
+<text class="t b" x="6" y="991">Precise capturing of impl Trait</text>
 <circle class="yes" cx="283" cy="986" r="5"/>
 <text class="t" x="293" y="991">Done</text>
 <text class="t" x="390" y="991">Rattle's own test suite</text>
 <path class="l" d="M0 1001.5H800"/>
-<rect class="odd" y="1002" width="800" height="48"/>
-<text class="t b" x="6" y="1021">Trait objects and upcasting to a</text>
-<text class="t b" x="6" y="1039">supertrait</text>
+<rect class="odd" y="1002" width="800" height="30"/>
+<text class="t b" x="6" y="1021">impl Trait and async fn in traits</text>
 <circle class="yes" cx="283" cy="1016" r="5"/>
 <text class="t" x="293" y="1021">Done</text>
 <text class="t" x="390" y="1021">Rattle's own test suite</text>
-<path class="l" d="M0 1049.5H800"/>
-<text class="t b" x="6" y="1069">Any and downcasting</text>
-<circle class="yes" cx="283" cy="1064" r="5"/>
-<text class="t" x="293" y="1069">Done</text>
-<text class="t" x="390" y="1069">Rattle's own test suite</text>
+<path class="l" d="M0 1031.5H800"/>
+<text class="t b" x="6" y="1051">Trait objects and upcasting to a</text>
+<text class="t b" x="6" y="1069">supertrait</text>
+<circle class="yes" cx="283" cy="1046" r="5"/>
+<text class="t" x="293" y="1051">Done</text>
+<text class="t" x="390" y="1051">Rattle's own test suite</text>
 <path class="l" d="M0 1079.5H800"/>
-<rect class="odd" y="1080" width="800" height="48"/>
-<text class="t b" x="6" y="1099">?Sized bounds over slices, str and</text>
-<text class="t b" x="6" y="1117">dyn</text>
+<rect class="odd" y="1080" width="800" height="30"/>
+<text class="t b" x="6" y="1099">Any and downcasting</text>
 <circle class="yes" cx="283" cy="1094" r="5"/>
 <text class="t" x="293" y="1099">Done</text>
 <text class="t" x="390" y="1099">Rattle's own test suite</text>
-<path class="l" d="M0 1127.5H800"/>
-<text class="t b" x="6" y="1147">Operator overloading with Add,</text>
-<text class="t b" x="6" y="1165">Index, Deref and the rest</text>
-<circle class="yes" cx="283" cy="1142" r="5"/>
-<text class="t" x="293" y="1147">Done</text>
-<text class="t" x="390" y="1147">Rattle's own test suite</text>
-<path class="l" d="M0 1175.5H800"/>
-<rect class="odd" y="1176" width="800" height="48"/>
-<text class="t b" x="6" y="1195">From, Into, TryFrom, FromStr,</text>
-<text class="t b" x="6" y="1213">AsRef and Borrow</text>
-<circle class="yes" cx="283" cy="1190" r="5"/>
-<text class="t" x="293" y="1195">Done</text>
-<text class="t" x="390" y="1195">Rattle's own test suite</text>
-<path class="l" d="M0 1223.5H800"/>
-<text class="t b" x="6" y="1243">Destructors and drop order</text>
-<circle class="yes" cx="283" cy="1238" r="5"/>
-<text class="t" x="293" y="1243">Done</text>
-<text class="t" x="390" y="1243">Rattle's own test suite</text>
+<path class="l" d="M0 1109.5H800"/>
+<text class="t b" x="6" y="1129">?Sized bounds over slices, str and</text>
+<text class="t b" x="6" y="1147">dyn</text>
+<circle class="yes" cx="283" cy="1124" r="5"/>
+<text class="t" x="293" y="1129">Done</text>
+<text class="t" x="390" y="1129">Rattle's own test suite</text>
+<path class="l" d="M0 1157.5H800"/>
+<rect class="odd" y="1158" width="800" height="48"/>
+<text class="t b" x="6" y="1177">Operator overloading with Add,</text>
+<text class="t b" x="6" y="1195">Index, Deref and the rest</text>
+<circle class="yes" cx="283" cy="1172" r="5"/>
+<text class="t" x="293" y="1177">Done</text>
+<text class="t" x="390" y="1177">Rattle's own test suite</text>
+<path class="l" d="M0 1205.5H800"/>
+<text class="t b" x="6" y="1225">From, Into, TryFrom, FromStr,</text>
+<text class="t b" x="6" y="1243">AsRef and Borrow</text>
+<circle class="yes" cx="283" cy="1220" r="5"/>
+<text class="t" x="293" y="1225">Done</text>
+<text class="t" x="390" y="1225">Rattle's own test suite</text>
 <path class="l" d="M0 1253.5H800"/>
 <rect class="odd" y="1254" width="800" height="30"/>
-<text class="t b" x="6" y="1273">Pinning</text>
+<text class="t b" x="6" y="1273">Destructors and drop order</text>
 <circle class="yes" cx="283" cy="1268" r="5"/>
 <text class="t" x="293" y="1273">Done</text>
 <text class="t" x="390" y="1273">Rattle's own test suite</text>
 <path class="l" d="M0 1283.5H800"/>
-<text class="t b" x="6" y="1303">unsafe blocks, unsafe fn and</text>
-<text class="t b" x="6" y="1321">unsafe traits</text>
+<text class="t b" x="6" y="1303">Pinning</text>
 <circle class="yes" cx="283" cy="1298" r="5"/>
 <text class="t" x="293" y="1303">Done</text>
 <text class="t" x="390" y="1303">Rattle's own test suite</text>
-<path class="l" d="M0 1331.5H800"/>
-<rect class="odd" y="1332" width="800" height="30"/>
-<text class="t b" x="6" y="1351">unsafe extern blocks</text>
-<circle class="yes" cx="283" cy="1346" r="5"/>
-<text class="t" x="293" y="1351">Done</text>
-<text class="t" x="390" y="1351">Rattle's own test suite</text>
+<path class="l" d="M0 1313.5H800"/>
+<rect class="odd" y="1314" width="800" height="48"/>
+<text class="t b" x="6" y="1333">unsafe blocks, unsafe fn and</text>
+<text class="t b" x="6" y="1351">unsafe traits</text>
+<circle class="yes" cx="283" cy="1328" r="5"/>
+<text class="t" x="293" y="1333">Done</text>
+<text class="t" x="390" y="1333">Rattle's own test suite</text>
 <path class="l" d="M0 1361.5H800"/>
-<text class="t b" x="6" y="1381">Raw pointers and raw references</text>
+<text class="t b" x="6" y="1381">unsafe extern blocks</text>
 <circle class="yes" cx="283" cy="1376" r="5"/>
 <text class="t" x="293" y="1381">Done</text>
 <text class="t" x="390" y="1381">Rattle's own test suite</text>
 <path class="l" d="M0 1391.5H800"/>
 <rect class="odd" y="1392" width="800" height="30"/>
-<text class="t b" x="6" y="1411">Function pointers</text>
+<text class="t b" x="6" y="1411">Raw pointers and raw references</text>
 <circle class="yes" cx="283" cy="1406" r="5"/>
 <text class="t" x="293" y="1411">Done</text>
 <text class="t" x="390" y="1411">Rattle's own test suite</text>
 <path class="l" d="M0 1421.5H800"/>
-<text class="t b" x="6" y="1441">Functions that never return</text>
+<text class="t b" x="6" y="1441">Function pointers</text>
 <circle class="yes" cx="283" cy="1436" r="5"/>
 <text class="t" x="293" y="1441">Done</text>
 <text class="t" x="390" y="1441">Rattle's own test suite</text>
 <path class="l" d="M0 1451.5H800"/>
 <rect class="odd" y="1452" width="800" height="30"/>
-<text class="t b" x="6" y="1471">let-else</text>
+<text class="t b" x="6" y="1471">Functions that never return</text>
 <circle class="yes" cx="283" cy="1466" r="5"/>
 <text class="t" x="293" y="1471">Done</text>
 <text class="t" x="390" y="1471">Rattle's own test suite</text>
 <path class="l" d="M0 1481.5H800"/>
-<text class="t b" x="6" y="1501">let chains in if and while</text>
+<text class="t b" x="6" y="1501">Importing a variadic C function</text>
 <circle class="yes" cx="283" cy="1496" r="5"/>
 <text class="t" x="293" y="1501">Done</text>
-<text class="t" x="390" y="1501">Rattle's own test suite</text>
+<text class="t" x="390" y="1501">fn printf</text>
+<text class="t" x="646" y="1501">2026-12-22</text>
+<text class="t" x="740" y="1501">#879</text>
 <path class="l" d="M0 1511.5H800"/>
 <rect class="odd" y="1512" width="800" height="30"/>
-<text class="t b" x="6" y="1531">while let loops</text>
+<text class="t b" x="6" y="1531">let-else</text>
 <circle class="yes" cx="283" cy="1526" r="5"/>
 <text class="t" x="293" y="1531">Done</text>
 <text class="t" x="390" y="1531">Rattle's own test suite</text>
 <path class="l" d="M0 1541.5H800"/>
-<text class="t b" x="6" y="1561">Labeled loops and blocks, break</text>
-<text class="t b" x="6" y="1579">with a value</text>
+<text class="t b" x="6" y="1561">let chains in if and while</text>
 <circle class="yes" cx="283" cy="1556" r="5"/>
 <text class="t" x="293" y="1561">Done</text>
 <text class="t" x="390" y="1561">Rattle's own test suite</text>
-<path class="l" d="M0 1589.5H800"/>
-<rect class="odd" y="1590" width="800" height="30"/>
-<text class="t b" x="6" y="1609">The ? operator on Result and Option</text>
-<circle class="yes" cx="283" cy="1604" r="5"/>
-<text class="t" x="293" y="1609">Done</text>
-<text class="t" x="390" y="1609">Rattle's own test suite</text>
-<path class="l" d="M0 1619.5H800"/>
-<text class="t b" x="6" y="1639">main returning a Result</text>
-<circle class="yes" cx="283" cy="1634" r="5"/>
-<text class="t" x="293" y="1639">Done</text>
-<text class="t" x="390" y="1639">Rattle's own test suite</text>
+<path class="l" d="M0 1571.5H800"/>
+<rect class="odd" y="1572" width="800" height="30"/>
+<text class="t b" x="6" y="1591">while let loops</text>
+<circle class="yes" cx="283" cy="1586" r="5"/>
+<text class="t" x="293" y="1591">Done</text>
+<text class="t" x="390" y="1591">Rattle's own test suite</text>
+<path class="l" d="M0 1601.5H800"/>
+<text class="t b" x="6" y="1621">Labeled loops and blocks, break</text>
+<text class="t b" x="6" y="1639">with a value</text>
+<circle class="yes" cx="283" cy="1616" r="5"/>
+<text class="t" x="293" y="1621">Done</text>
+<text class="t" x="390" y="1621">Rattle's own test suite</text>
 <path class="l" d="M0 1649.5H800"/>
 <rect class="odd" y="1650" width="800" height="30"/>
-<text class="t b" x="6" y="1669">Struct update syntax</text>
+<text class="t b" x="6" y="1669">The ? operator on Result and Option</text>
 <circle class="yes" cx="283" cy="1664" r="5"/>
 <text class="t" x="293" y="1669">Done</text>
 <text class="t" x="390" y="1669">Rattle's own test suite</text>
 <path class="l" d="M0 1679.5H800"/>
-<text class="t b" x="6" y="1699">Explicit enum discriminants and</text>
-<text class="t b" x="6" y="1717">integer reprs</text>
+<text class="t b" x="6" y="1699">main returning a Result</text>
 <circle class="yes" cx="283" cy="1694" r="5"/>
 <text class="t" x="293" y="1699">Done</text>
 <text class="t" x="390" y="1699">Rattle's own test suite</text>
-<path class="l" d="M0 1727.5H800"/>
-<rect class="odd" y="1728" width="800" height="30"/>
-<text class="t b" x="6" y="1747">Transparent newtypes</text>
-<circle class="yes" cx="283" cy="1742" r="5"/>
-<text class="t" x="293" y="1747">Done</text>
-<text class="t" x="390" y="1747">Rattle's own test suite</text>
-<path class="l" d="M0 1757.5H800"/>
-<text class="t b" x="6" y="1777">Match guards and or-patterns</text>
-<circle class="yes" cx="283" cy="1772" r="5"/>
-<text class="t" x="293" y="1777">Done</text>
-<text class="t" x="390" y="1777">Rattle's own test suite</text>
+<path class="l" d="M0 1709.5H800"/>
+<rect class="odd" y="1710" width="800" height="30"/>
+<text class="t b" x="6" y="1729">Struct update syntax</text>
+<circle class="yes" cx="283" cy="1724" r="5"/>
+<text class="t" x="293" y="1729">Done</text>
+<text class="t" x="390" y="1729">Rattle's own test suite</text>
+<path class="l" d="M0 1739.5H800"/>
+<text class="t b" x="6" y="1759">Explicit enum discriminants and</text>
+<text class="t b" x="6" y="1777">integer reprs</text>
+<circle class="yes" cx="283" cy="1754" r="5"/>
+<text class="t" x="293" y="1759">Done</text>
+<text class="t" x="390" y="1759">Rattle's own test suite</text>
 <path class="l" d="M0 1787.5H800"/>
 <rect class="odd" y="1788" width="800" height="30"/>
-<text class="t b" x="6" y="1807">@ bindings</text>
+<text class="t b" x="6" y="1807">Transparent newtypes</text>
 <circle class="yes" cx="283" cy="1802" r="5"/>
 <text class="t" x="293" y="1807">Done</text>
 <text class="t" x="390" y="1807">Rattle's own test suite</text>
 <path class="l" d="M0 1817.5H800"/>
-<text class="t b" x="6" y="1837">Slice patterns with rest</text>
+<text class="t b" x="6" y="1837">Match guards and or-patterns</text>
 <circle class="yes" cx="283" cy="1832" r="5"/>
 <text class="t" x="293" y="1837">Done</text>
 <text class="t" x="390" y="1837">Rattle's own test suite</text>
 <path class="l" d="M0 1847.5H800"/>
-<rect class="odd" y="1848" width="800" height="48"/>
-<text class="t b" x="6" y="1867">Inclusive and exclusive range</text>
-<text class="t b" x="6" y="1885">patterns</text>
+<rect class="odd" y="1848" width="800" height="30"/>
+<text class="t b" x="6" y="1867">@ bindings</text>
 <circle class="yes" cx="283" cy="1862" r="5"/>
 <text class="t" x="293" y="1867">Done</text>
 <text class="t" x="390" y="1867">Rattle's own test suite</text>
-<path class="l" d="M0 1895.5H800"/>
-<text class="t b" x="6" y="1915">Byte, raw, C-string and char</text>
-<text class="t b" x="6" y="1933">literals</text>
-<circle class="yes" cx="283" cy="1910" r="5"/>
-<text class="t" x="293" y="1915">Done</text>
-<text class="t" x="390" y="1915">Rattle's own test suite</text>
-<path class="l" d="M0 1943.5H800"/>
-<rect class="odd" y="1944" width="800" height="48"/>
-<text class="t b" x="6" y="1963">Every integer width up to 128 bits,</text>
-<text class="t b" x="6" y="1981">f32 and f64</text>
-<circle class="yes" cx="283" cy="1958" r="5"/>
-<text class="t" x="293" y="1963">Done</text>
-<text class="t" x="390" y="1963">Rattle's own test suite</text>
-<path class="l" d="M0 1991.5H800"/>
-<text class="t b" x="6" y="2011">Local type inference</text>
-<circle class="yes" cx="283" cy="2006" r="5"/>
-<text class="t" x="293" y="2011">Done</text>
-<text class="t" x="390" y="2011">Rattle's own test suite</text>
-<path class="l" d="M0 2021.5H800"/>
-<rect class="odd" y="2022" width="800" height="30"/>
-<text class="t b" x="6" y="2041">Conditional compilation</text>
-<circle class="yes" cx="283" cy="2036" r="5"/>
-<text class="t" x="293" y="2041">Done</text>
-<text class="t" x="390" y="2041">Rattle's own test suite</text>
+<path class="l" d="M0 1877.5H800"/>
+<text class="t b" x="6" y="1897">Slice patterns with rest</text>
+<circle class="yes" cx="283" cy="1892" r="5"/>
+<text class="t" x="293" y="1897">Done</text>
+<text class="t" x="390" y="1897">Rattle's own test suite</text>
+<path class="l" d="M0 1907.5H800"/>
+<rect class="odd" y="1908" width="800" height="48"/>
+<text class="t b" x="6" y="1927">Inclusive and exclusive range</text>
+<text class="t b" x="6" y="1945">patterns</text>
+<circle class="yes" cx="283" cy="1922" r="5"/>
+<text class="t" x="293" y="1927">Done</text>
+<text class="t" x="390" y="1927">Rattle's own test suite</text>
+<path class="l" d="M0 1955.5H800"/>
+<text class="t b" x="6" y="1975">Byte, raw, C-string and char</text>
+<text class="t b" x="6" y="1993">literals</text>
+<circle class="yes" cx="283" cy="1970" r="5"/>
+<text class="t" x="293" y="1975">Done</text>
+<text class="t" x="390" y="1975">Rattle's own test suite</text>
+<path class="l" d="M0 2003.5H800"/>
+<rect class="odd" y="2004" width="800" height="48"/>
+<text class="t b" x="6" y="2023">Every integer width up to 128 bits,</text>
+<text class="t b" x="6" y="2041">f32 and f64</text>
+<circle class="yes" cx="283" cy="2018" r="5"/>
+<text class="t" x="293" y="2023">Done</text>
+<text class="t" x="390" y="2023">Rattle's own test suite</text>
 <path class="l" d="M0 2051.5H800"/>
-<text class="t b" x="6" y="2071">Unit tests and should_panic</text>
+<text class="t b" x="6" y="2071">Local type inference</text>
 <circle class="yes" cx="283" cy="2066" r="5"/>
 <text class="t" x="293" y="2071">Done</text>
 <text class="t" x="390" y="2071">Rattle's own test suite</text>
 <path class="l" d="M0 2081.5H800"/>
-<rect class="odd" y="2082" width="800" height="48"/>
-<text class="t b" x="6" y="2101">inline, cold, track_caller,</text>
-<text class="t b" x="6" y="2119">no_mangle and export_name</text>
+<rect class="odd" y="2082" width="800" height="30"/>
+<text class="t b" x="6" y="2101">Conditional compilation</text>
 <circle class="yes" cx="283" cy="2096" r="5"/>
 <text class="t" x="293" y="2101">Done</text>
 <text class="t" x="390" y="2101">Rattle's own test suite</text>
-<path class="l" d="M0 2129.5H800"/>
-<text class="t b" x="6" y="2149">Macro fragments and repetitions</text>
-<circle class="yes" cx="283" cy="2144" r="5"/>
-<text class="t" x="293" y="2149">Done</text>
-<text class="t" x="390" y="2149">Rattle's own test suite</text>
-<path class="l" d="M0 2159.5H800"/>
-<rect class="odd" y="2160" width="800" height="48"/>
-<text class="t b" x="6" y="2179">env!, option_env!, concat!,</text>
-<text class="t b" x="6" y="2197">stringify!, include_str!, offset_of!</text>
-<circle class="yes" cx="283" cy="2174" r="5"/>
-<text class="t" x="293" y="2179">Done</text>
-<text class="t" x="390" y="2179">Rattle's own test suite</text>
-<path class="l" d="M0 2207.5H800"/>
-<text class="t b" x="6" y="2227">format!, println!, write! with {:?},</text>
-<text class="t b" x="6" y="2245">{:#?}, widths and radixes</text>
-<circle class="yes" cx="283" cy="2222" r="5"/>
-<text class="t" x="293" y="2227">Done</text>
-<text class="t" x="390" y="2227">Rattle's own test suite</text>
-<path class="l" d="M0 2255.5H800"/>
-<rect class="odd" y="2256" width="800" height="48"/>
-<text class="t b" x="6" y="2275">Variables named inside format</text>
-<text class="t b" x="6" y="2293">strings</text>
-<circle class="yes" cx="283" cy="2270" r="5"/>
-<text class="t" x="293" y="2275">Done</text>
-<text class="t" x="390" y="2275">Rattle's own test suite</text>
-<path class="l" d="M0 2303.5H800"/>
-<text class="t b" x="6" y="2323">Tuples and parameter lists of any</text>
-<text class="t b" x="6" y="2341">length</text>
-<circle class="yes" cx="283" cy="2318" r="5"/>
-<text class="t" x="293" y="2323">Done</text>
-<text class="t" x="390" y="2323">Rattle's own test suite</text>
-<path class="l" d="M0 2351.5H800"/>
-<rect class="odd" y="2352" width="800" height="30"/>
-<text class="t b" x="6" y="2371">Non-exhaustive types</text>
-<circle class="yes" cx="283" cy="2366" r="5"/>
-<text class="t" x="293" y="2371">Done</text>
-<text class="t" x="390" y="2371">Rattle's own test suite</text>
-<path class="l" d="M0 2381.5H800"/>
-<text class="t b" x="6" y="2401">Several named impls of one trait</text>
-<text class="t b" x="6" y="2419">for one type</text>
-<circle class="yes" cx="283" cy="2396" r="5"/>
-<text class="t" x="293" y="2401">Done</text>
-<text class="t" x="390" y="2401">Rattle's own test suite</text>
-<path class="l" d="M0 2429.5H800"/>
-<rect class="odd" y="2430" width="800" height="30"/>
-<text class="t b" x="6" y="2449">Linear types that must be used up</text>
-<circle class="yes" cx="283" cy="2444" r="5"/>
-<text class="t" x="293" y="2449">Done</text>
-<text class="t" x="390" y="2449">Rattle's own test suite</text>
-<path class="l" d="M0 2459.5H800"/>
-<path class="l" d="M0.5 0V2460"/>
-<path class="l" d="M272 0V2460"/>
-<path class="l" d="M384 0V2460"/>
-<path class="l" d="M640 0V2460"/>
-<path class="l" d="M734 0V2460"/>
-<path class="l" d="M799.5 0V2460"/>
+<path class="l" d="M0 2111.5H800"/>
+<text class="t b" x="6" y="2131">Unit tests and should_panic</text>
+<circle class="yes" cx="283" cy="2126" r="5"/>
+<text class="t" x="293" y="2131">Done</text>
+<text class="t" x="390" y="2131">Rattle's own test suite</text>
+<path class="l" d="M0 2141.5H800"/>
+<rect class="odd" y="2142" width="800" height="48"/>
+<text class="t b" x="6" y="2161">inline, cold, track_caller,</text>
+<text class="t b" x="6" y="2179">no_mangle and export_name</text>
+<circle class="yes" cx="283" cy="2156" r="5"/>
+<text class="t" x="293" y="2161">Done</text>
+<text class="t" x="390" y="2161">Rattle's own test suite</text>
+<path class="l" d="M0 2189.5H800"/>
+<text class="t b" x="6" y="2209">Macro fragments and repetitions</text>
+<circle class="yes" cx="283" cy="2204" r="5"/>
+<text class="t" x="293" y="2209">Done</text>
+<text class="t" x="390" y="2209">Rattle's own test suite</text>
+<path class="l" d="M0 2219.5H800"/>
+<rect class="odd" y="2220" width="800" height="48"/>
+<text class="t b" x="6" y="2239">env!, option_env!, concat!,</text>
+<text class="t b" x="6" y="2257">stringify!, include_str!, offset_of!</text>
+<circle class="yes" cx="283" cy="2234" r="5"/>
+<text class="t" x="293" y="2239">Done</text>
+<text class="t" x="390" y="2239">Rattle's own test suite</text>
+<path class="l" d="M0 2267.5H800"/>
+<text class="t b" x="6" y="2287">format!, println!, write! with {:?},</text>
+<text class="t b" x="6" y="2305">{:#?}, widths and radixes</text>
+<circle class="yes" cx="283" cy="2282" r="5"/>
+<text class="t" x="293" y="2287">Done</text>
+<text class="t" x="390" y="2287">Rattle's own test suite</text>
+<path class="l" d="M0 2315.5H800"/>
+<rect class="odd" y="2316" width="800" height="48"/>
+<text class="t b" x="6" y="2335">Variables named inside format</text>
+<text class="t b" x="6" y="2353">strings</text>
+<circle class="yes" cx="283" cy="2330" r="5"/>
+<text class="t" x="293" y="2335">Done</text>
+<text class="t" x="390" y="2335">Rattle's own test suite</text>
+<path class="l" d="M0 2363.5H800"/>
+<text class="t b" x="6" y="2383">Tuples and parameter lists of any</text>
+<text class="t b" x="6" y="2401">length</text>
+<circle class="yes" cx="283" cy="2378" r="5"/>
+<text class="t" x="293" y="2383">Done</text>
+<text class="t" x="390" y="2383">Rattle's own test suite</text>
+<path class="l" d="M0 2411.5H800"/>
+<rect class="odd" y="2412" width="800" height="30"/>
+<text class="t b" x="6" y="2431">Non-exhaustive types</text>
+<circle class="yes" cx="283" cy="2426" r="5"/>
+<text class="t" x="293" y="2431">Done</text>
+<text class="t" x="390" y="2431">Rattle's own test suite</text>
+<path class="l" d="M0 2441.5H800"/>
+<text class="t b" x="6" y="2461">Several named impls of one trait</text>
+<text class="t b" x="6" y="2479">for one type</text>
+<circle class="yes" cx="283" cy="2456" r="5"/>
+<text class="t" x="293" y="2461">Done</text>
+<text class="t" x="390" y="2461">Rattle's own test suite</text>
+<path class="l" d="M0 2489.5H800"/>
+<rect class="odd" y="2490" width="800" height="30"/>
+<text class="t b" x="6" y="2509">Linear types that must be used up</text>
+<circle class="yes" cx="283" cy="2504" r="5"/>
+<text class="t" x="293" y="2509">Done</text>
+<text class="t" x="390" y="2509">Rattle's own test suite</text>
+<path class="l" d="M0 2519.5H800"/>
+<path class="l" d="M0.5 0V2520"/>
+<path class="l" d="M272 0V2520"/>
+<path class="l" d="M384 0V2520"/>
+<path class="l" d="M640 0V2520"/>
+<path class="l" d="M734 0V2520"/>
+<path class="l" d="M799.5 0V2520"/>
 </svg>

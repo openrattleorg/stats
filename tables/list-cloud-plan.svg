@@ -186,7 +186,7 @@
 <circle class="plan" cx="283" cy="1154" r="5"/>
 <text class="t" x="293" y="1159">Roadmap</text>
 <text class="t" x="390" y="1159">No client yet.</text>
-<text class="t" x="740" y="1159">#70</text>
+<text class="t" x="740" y="1159">#1375</text>
 <path class="l" d="M0 1169.5H800"/>
 <rect class="odd" y="1170" width="800" height="48"/>
 <text class="t b" x="6" y="1189">Oracle Cloud: Autonomous</text>
@@ -208,7 +208,7 @@
 <circle class="plan" cx="283" cy="1280" r="5"/>
 <text class="t" x="293" y="1285">Roadmap</text>
 <text class="t" x="390" y="1285">No client yet.</text>
-<text class="t" x="740" y="1285">#70</text>
+<text class="t" x="740" y="1285">#1375</text>
 <path class="l" d="M0 1295.5H800"/>
 <text class="t b" x="6" y="1315">GitHub: publish built programs as a</text>
 <text class="t b" x="6" y="1333">release</text>
@@ -223,52 +223,52 @@
 <circle class="plan" cx="283" cy="1358" r="5"/>
 <text class="t" x="293" y="1363">Roadmap</text>
 <text class="t" x="390" y="1363">No client yet.</text>
-<text class="t" x="740" y="1363">#70</text>
+<text class="t" x="740" y="1363">#1375</text>
 <path class="l" d="M0 1373.5H800"/>
 <text class="t b" x="6" y="1393">Sign in with Apple on a website</text>
 <circle class="plan" cx="283" cy="1388" r="5"/>
 <text class="t" x="293" y="1393">Roadmap</text>
 <text class="t" x="390" y="1393">No client yet.</text>
-<text class="t" x="740" y="1393">#70</text>
+<text class="t" x="740" y="1393">#1375</text>
 <path class="l" d="M0 1403.5H800"/>
 <rect class="odd" y="1404" width="800" height="30"/>
 <text class="t b" x="6" y="1423">Sign in with Facebook</text>
 <circle class="plan" cx="283" cy="1418" r="5"/>
 <text class="t" x="293" y="1423">Roadmap</text>
 <text class="t" x="390" y="1423">No client yet.</text>
-<text class="t" x="740" y="1423">#70</text>
+<text class="t" x="740" y="1423">#1375</text>
 <path class="l" d="M0 1433.5H800"/>
 <text class="t b" x="6" y="1453">Sign in with Amazon</text>
 <circle class="plan" cx="283" cy="1448" r="5"/>
 <text class="t" x="293" y="1453">Roadmap</text>
 <text class="t" x="390" y="1453">No client yet.</text>
-<text class="t" x="740" y="1453">#70</text>
+<text class="t" x="740" y="1453">#1375</text>
 <path class="l" d="M0 1463.5H800"/>
 <rect class="odd" y="1464" width="800" height="30"/>
 <text class="t b" x="6" y="1483">Sign in with X</text>
 <circle class="plan" cx="283" cy="1478" r="5"/>
 <text class="t" x="293" y="1483">Roadmap</text>
 <text class="t" x="390" y="1483">No client yet.</text>
-<text class="t" x="740" y="1483">#70</text>
+<text class="t" x="740" y="1483">#1375</text>
 <path class="l" d="M0 1493.5H800"/>
 <text class="t b" x="6" y="1513">Sign in with Discord</text>
 <circle class="plan" cx="283" cy="1508" r="5"/>
 <text class="t" x="293" y="1513">Roadmap</text>
 <text class="t" x="390" y="1513">No client yet.</text>
-<text class="t" x="740" y="1513">#70</text>
+<text class="t" x="740" y="1513">#1375</text>
 <path class="l" d="M0 1523.5H800"/>
 <rect class="odd" y="1524" width="800" height="30"/>
 <text class="t b" x="6" y="1543">Sign in with LinkedIn</text>
 <circle class="plan" cx="283" cy="1538" r="5"/>
 <text class="t" x="293" y="1543">Roadmap</text>
 <text class="t" x="390" y="1543">No client yet.</text>
-<text class="t" x="740" y="1543">#70</text>
+<text class="t" x="740" y="1543">#1375</text>
 <path class="l" d="M0 1553.5H800"/>
 <text class="t b" x="6" y="1573">Sign in with GitLab</text>
 <circle class="plan" cx="283" cy="1568" r="5"/>
 <text class="t" x="293" y="1573">Roadmap</text>
 <text class="t" x="390" y="1573">No client yet.</text>
-<text class="t" x="740" y="1573">#70</text>
+<text class="t" x="740" y="1573">#1375</text>
 <path class="l" d="M0 1583.5H800"/>
 <rect class="odd" y="1584" width="800" height="48"/>
 <text class="t b" x="6" y="1603">Sign in with Steam: website,</text>
@@ -276,14 +276,14 @@
 <circle class="plan" cx="283" cy="1598" r="5"/>
 <text class="t" x="293" y="1603">Roadmap</text>
 <text class="t" x="390" y="1603">No client yet.</text>
-<text class="t" x="740" y="1603">#70</text>
+<text class="t" x="740" y="1603">#1375</text>
 <path class="l" d="M0 1631.5H800"/>
 <text class="t b" x="6" y="1651">Sign in with any OpenID Connect</text>
 <text class="t b" x="6" y="1669">provider</text>
 <circle class="plan" cx="283" cy="1646" r="5"/>
 <text class="t" x="293" y="1651">Roadmap</text>
 <text class="t" x="390" y="1651">No client yet.</text>
-<text class="t" x="740" y="1651">#70</text>
+<text class="t" x="740" y="1651">#1375</text>
 <path class="l" d="M0 1679.5H800"/>
 <rect class="odd" y="1680" width="800" height="48"/>
 <text class="t b" x="6" y="1699">Sign in from an app through the</text>
@@ -291,13 +291,13 @@
 <circle class="plan" cx="283" cy="1694" r="5"/>
 <text class="t" x="293" y="1699">Roadmap</text>
 <text class="t" x="390" y="1699">No client yet.</text>
-<text class="t" x="740" y="1699">#70</text>
+<text class="t" x="740" y="1699">#1375</text>
 <path class="l" d="M0 1727.5H800"/>
 <text class="t b" x="6" y="1747">Sign in with Google from an app</text>
 <circle class="plan" cx="283" cy="1742" r="5"/>
 <text class="t" x="293" y="1747">Roadmap</text>
 <text class="t" x="390" y="1747">No client yet.</text>
-<text class="t" x="740" y="1747">#70</text>
+<text class="t" x="740" y="1747">#1375</text>
 <path class="l" d="M0 1757.5H800"/>
 <rect class="odd" y="1758" width="800" height="48"/>
 <text class="t b" x="6" y="1777">Sign in with Apple from an app,</text>
@@ -305,7 +305,7 @@
 <circle class="plan" cx="283" cy="1772" r="5"/>
 <text class="t" x="293" y="1777">Roadmap</text>
 <text class="t" x="390" y="1777">No client yet.</text>
-<text class="t" x="740" y="1777">#70</text>
+<text class="t" x="740" y="1777">#1375</text>
 <path class="l" d="M0 1805.5H800"/>
 <text class="t b" x="6" y="1825">Check a provider's ID token (RS256</text>
 <text class="t b" x="6" y="1843">and ES256 signatures)</text>
@@ -314,7 +314,7 @@
 <text class="t" x="390" y="1825">The signatures these tokens use,</text>
 <text class="t" x="390" y="1843">RS256 and ES256, are not checked</text>
 <text class="t" x="390" y="1861">yet; HS256 is.</text>
-<text class="t" x="740" y="1825">#70</text>
+<text class="t" x="740" y="1825">#1375</text>
 <path class="l" d="M0 1871.5H800"/>
 <rect class="odd" y="1872" width="800" height="48"/>
 <text class="t b" x="6" y="1891">Read the signed-in person's name</text>
@@ -322,14 +322,14 @@
 <circle class="plan" cx="283" cy="1886" r="5"/>
 <text class="t" x="293" y="1891">Roadmap</text>
 <text class="t" x="390" y="1891">No client yet.</text>
-<text class="t" x="740" y="1891">#70</text>
+<text class="t" x="740" y="1891">#1375</text>
 <path class="l" d="M0 1919.5H800"/>
 <text class="t b" x="6" y="1939">Stay signed in: renew a provider's</text>
 <text class="t b" x="6" y="1957">token</text>
 <circle class="plan" cx="283" cy="1934" r="5"/>
 <text class="t" x="293" y="1939">Roadmap</text>
 <text class="t" x="390" y="1939">No client yet.</text>
-<text class="t" x="740" y="1939">#70</text>
+<text class="t" x="740" y="1939">#1375</text>
 <path class="l" d="M0 1967.5H800"/>
 <rect class="odd" y="1968" width="800" height="48"/>
 <text class="t b" x="6" y="1987">Sign out at the provider: revoke its</text>
@@ -337,13 +337,13 @@
 <circle class="plan" cx="283" cy="1982" r="5"/>
 <text class="t" x="293" y="1987">Roadmap</text>
 <text class="t" x="390" y="1987">No client yet.</text>
-<text class="t" x="740" y="1987">#70</text>
+<text class="t" x="740" y="1987">#1375</text>
 <path class="l" d="M0 2015.5H800"/>
 <text class="t b" x="6" y="2035">Sign in with a passkey (WebAuthn)</text>
 <circle class="plan" cx="283" cy="2030" r="5"/>
 <text class="t" x="293" y="2035">Roadmap</text>
 <text class="t" x="390" y="2035">No client yet.</text>
-<text class="t" x="740" y="2035">#70</text>
+<text class="t" x="740" y="2035">#1375</text>
 <path class="l" d="M0 2045.5H800"/>
 <rect class="odd" y="2046" width="800" height="48"/>
 <text class="t b" x="6" y="2065">Cloud save: Google Drive app folder</text>
@@ -351,14 +351,14 @@
 <circle class="plan" cx="283" cy="2060" r="5"/>
 <text class="t" x="293" y="2065">Roadmap</text>
 <text class="t" x="390" y="2065">No client yet.</text>
-<text class="t" x="740" y="2065">#70</text>
+<text class="t" x="740" y="2065">#1376</text>
 <path class="l" d="M0 2093.5H800"/>
 <text class="t b" x="6" y="2113">Cloud save: iCloud and Game</text>
 <text class="t b" x="6" y="2131">Center</text>
 <circle class="plan" cx="283" cy="2108" r="5"/>
 <text class="t" x="293" y="2113">Roadmap</text>
 <text class="t" x="390" y="2113">No client yet.</text>
-<text class="t" x="740" y="2113">#70</text>
+<text class="t" x="740" y="2113">#1376</text>
 <path class="l" d="M0 2141.5H800"/>
 <rect class="odd" y="2142" width="800" height="48"/>
 <text class="t b" x="6" y="2161">Cloud save: OneDrive app folder</text>
@@ -366,27 +366,27 @@
 <circle class="plan" cx="283" cy="2156" r="5"/>
 <text class="t" x="293" y="2161">Roadmap</text>
 <text class="t" x="390" y="2161">No client yet.</text>
-<text class="t" x="740" y="2161">#70</text>
+<text class="t" x="740" y="2161">#1376</text>
 <path class="l" d="M0 2189.5H800"/>
 <text class="t b" x="6" y="2209">Cloud save: Steam Cloud</text>
 <circle class="plan" cx="283" cy="2204" r="5"/>
 <text class="t" x="293" y="2209">Roadmap</text>
 <text class="t" x="390" y="2209">No client yet.</text>
-<text class="t" x="740" y="2209">#70</text>
+<text class="t" x="740" y="2209">#1376</text>
 <path class="l" d="M0 2219.5H800"/>
 <rect class="odd" y="2220" width="800" height="30"/>
 <text class="t b" x="6" y="2239">Cloud save on your own server</text>
 <circle class="plan" cx="283" cy="2234" r="5"/>
 <text class="t" x="293" y="2239">Roadmap</text>
 <text class="t" x="390" y="2239">No client yet.</text>
-<text class="t" x="740" y="2239">#70</text>
+<text class="t" x="740" y="2239">#1376</text>
 <path class="l" d="M0 2249.5H800"/>
 <text class="t b" x="6" y="2269">Scores and achievements: Google</text>
 <text class="t b" x="6" y="2287">Play Games</text>
 <circle class="plan" cx="283" cy="2264" r="5"/>
 <text class="t" x="293" y="2269">Roadmap</text>
 <text class="t" x="390" y="2269">No client yet.</text>
-<text class="t" x="740" y="2269">#70</text>
+<text class="t" x="740" y="2269">#1376</text>
 <path class="l" d="M0 2297.5H800"/>
 <rect class="odd" y="2298" width="800" height="48"/>
 <text class="t b" x="6" y="2317">Scores and achievements: Game</text>
@@ -394,20 +394,20 @@
 <circle class="plan" cx="283" cy="2312" r="5"/>
 <text class="t" x="293" y="2317">Roadmap</text>
 <text class="t" x="390" y="2317">No client yet.</text>
-<text class="t" x="740" y="2317">#70</text>
+<text class="t" x="740" y="2317">#1376</text>
 <path class="l" d="M0 2345.5H800"/>
 <text class="t b" x="6" y="2365">Scores and achievements: Xbox</text>
 <circle class="plan" cx="283" cy="2360" r="5"/>
 <text class="t" x="293" y="2365">Roadmap</text>
 <text class="t" x="390" y="2365">No client yet.</text>
-<text class="t" x="740" y="2365">#70</text>
+<text class="t" x="740" y="2365">#1376</text>
 <path class="l" d="M0 2375.5H800"/>
 <rect class="odd" y="2376" width="800" height="30"/>
 <text class="t b" x="6" y="2395">Scores and achievements: Steam</text>
 <circle class="plan" cx="283" cy="2390" r="5"/>
 <text class="t" x="293" y="2395">Roadmap</text>
 <text class="t" x="390" y="2395">No client yet.</text>
-<text class="t" x="740" y="2395">#70</text>
+<text class="t" x="740" y="2395">#1376</text>
 <path class="l" d="M0 2405.5H800"/>
 <text class="t b" x="6" y="2425">Cloudflare: a deploy file for</text>
 <text class="t b" x="6" y="2443">Containers</text>

@@ -10,43 +10,43 @@
 <text class="t b" font-size="13" x="626" y="19">iOS</text>
 <text class="t b" font-size="13" x="716" y="19">Android</text>
 <path class="l" d="M0 47.5H800"/>
-<text class="t b" x="6" y="67">A desktop renderer: a</text>
-<text class="t b" x="6" y="85">native window on</text>
-<text class="t b" x="6" y="103">macOS, Windows and</text>
-<text class="t b" x="6" y="121">Linux</text>
-<circle class="na" cx="181" cy="62" r="4.3"/>
-<text class="t" x="191" y="67">n/a</text>
+<text class="t b" x="6" y="67">Render the same</text>
+<text class="t b" x="6" y="85">components in a</text>
+<text class="t b" x="6" y="103">terminal</text>
+<circle class="yes" cx="181" cy="62" r="5"/>
+<text class="t" x="191" y="67">Done</text>
 <circle class="na" cx="271" cy="62" r="4.3"/>
 <text class="t" x="281" y="67">n/a</text>
-<circle class="dev" cx="361" cy="62" r="5"/>
-<text class="t" x="371" y="67">In dev</text>
-<circle class="dev" cx="451" cy="62" r="5"/>
-<text class="t" x="461" y="67">In dev</text>
-<circle class="dev" cx="541" cy="62" r="5"/>
-<text class="t" x="551" y="67">In dev</text>
+<circle class="yes" cx="361" cy="62" r="5"/>
+<text class="t" x="371" y="67">Done</text>
+<circle class="yes" cx="451" cy="62" r="5"/>
+<text class="t" x="461" y="67">Done</text>
+<circle class="yes" cx="541" cy="62" r="5"/>
+<text class="t" x="551" y="67">Done</text>
 <circle class="na" cx="631" cy="62" r="4.3"/>
 <text class="t" x="641" y="67">n/a</text>
 <circle class="na" cx="721" cy="62" r="4.3"/>
 <text class="t" x="731" y="67">n/a</text>
-<path class="l" d="M0 131.5H800"/>
-<rect class="odd" y="132" width="800" height="66"/>
-<text class="t b" x="6" y="151">Render the same</text>
-<text class="t b" x="6" y="169">components in a</text>
-<text class="t b" x="6" y="187">terminal</text>
-<circle class="dev" cx="181" cy="146" r="5"/>
-<text class="t" x="191" y="151">In dev</text>
-<circle class="na" cx="271" cy="146" r="4.3"/>
-<text class="t" x="281" y="151">n/a</text>
-<circle class="dev" cx="361" cy="146" r="5"/>
-<text class="t" x="371" y="151">In dev</text>
-<circle class="dev" cx="451" cy="146" r="5"/>
-<text class="t" x="461" y="151">In dev</text>
-<circle class="dev" cx="541" cy="146" r="5"/>
-<text class="t" x="551" y="151">In dev</text>
-<circle class="na" cx="631" cy="146" r="4.3"/>
-<text class="t" x="641" y="151">n/a</text>
-<circle class="na" cx="721" cy="146" r="4.3"/>
-<text class="t" x="731" y="151">n/a</text>
+<path class="l" d="M0 113.5H800"/>
+<rect class="odd" y="114" width="800" height="84"/>
+<text class="t b" x="6" y="133">A desktop renderer: a</text>
+<text class="t b" x="6" y="151">native window on</text>
+<text class="t b" x="6" y="169">macOS, Windows and</text>
+<text class="t b" x="6" y="187">Linux</text>
+<circle class="na" cx="181" cy="128" r="4.3"/>
+<text class="t" x="191" y="133">n/a</text>
+<circle class="na" cx="271" cy="128" r="4.3"/>
+<text class="t" x="281" y="133">n/a</text>
+<circle class="dev" cx="361" cy="128" r="5"/>
+<text class="t" x="371" y="133">In dev</text>
+<circle class="dev" cx="451" cy="128" r="5"/>
+<text class="t" x="461" y="133">In dev</text>
+<circle class="dev" cx="541" cy="128" r="5"/>
+<text class="t" x="551" y="133">In dev</text>
+<circle class="na" cx="631" cy="128" r="4.3"/>
+<text class="t" x="641" y="133">n/a</text>
+<circle class="na" cx="721" cy="128" r="4.3"/>
+<text class="t" x="731" y="133">n/a</text>
 <path class="l" d="M0 197.5H800"/>
 <text class="t b" x="6" y="217">Icon in the system</text>
 <text class="t b" x="6" y="235">tray or menu bar</text>

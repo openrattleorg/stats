@@ -4,19 +4,19 @@ Counted 22 December 2026, 18:58 UTC. A job counts again about every six minutes 
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 2986 |
+| Commits ahead of upstream | 3004 |
 | Contributors | 48 |
-| Pull requests merged | 978 |
+| Pull requests merged | 980 |
 | Stars | 77 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2986&nbsp;commits · 48&nbsp;people · 77&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 3004&nbsp;commits · 48&nbsp;people · 77&nbsp;stars |
 | 2. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 182&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 3. [springmin/rattle](https://github.com/springmin/rattle) | 176&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 4. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 127&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
+| 4. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 131&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 5. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 7&nbsp;stars |
 | 6. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 88&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
 | 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
