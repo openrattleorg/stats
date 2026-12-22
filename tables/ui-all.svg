@@ -12,10 +12,10 @@
 <path class="l" d="M0 47.5H800"/>
 <text class="t b" x="6" y="67">Everything</text>
 <circle class="dev" cx="181" cy="62" r="5"/>
-<text class="t" x="191" y="67">112/165</text>
+<text class="t" x="191" y="67">117/165</text>
 <text class="s" x="176" y="84">features</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">73/157</text>
+<text class="t" x="281" y="67">78/157</text>
 <text class="s" x="266" y="84">features</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
 <text class="t" x="371" y="67">4/154</text>
@@ -60,10 +60,10 @@
 <path class="l" d="M0 140.5H800"/>
 <text class="t b" x="6" y="160">Touch screens</text>
 <circle class="dev" cx="181" cy="155" r="5"/>
-<text class="t" x="191" y="160">1/8</text>
+<text class="t" x="191" y="160">6/8</text>
 <text class="s" x="176" y="177">features</text>
 <circle class="dev" cx="271" cy="155" r="5"/>
-<text class="t" x="281" y="160">1/8</text>
+<text class="t" x="281" y="160">6/8</text>
 <text class="s" x="266" y="177">features</text>
 <circle class="dev" cx="361" cy="155" r="5"/>
 <text class="t" x="371" y="160">0/8</text>

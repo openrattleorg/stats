@@ -1,19 +1,19 @@
 # Open Rattle in numbers
 
-Counted 22 December 2026, 22:31 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 22 December 2026, 22:37 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 3059 |
-| Contributors | 48 |
-| Pull requests merged | 994 |
+| Commits ahead of upstream | 3061 |
+| Contributors | 50 |
+| Pull requests merged | 995 |
 | Stars | 78 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 3059&nbsp;commits · 48&nbsp;people · 78&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 3061&nbsp;commits · 50&nbsp;people · 78&nbsp;stars |
 | 2. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 183&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 3. [springmin/rattle](https://github.com/springmin/rattle) | 176&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 4. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 131&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
@@ -21,8 +21,8 @@ Counted 22 December 2026, 22:31 UTC. A job counts again about every six minutes 
 | 6. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 88&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
 | 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 8. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 74&nbsp;commits · 1&nbsp;person · 3&nbsp;stars |
-| 9. [0xSufi/rattle](https://github.com/0xSufi/rattle) | 48&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 10. [wcygan/rattle](https://github.com/wcygan/rattle) | 47&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 9. [chigwell/rattlex](https://github.com/chigwell/rattlex) | 48&nbsp;commits · 1&nbsp;person · 50&nbsp;stars |
+| 10. [0xSufi/rattle](https://github.com/0xSufi/rattle) | 48&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 

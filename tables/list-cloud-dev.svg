@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="3474" viewBox="0 0 800 3474" role="img"><title>Cloud and infrastructure: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="3474"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="3408" viewBox="0 0 800 3408" role="img"><title>Cloud and infrastructure: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="3408"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -13,7 +13,7 @@
 <text class="t" x="293" y="49">2/4</text>
 <text class="s" x="278" y="66">checkpoints</text>
 <text class="t" x="390" y="49">Left: https; a run against AWS</text>
-<text class="t" x="740" y="49">#70</text>
+<text class="t" x="740" y="49">#1416</text>
 <path class="l" d="M0 95.5H800"/>
 <rect class="odd" y="96" width="800" height="48"/>
 <text class="t b" x="6" y="115">Oracle Cloud: read and write Object</text>
@@ -23,7 +23,7 @@
 <text class="s" x="278" y="132">checkpoints</text>
 <text class="t" x="390" y="115">Left: https; a run against Oracle</text>
 <text class="t" x="390" y="133">Cloud</text>
-<text class="t" x="740" y="115">#70</text>
+<text class="t" x="740" y="115">#1416</text>
 <path class="l" d="M0 143.5H800"/>
 <text class="t b" x="6" y="163">Backblaze: read and write B2</text>
 <text class="t b" x="6" y="181">storage</text>
@@ -31,7 +31,7 @@
 <text class="t" x="293" y="163">1/3</text>
 <text class="s" x="278" y="180">checkpoints</text>
 <text class="t" x="390" y="163">Left: https; a run against Backblaze</text>
-<text class="t" x="740" y="163">#70</text>
+<text class="t" x="740" y="163">#1416</text>
 <path class="l" d="M0 191.5H800"/>
 <rect class="odd" y="192" width="800" height="84"/>
 <text class="t b" x="6" y="211">The Kubernetes deploy file run on</text>
@@ -43,7 +43,7 @@
 <text class="t" x="390" y="229">AWS - a run on EKS; Azure - a run</text>
 <text class="t" x="390" y="247">on AKS; Oracle Cloud - a run on</text>
 <text class="t" x="390" y="265">OKE</text>
-<text class="t" x="740" y="211">#70</text>
+<text class="t" x="740" y="211">#1423</text>
 <path class="l" d="M0 275.5H800"/>
 <text class="t b" x="6" y="295">Managed Postgres on each cloud,</text>
 <text class="t b" x="6" y="313">over TLS</text>
@@ -55,7 +55,7 @@
 <text class="t" x="390" y="331">RDS; Azure - a run against Azure</text>
 <text class="t" x="390" y="349">Database; Oracle Cloud - a run</text>
 <text class="t" x="390" y="367">against OCI PostgreSQL</text>
-<text class="t" x="740" y="295">#70</text>
+<text class="t" x="740" y="295">#1422</text>
 <path class="l" d="M0 377.5H800"/>
 <rect class="odd" y="378" width="800" height="48"/>
 <text class="t b" x="6" y="397">Cloudflare: read and write R2</text>
@@ -65,7 +65,7 @@
 <text class="s" x="278" y="414">checkpoints</text>
 <text class="t" x="390" y="397">Left: https; a run against</text>
 <text class="t" x="390" y="415">Cloudflare</text>
-<text class="t" x="740" y="397">#70</text>
+<text class="t" x="740" y="397">#1416</text>
 <path class="l" d="M0 425.5H800"/>
 <text class="t b" x="6" y="445">Publish signed images to a registry</text>
 <circle class="dev" cx="283" cy="440" r="5"/>
@@ -84,7 +84,7 @@
 <text class="t" x="390" y="493">The Cloud Run deploy file works</text>
 <text class="t" x="390" y="511">(cloud-deploy-templates); no</text>
 <text class="t" x="390" y="529">storage client yet.</text>
-<text class="t" x="740" y="493">#70</text>
+<text class="t" x="740" y="493">#1417</text>
 <path class="l" d="M0 539.5H800"/>
 <text class="t b" x="6" y="559">Azure: a deploy file for Container</text>
 <text class="t b" x="6" y="577">Apps</text>
@@ -108,7 +108,7 @@
 <text class="t" x="293" y="652">0/2</text>
 <text class="s" x="278" y="669">checkpoints</text>
 <text class="t" x="390" y="652">No ECS deploy file yet.</text>
-<text class="t" x="740" y="652">#70</text>
+<text class="t" x="740" y="652">#1418</text>
 <path class="l" d="M0 680.5H800"/>
 <rect class="odd" y="681" width="800" height="48"/>
 <text class="t b" x="6" y="700">Oracle Cloud: a deploy file for</text>
@@ -117,7 +117,7 @@
 <text class="t" x="293" y="700">0/2</text>
 <text class="s" x="278" y="717">checkpoints</text>
 <text class="t" x="390" y="700">No Oracle Cloud deploy file yet.</text>
-<text class="t" x="740" y="700">#70</text>
+<text class="t" x="740" y="700">#1418</text>
 <path class="l" d="M0 728.5H800"/>
 <text class="t b" x="6" y="748">Google Cloud: serverless functions</text>
 <circle class="dev" cx="283" cy="743" r="5"/>
@@ -125,7 +125,7 @@
 <text class="s" x="278" y="765">checkpoints</text>
 <text class="t" x="390" y="748">Only the AWS Lambda loop exists</text>
 <text class="t" x="390" y="766">(cloud-serverless).</text>
-<text class="t" x="740" y="748">#70</text>
+<text class="t" x="740" y="748">#1421</text>
 <path class="l" d="M0 776.5H800"/>
 <rect class="odd" y="777" width="800" height="48"/>
 <text class="t b" x="6" y="796">Azure: serverless functions</text>
@@ -134,7 +134,7 @@
 <text class="s" x="278" y="813">checkpoints</text>
 <text class="t" x="390" y="796">Only the AWS Lambda loop exists</text>
 <text class="t" x="390" y="814">(cloud-serverless).</text>
-<text class="t" x="740" y="796">#70</text>
+<text class="t" x="740" y="796">#1421</text>
 <path class="l" d="M0 824.5H800"/>
 <text class="t b" x="6" y="844">Oracle Cloud: serverless functions</text>
 <circle class="dev" cx="283" cy="839" r="5"/>
@@ -142,7 +142,7 @@
 <text class="s" x="278" y="861">checkpoints</text>
 <text class="t" x="390" y="844">Only the AWS Lambda loop exists</text>
 <text class="t" x="390" y="862">(cloud-serverless).</text>
-<text class="t" x="740" y="844">#70</text>
+<text class="t" x="740" y="844">#1421</text>
 <path class="l" d="M0 872.5H800"/>
 <rect class="odd" y="873" width="800" height="48"/>
 <text class="t b" x="6" y="892">Push images to each cloud's own</text>
@@ -152,7 +152,7 @@
 <text class="s" x="278" y="909">checkpoints</text>
 <text class="t" x="390" y="892">Nothing is pushed today, see</text>
 <text class="t" x="390" y="910">cloud-registry.</text>
-<text class="t" x="740" y="892">#70</text>
+<text class="t" x="740" y="892">#1424</text>
 <path class="l" d="M0 920.5H800"/>
 <text class="t b" x="6" y="940">Read secrets from each cloud's</text>
 <text class="t b" x="6" y="958">secret store</text>
@@ -162,7 +162,7 @@
 <text class="t" x="390" y="940">Configuration comes from the</text>
 <text class="t" x="390" y="958">environment only</text>
 <text class="t" x="390" y="976">(backend-config-env).</text>
-<text class="t" x="740" y="940">#70</text>
+<text class="t" x="740" y="940">#1425</text>
 <path class="l" d="M0 986.5H800"/>
 <rect class="odd" y="987" width="800" height="66"/>
 <text class="t b" x="6" y="1006">Message queues: send and receive</text>
@@ -173,7 +173,7 @@
 <text class="t" x="390" y="1006">Background jobs run inside one</text>
 <text class="t" x="390" y="1024">server (backend-jobs); no queue</text>
 <text class="t" x="390" y="1042">client yet.</text>
-<text class="t" x="740" y="1006">#70</text>
+<text class="t" x="740" y="1006">#1426</text>
 <path class="l" d="M0 1052.5H800"/>
 <text class="t b" x="6" y="1072">Run a job on a schedule from the</text>
 <text class="t b" x="6" y="1090">cloud</text>
@@ -182,7 +182,7 @@
 <text class="s" x="278" y="1089">checkpoints</text>
 <text class="t" x="390" y="1072">Schedules run inside one server</text>
 <text class="t" x="390" y="1090">only (backend-jobs).</text>
-<text class="t" x="740" y="1072">#70</text>
+<text class="t" x="740" y="1072">#1426</text>
 <path class="l" d="M0 1100.5H800"/>
 <rect class="odd" y="1101" width="800" height="48"/>
 <text class="t b" x="6" y="1120">Publish a static site to storage</text>
@@ -192,7 +192,7 @@
 <text class="s" x="278" y="1137">checkpoints</text>
 <text class="t" x="390" y="1120">Static pages build (ui-ssg); no</text>
 <text class="t" x="390" y="1138">command publishes them.</text>
-<text class="t" x="740" y="1120">#70</text>
+<text class="t" x="740" y="1120">#1427</text>
 <path class="l" d="M0 1148.5H800"/>
 <text class="t b" x="6" y="1168">Send logs and metrics to each</text>
 <text class="t b" x="6" y="1186">cloud's monitoring</text>
@@ -203,7 +203,7 @@
 <text class="t" x="390" y="1186">endpoint exists</text>
 <text class="t" x="390" y="1204">(cloud-health-metrics); nothing</text>
 <text class="t" x="390" y="1222">sends them on.</text>
-<text class="t" x="740" y="1168">#70</text>
+<text class="t" x="740" y="1168">#1428</text>
 <path class="l" d="M0 1232.5H800"/>
 <rect class="odd" y="1233" width="800" height="66"/>
 <text class="t b" x="6" y="1252">Deploy from GitHub Actions to each</text>
@@ -214,14 +214,14 @@
 <text class="t" x="390" y="1252">CI builds and tests the image</text>
 <text class="t" x="390" y="1270">(cloud-multi-arch-ci); no step</text>
 <text class="t" x="390" y="1288">deploys it.</text>
-<text class="t" x="740" y="1252">#70</text>
+<text class="t" x="740" y="1252">#1424</text>
 <path class="l" d="M0 1298.5H800"/>
 <text class="t b" x="6" y="1318">Describe the whole setup as code</text>
 <circle class="dev" cx="283" cy="1313" r="5"/>
 <text class="t" x="293" y="1318">0/2</text>
 <text class="s" x="278" y="1335">checkpoints</text>
 <text class="t" x="390" y="1318">No templates yet.</text>
-<text class="t" x="740" y="1318">#70</text>
+<text class="t" x="740" y="1318">#1423</text>
 <path class="l" d="M0 1343.5H800"/>
 <rect class="odd" y="1344" width="800" height="48"/>
 <text class="t b" x="6" y="1363">Document and key-value databases</text>
@@ -230,7 +230,7 @@
 <text class="t" x="293" y="1363">0/2</text>
 <text class="s" x="278" y="1380">checkpoints</text>
 <text class="t" x="390" y="1363">No client yet.</text>
-<text class="t" x="740" y="1363">#70</text>
+<text class="t" x="740" y="1363">#1429</text>
 <path class="l" d="M0 1391.5H800"/>
 <text class="t b" x="6" y="1411">Data warehouses: load rows and</text>
 <text class="t b" x="6" y="1429">run queries</text>
@@ -238,7 +238,7 @@
 <text class="t" x="293" y="1411">0/2</text>
 <text class="s" x="278" y="1428">checkpoints</text>
 <text class="t" x="390" y="1411">No client yet.</text>
-<text class="t" x="740" y="1411">#70</text>
+<text class="t" x="740" y="1411">#1430</text>
 <path class="l" d="M0 1439.5H800"/>
 <rect class="odd" y="1440" width="800" height="48"/>
 <text class="t b" x="6" y="1459">AI models hosted by a cloud, called</text>
@@ -247,14 +247,14 @@
 <text class="t" x="293" y="1459">0/2</text>
 <text class="s" x="278" y="1476">checkpoints</text>
 <text class="t" x="390" y="1459">No client yet.</text>
-<text class="t" x="740" y="1459">#70</text>
+<text class="t" x="740" y="1459">#1431</text>
 <path class="l" d="M0 1487.5H800"/>
 <text class="t b" x="6" y="1507">Google Cloud: Spanner database</text>
 <circle class="dev" cx="283" cy="1502" r="5"/>
 <text class="t" x="293" y="1507">0/2</text>
 <text class="s" x="278" y="1524">checkpoints</text>
 <text class="t" x="390" y="1507">No client yet.</text>
-<text class="t" x="740" y="1507">#70</text>
+<text class="t" x="740" y="1507">#1432</text>
 <path class="l" d="M0 1532.5H800"/>
 <rect class="odd" y="1533" width="800" height="48"/>
 <text class="t b" x="6" y="1552">AWS: Aurora DSQL database</text>
@@ -263,7 +263,7 @@
 <text class="s" x="278" y="1569">checkpoints</text>
 <text class="t" x="390" y="1552">No client yet, and no signed sign-in</text>
 <text class="t" x="390" y="1570">tokens for it.</text>
-<text class="t" x="740" y="1552">#70</text>
+<text class="t" x="740" y="1552">#1422</text>
 <path class="l" d="M0 1580.5H800"/>
 <text class="t b" x="6" y="1600">AWS: Lambda@Edge functions</text>
 <text class="t b" x="6" y="1618">beside the CDN</text>
@@ -281,7 +281,7 @@
 <text class="t" x="293" y="1666">0/2</text>
 <text class="s" x="278" y="1683">checkpoints</text>
 <text class="t" x="390" y="1666">No client yet.</text>
-<text class="t" x="740" y="1666">#1375</text>
+<text class="t" x="740" y="1666">#1409</text>
 <path class="l" d="M0 1691.5H800"/>
 <text class="t b" x="6" y="1711">Oracle Cloud: Autonomous</text>
 <text class="t b" x="6" y="1729">Database</text>
@@ -305,7 +305,7 @@
 <text class="t" x="293" y="1807">0/2</text>
 <text class="s" x="278" y="1824">checkpoints</text>
 <text class="t" x="390" y="1807">No client yet.</text>
-<text class="t" x="740" y="1807">#1375</text>
+<text class="t" x="740" y="1807">#1411</text>
 <path class="l" d="M0 1832.5H800"/>
 <rect class="odd" y="1833" width="800" height="48"/>
 <text class="t b" x="6" y="1852">GitHub: publish built programs as a</text>
@@ -315,14 +315,14 @@
 <text class="s" x="278" y="1869">checkpoints</text>
 <text class="t" x="390" y="1852">No action or command publishes an</text>
 <text class="t" x="390" y="1870">app yet.</text>
-<text class="t" x="740" y="1852">#70</text>
+<text class="t" x="740" y="1852">#1433</text>
 <path class="l" d="M0 1880.5H800"/>
 <text class="t b" x="6" y="1900">Sign in with Google on a website</text>
 <circle class="dev" cx="283" cy="1895" r="5"/>
 <text class="t" x="293" y="1900">0/2</text>
 <text class="s" x="278" y="1917">checkpoints</text>
 <text class="t" x="390" y="1900">No client yet.</text>
-<text class="t" x="740" y="1900">#1375</text>
+<text class="t" x="740" y="1900">#1409</text>
 <path class="l" d="M0 1925.5H800"/>
 <rect class="odd" y="1926" width="800" height="45"/>
 <text class="t b" x="6" y="1945">Sign in with Apple on a website</text>
@@ -330,14 +330,14 @@
 <text class="t" x="293" y="1945">0/2</text>
 <text class="s" x="278" y="1962">checkpoints</text>
 <text class="t" x="390" y="1945">No client yet.</text>
-<text class="t" x="740" y="1945">#1375</text>
+<text class="t" x="740" y="1945">#1410</text>
 <path class="l" d="M0 1970.5H800"/>
 <text class="t b" x="6" y="1990">Sign in with Facebook</text>
 <circle class="dev" cx="283" cy="1985" r="5"/>
 <text class="t" x="293" y="1990">0/2</text>
 <text class="s" x="278" y="2007">checkpoints</text>
 <text class="t" x="390" y="1990">No client yet.</text>
-<text class="t" x="740" y="1990">#1375</text>
+<text class="t" x="740" y="1990">#1411</text>
 <path class="l" d="M0 2015.5H800"/>
 <rect class="odd" y="2016" width="800" height="45"/>
 <text class="t b" x="6" y="2035">Sign in with Amazon</text>
@@ -345,14 +345,14 @@
 <text class="t" x="293" y="2035">0/2</text>
 <text class="s" x="278" y="2052">checkpoints</text>
 <text class="t" x="390" y="2035">No client yet.</text>
-<text class="t" x="740" y="2035">#1375</text>
+<text class="t" x="740" y="2035">#1411</text>
 <path class="l" d="M0 2060.5H800"/>
 <text class="t b" x="6" y="2080">Sign in with X</text>
 <circle class="dev" cx="283" cy="2075" r="5"/>
 <text class="t" x="293" y="2080">0/2</text>
 <text class="s" x="278" y="2097">checkpoints</text>
 <text class="t" x="390" y="2080">No client yet.</text>
-<text class="t" x="740" y="2080">#1375</text>
+<text class="t" x="740" y="2080">#1411</text>
 <path class="l" d="M0 2105.5H800"/>
 <rect class="odd" y="2106" width="800" height="45"/>
 <text class="t b" x="6" y="2125">Sign in with Discord</text>
@@ -360,14 +360,14 @@
 <text class="t" x="293" y="2125">0/2</text>
 <text class="s" x="278" y="2142">checkpoints</text>
 <text class="t" x="390" y="2125">No client yet.</text>
-<text class="t" x="740" y="2125">#1375</text>
+<text class="t" x="740" y="2125">#1411</text>
 <path class="l" d="M0 2150.5H800"/>
 <text class="t b" x="6" y="2170">Sign in with LinkedIn</text>
 <circle class="dev" cx="283" cy="2165" r="5"/>
 <text class="t" x="293" y="2170">0/2</text>
 <text class="s" x="278" y="2187">checkpoints</text>
 <text class="t" x="390" y="2170">No client yet.</text>
-<text class="t" x="740" y="2170">#1375</text>
+<text class="t" x="740" y="2170">#1409</text>
 <path class="l" d="M0 2195.5H800"/>
 <rect class="odd" y="2196" width="800" height="45"/>
 <text class="t b" x="6" y="2215">Sign in with GitLab</text>
@@ -375,7 +375,7 @@
 <text class="t" x="293" y="2215">0/2</text>
 <text class="s" x="278" y="2232">checkpoints</text>
 <text class="t" x="390" y="2215">No client yet.</text>
-<text class="t" x="740" y="2215">#1375</text>
+<text class="t" x="740" y="2215">#1409</text>
 <path class="l" d="M0 2240.5H800"/>
 <text class="t b" x="6" y="2260">Sign in with Steam: website,</text>
 <text class="t b" x="6" y="2278">session tickets, player name</text>
@@ -383,7 +383,7 @@
 <text class="t" x="293" y="2260">0/2</text>
 <text class="s" x="278" y="2277">checkpoints</text>
 <text class="t" x="390" y="2260">No client yet.</text>
-<text class="t" x="740" y="2260">#1375</text>
+<text class="t" x="740" y="2260">#1412</text>
 <path class="l" d="M0 2288.5H800"/>
 <rect class="odd" y="2289" width="800" height="48"/>
 <text class="t b" x="6" y="2308">Sign in with any OpenID Connect</text>
@@ -392,7 +392,7 @@
 <text class="t" x="293" y="2308">0/2</text>
 <text class="s" x="278" y="2325">checkpoints</text>
 <text class="t" x="390" y="2308">No client yet.</text>
-<text class="t" x="740" y="2308">#1375</text>
+<text class="t" x="740" y="2308">#1408</text>
 <path class="l" d="M0 2336.5H800"/>
 <text class="t b" x="6" y="2356">Sign in from an app through the</text>
 <text class="t b" x="6" y="2374">system's browser</text>
@@ -400,7 +400,7 @@
 <text class="t" x="293" y="2356">0/2</text>
 <text class="s" x="278" y="2373">checkpoints</text>
 <text class="t" x="390" y="2356">No client yet.</text>
-<text class="t" x="740" y="2356">#1375</text>
+<text class="t" x="740" y="2356">#1413</text>
 <path class="l" d="M0 2384.5H800"/>
 <rect class="odd" y="2385" width="800" height="45"/>
 <text class="t b" x="6" y="2404">Sign in with Google from an app</text>
@@ -408,7 +408,7 @@
 <text class="t" x="293" y="2404">0/2</text>
 <text class="s" x="278" y="2421">checkpoints</text>
 <text class="t" x="390" y="2404">No client yet.</text>
-<text class="t" x="740" y="2404">#1375</text>
+<text class="t" x="740" y="2404">#1413</text>
 <path class="l" d="M0 2429.5H800"/>
 <text class="t b" x="6" y="2449">Sign in with Apple from an app,</text>
 <text class="t b" x="6" y="2467">with the system's own sheet</text>
@@ -416,185 +416,175 @@
 <text class="t" x="293" y="2449">0/2</text>
 <text class="s" x="278" y="2466">checkpoints</text>
 <text class="t" x="390" y="2449">No client yet.</text>
-<text class="t" x="740" y="2449">#1375</text>
+<text class="t" x="740" y="2449">#1413</text>
 <path class="l" d="M0 2477.5H800"/>
-<rect class="odd" y="2478" width="800" height="66"/>
-<text class="t b" x="6" y="2497">Check a provider's ID token (RS256</text>
-<text class="t b" x="6" y="2515">and ES256 signatures)</text>
+<rect class="odd" y="2478" width="800" height="48"/>
+<text class="t b" x="6" y="2497">Read the signed-in person's name</text>
+<text class="t b" x="6" y="2515">and email from the provider</text>
 <circle class="dev" cx="283" cy="2492" r="5"/>
 <text class="t" x="293" y="2497">0/2</text>
 <text class="s" x="278" y="2514">checkpoints</text>
-<text class="t" x="390" y="2497">The signatures these tokens use,</text>
-<text class="t" x="390" y="2515">RS256 and ES256, are not checked</text>
-<text class="t" x="390" y="2533">yet; HS256 is.</text>
-<text class="t" x="740" y="2497">#1375</text>
-<path class="l" d="M0 2543.5H800"/>
-<text class="t b" x="6" y="2563">Read the signed-in person's name</text>
-<text class="t b" x="6" y="2581">and email from the provider</text>
-<circle class="dev" cx="283" cy="2558" r="5"/>
-<text class="t" x="293" y="2563">0/2</text>
-<text class="s" x="278" y="2580">checkpoints</text>
-<text class="t" x="390" y="2563">No client yet.</text>
-<text class="t" x="740" y="2563">#1375</text>
-<path class="l" d="M0 2591.5H800"/>
-<rect class="odd" y="2592" width="800" height="48"/>
-<text class="t b" x="6" y="2611">Stay signed in: renew a provider's</text>
-<text class="t b" x="6" y="2629">token</text>
-<circle class="dev" cx="283" cy="2606" r="5"/>
-<text class="t" x="293" y="2611">0/2</text>
-<text class="s" x="278" y="2628">checkpoints</text>
-<text class="t" x="390" y="2611">No client yet.</text>
-<text class="t" x="740" y="2611">#1375</text>
-<path class="l" d="M0 2639.5H800"/>
-<text class="t b" x="6" y="2659">Sign out at the provider: revoke its</text>
-<text class="t b" x="6" y="2677">token</text>
-<circle class="dev" cx="283" cy="2654" r="5"/>
-<text class="t" x="293" y="2659">0/2</text>
-<text class="s" x="278" y="2676">checkpoints</text>
-<text class="t" x="390" y="2659">No client yet.</text>
-<text class="t" x="740" y="2659">#1375</text>
-<path class="l" d="M0 2687.5H800"/>
-<rect class="odd" y="2688" width="800" height="45"/>
-<text class="t b" x="6" y="2707">Sign in with a passkey (WebAuthn)</text>
-<circle class="dev" cx="283" cy="2702" r="5"/>
-<text class="t" x="293" y="2707">0/2</text>
-<text class="s" x="278" y="2724">checkpoints</text>
-<text class="t" x="390" y="2707">No client yet.</text>
-<text class="t" x="740" y="2707">#1375</text>
-<path class="l" d="M0 2732.5H800"/>
-<text class="t b" x="6" y="2752">Cloud save: Google Drive app folder</text>
-<text class="t b" x="6" y="2770">and Play Games</text>
-<circle class="dev" cx="283" cy="2747" r="5"/>
-<text class="t" x="293" y="2752">0/2</text>
-<text class="s" x="278" y="2769">checkpoints</text>
-<text class="t" x="390" y="2752">No client yet.</text>
-<text class="t" x="740" y="2752">#1376</text>
-<path class="l" d="M0 2780.5H800"/>
-<rect class="odd" y="2781" width="800" height="48"/>
-<text class="t b" x="6" y="2800">Cloud save: iCloud and Game</text>
-<text class="t b" x="6" y="2818">Center</text>
-<circle class="dev" cx="283" cy="2795" r="5"/>
-<text class="t" x="293" y="2800">0/2</text>
-<text class="s" x="278" y="2817">checkpoints</text>
-<text class="t" x="390" y="2800">No client yet.</text>
-<text class="t" x="740" y="2800">#1376</text>
-<path class="l" d="M0 2828.5H800"/>
-<text class="t b" x="6" y="2848">Cloud save: OneDrive app folder</text>
-<text class="t b" x="6" y="2866">and Xbox</text>
-<circle class="dev" cx="283" cy="2843" r="5"/>
-<text class="t" x="293" y="2848">0/2</text>
-<text class="s" x="278" y="2865">checkpoints</text>
-<text class="t" x="390" y="2848">No client yet.</text>
-<text class="t" x="740" y="2848">#1376</text>
-<path class="l" d="M0 2876.5H800"/>
-<rect class="odd" y="2877" width="800" height="45"/>
-<text class="t b" x="6" y="2896">Cloud save: Steam Cloud</text>
-<circle class="dev" cx="283" cy="2891" r="5"/>
-<text class="t" x="293" y="2896">0/2</text>
-<text class="s" x="278" y="2913">checkpoints</text>
-<text class="t" x="390" y="2896">No client yet.</text>
-<text class="t" x="740" y="2896">#1376</text>
-<path class="l" d="M0 2921.5H800"/>
-<text class="t b" x="6" y="2941">Cloud save on your own server</text>
-<circle class="dev" cx="283" cy="2936" r="5"/>
-<text class="t" x="293" y="2941">0/2</text>
-<text class="s" x="278" y="2958">checkpoints</text>
-<text class="t" x="390" y="2941">No client yet.</text>
-<text class="t" x="740" y="2941">#1376</text>
-<path class="l" d="M0 2966.5H800"/>
-<rect class="odd" y="2967" width="800" height="48"/>
-<text class="t b" x="6" y="2986">Scores and achievements: Google</text>
-<text class="t b" x="6" y="3004">Play Games</text>
-<circle class="dev" cx="283" cy="2981" r="5"/>
-<text class="t" x="293" y="2986">0/2</text>
-<text class="s" x="278" y="3003">checkpoints</text>
-<text class="t" x="390" y="2986">No client yet.</text>
-<text class="t" x="740" y="2986">#1376</text>
-<path class="l" d="M0 3014.5H800"/>
-<text class="t b" x="6" y="3034">Scores and achievements: Game</text>
-<text class="t b" x="6" y="3052">Center</text>
-<circle class="dev" cx="283" cy="3029" r="5"/>
-<text class="t" x="293" y="3034">0/2</text>
-<text class="s" x="278" y="3051">checkpoints</text>
-<text class="t" x="390" y="3034">No client yet.</text>
-<text class="t" x="740" y="3034">#1376</text>
-<path class="l" d="M0 3062.5H800"/>
-<rect class="odd" y="3063" width="800" height="45"/>
-<text class="t b" x="6" y="3082">Scores and achievements: Xbox</text>
-<circle class="dev" cx="283" cy="3077" r="5"/>
-<text class="t" x="293" y="3082">0/2</text>
-<text class="s" x="278" y="3099">checkpoints</text>
-<text class="t" x="390" y="3082">No client yet.</text>
-<text class="t" x="740" y="3082">#1376</text>
-<path class="l" d="M0 3107.5H800"/>
-<text class="t b" x="6" y="3127">Scores and achievements: Steam</text>
-<circle class="dev" cx="283" cy="3122" r="5"/>
-<text class="t" x="293" y="3127">0/2</text>
-<text class="s" x="278" y="3144">checkpoints</text>
-<text class="t" x="390" y="3127">No client yet.</text>
-<text class="t" x="740" y="3127">#1376</text>
+<text class="t" x="390" y="2497">No client yet.</text>
+<text class="t" x="740" y="2497">#1414</text>
+<path class="l" d="M0 2525.5H800"/>
+<text class="t b" x="6" y="2545">Stay signed in: renew a provider's</text>
+<text class="t b" x="6" y="2563">token</text>
+<circle class="dev" cx="283" cy="2540" r="5"/>
+<text class="t" x="293" y="2545">0/2</text>
+<text class="s" x="278" y="2562">checkpoints</text>
+<text class="t" x="390" y="2545">No client yet.</text>
+<text class="t" x="740" y="2545">#1414</text>
+<path class="l" d="M0 2573.5H800"/>
+<rect class="odd" y="2574" width="800" height="48"/>
+<text class="t b" x="6" y="2593">Sign out at the provider: revoke its</text>
+<text class="t b" x="6" y="2611">token</text>
+<circle class="dev" cx="283" cy="2588" r="5"/>
+<text class="t" x="293" y="2593">0/2</text>
+<text class="s" x="278" y="2610">checkpoints</text>
+<text class="t" x="390" y="2593">No client yet.</text>
+<text class="t" x="740" y="2593">#1414</text>
+<path class="l" d="M0 2621.5H800"/>
+<text class="t b" x="6" y="2641">Sign in with a passkey (WebAuthn)</text>
+<circle class="dev" cx="283" cy="2636" r="5"/>
+<text class="t" x="293" y="2641">0/2</text>
+<text class="s" x="278" y="2658">checkpoints</text>
+<text class="t" x="390" y="2641">No client yet.</text>
+<text class="t" x="740" y="2641">#1415</text>
+<path class="l" d="M0 2666.5H800"/>
+<rect class="odd" y="2667" width="800" height="48"/>
+<text class="t b" x="6" y="2686">Cloud save: Google Drive app folder</text>
+<text class="t b" x="6" y="2704">and Play Games</text>
+<circle class="dev" cx="283" cy="2681" r="5"/>
+<text class="t" x="293" y="2686">0/2</text>
+<text class="s" x="278" y="2703">checkpoints</text>
+<text class="t" x="390" y="2686">No client yet.</text>
+<text class="t" x="740" y="2686">#1435</text>
+<path class="l" d="M0 2714.5H800"/>
+<text class="t b" x="6" y="2734">Cloud save: iCloud and Game</text>
+<text class="t b" x="6" y="2752">Center</text>
+<circle class="dev" cx="283" cy="2729" r="5"/>
+<text class="t" x="293" y="2734">0/2</text>
+<text class="s" x="278" y="2751">checkpoints</text>
+<text class="t" x="390" y="2734">No client yet.</text>
+<text class="t" x="740" y="2734">#1436</text>
+<path class="l" d="M0 2762.5H800"/>
+<rect class="odd" y="2763" width="800" height="48"/>
+<text class="t b" x="6" y="2782">Cloud save: OneDrive app folder</text>
+<text class="t b" x="6" y="2800">and Xbox</text>
+<circle class="dev" cx="283" cy="2777" r="5"/>
+<text class="t" x="293" y="2782">0/2</text>
+<text class="s" x="278" y="2799">checkpoints</text>
+<text class="t" x="390" y="2782">No client yet.</text>
+<text class="t" x="740" y="2782">#1437</text>
+<path class="l" d="M0 2810.5H800"/>
+<text class="t b" x="6" y="2830">Cloud save: Steam Cloud</text>
+<circle class="dev" cx="283" cy="2825" r="5"/>
+<text class="t" x="293" y="2830">0/2</text>
+<text class="s" x="278" y="2847">checkpoints</text>
+<text class="t" x="390" y="2830">No client yet.</text>
+<text class="t" x="740" y="2830">#1438</text>
+<path class="l" d="M0 2855.5H800"/>
+<rect class="odd" y="2856" width="800" height="45"/>
+<text class="t b" x="6" y="2875">Cloud save on your own server</text>
+<circle class="dev" cx="283" cy="2870" r="5"/>
+<text class="t" x="293" y="2875">0/2</text>
+<text class="s" x="278" y="2892">checkpoints</text>
+<text class="t" x="390" y="2875">No client yet.</text>
+<text class="t" x="740" y="2875">#1434</text>
+<path class="l" d="M0 2900.5H800"/>
+<text class="t b" x="6" y="2920">Scores and achievements: Google</text>
+<text class="t b" x="6" y="2938">Play Games</text>
+<circle class="dev" cx="283" cy="2915" r="5"/>
+<text class="t" x="293" y="2920">0/2</text>
+<text class="s" x="278" y="2937">checkpoints</text>
+<text class="t" x="390" y="2920">No client yet.</text>
+<text class="t" x="740" y="2920">#1435</text>
+<path class="l" d="M0 2948.5H800"/>
+<rect class="odd" y="2949" width="800" height="48"/>
+<text class="t b" x="6" y="2968">Scores and achievements: Game</text>
+<text class="t b" x="6" y="2986">Center</text>
+<circle class="dev" cx="283" cy="2963" r="5"/>
+<text class="t" x="293" y="2968">0/2</text>
+<text class="s" x="278" y="2985">checkpoints</text>
+<text class="t" x="390" y="2968">No client yet.</text>
+<text class="t" x="740" y="2968">#1436</text>
+<path class="l" d="M0 2996.5H800"/>
+<text class="t b" x="6" y="3016">Scores and achievements: Xbox</text>
+<circle class="dev" cx="283" cy="3011" r="5"/>
+<text class="t" x="293" y="3016">0/2</text>
+<text class="s" x="278" y="3033">checkpoints</text>
+<text class="t" x="390" y="3016">No client yet.</text>
+<text class="t" x="740" y="3016">#1437</text>
+<path class="l" d="M0 3041.5H800"/>
+<rect class="odd" y="3042" width="800" height="45"/>
+<text class="t b" x="6" y="3061">Scores and achievements: Steam</text>
+<circle class="dev" cx="283" cy="3056" r="5"/>
+<text class="t" x="293" y="3061">0/2</text>
+<text class="s" x="278" y="3078">checkpoints</text>
+<text class="t" x="390" y="3061">No client yet.</text>
+<text class="t" x="740" y="3061">#1438</text>
+<path class="l" d="M0 3086.5H800"/>
+<text class="t b" x="6" y="3106">Cloudflare: a deploy file for</text>
+<text class="t b" x="6" y="3124">Containers</text>
+<circle class="dev" cx="283" cy="3101" r="5"/>
+<text class="t" x="293" y="3106">0/2</text>
+<text class="s" x="278" y="3123">checkpoints</text>
+<text class="t" x="390" y="3106">No Cloudflare deploy file yet; a</text>
+<text class="t" x="390" y="3124">container there is started by a</text>
+<text class="t" x="390" y="3142">Worker.</text>
+<text class="t" x="740" y="3106">#1420</text>
 <path class="l" d="M0 3152.5H800"/>
 <rect class="odd" y="3153" width="800" height="66"/>
-<text class="t b" x="6" y="3172">Cloudflare: a deploy file for</text>
-<text class="t b" x="6" y="3190">Containers</text>
+<text class="t b" x="6" y="3172">Cloudflare: serverless functions</text>
+<text class="t b" x="6" y="3190">(Workers)</text>
 <circle class="dev" cx="283" cy="3167" r="5"/>
 <text class="t" x="293" y="3172">0/2</text>
 <text class="s" x="278" y="3189">checkpoints</text>
-<text class="t" x="390" y="3172">No Cloudflare deploy file yet; a</text>
-<text class="t" x="390" y="3190">container there is started by a</text>
-<text class="t" x="390" y="3208">Worker.</text>
-<text class="t" x="740" y="3172">#70</text>
+<text class="t" x="390" y="3172">Only the AWS Lambda loop exists</text>
+<text class="t" x="390" y="3190">(cloud-serverless); a Worker is a</text>
+<text class="t" x="390" y="3208">Wasm module.</text>
+<text class="t" x="740" y="3172">#1419</text>
 <path class="l" d="M0 3218.5H800"/>
-<text class="t b" x="6" y="3238">Cloudflare: serverless functions</text>
-<text class="t b" x="6" y="3256">(Workers)</text>
+<text class="t b" x="6" y="3238">Google Cloud: Service Extensions</text>
+<text class="t b" x="6" y="3256">plugins beside the CDN</text>
 <circle class="dev" cx="283" cy="3233" r="5"/>
 <text class="t" x="293" y="3238">0/2</text>
 <text class="s" x="278" y="3255">checkpoints</text>
-<text class="t" x="390" y="3238">Only the AWS Lambda loop exists</text>
-<text class="t" x="390" y="3256">(cloud-serverless); a Worker is a</text>
-<text class="t" x="390" y="3274">Wasm module.</text>
+<text class="t" x="390" y="3238">Nothing builds a Proxy-Wasm plugin</text>
+<text class="t" x="390" y="3256">yet.</text>
 <text class="t" x="740" y="3238">#70</text>
-<path class="l" d="M0 3284.5H800"/>
-<rect class="odd" y="3285" width="800" height="48"/>
-<text class="t b" x="6" y="3304">Google Cloud: Service Extensions</text>
-<text class="t b" x="6" y="3322">plugins beside the CDN</text>
-<circle class="dev" cx="283" cy="3299" r="5"/>
-<text class="t" x="293" y="3304">0/2</text>
-<text class="s" x="278" y="3321">checkpoints</text>
-<text class="t" x="390" y="3304">Nothing builds a Proxy-Wasm plugin</text>
-<text class="t" x="390" y="3322">yet.</text>
-<text class="t" x="740" y="3304">#70</text>
-<path class="l" d="M0 3332.5H800"/>
-<text class="t b" x="6" y="3352">Cloudflare: Workers in front of the</text>
-<text class="t b" x="6" y="3370">CDN cache</text>
-<circle class="dev" cx="283" cy="3347" r="5"/>
-<text class="t" x="293" y="3352">0/2</text>
-<text class="s" x="278" y="3369">checkpoints</text>
-<text class="t" x="390" y="3352">Needs infra-functions-cloudflare</text>
-<text class="t" x="390" y="3370">first.</text>
-<text class="t" x="740" y="3352">#70</text>
-<path class="l" d="M0 3380.5H800"/>
-<rect class="odd" y="3381" width="800" height="45"/>
-<text class="t b" x="6" y="3400">Cloudflare: D1, SQLite as a service</text>
-<circle class="dev" cx="283" cy="3395" r="5"/>
-<text class="t" x="293" y="3400">0/2</text>
-<text class="s" x="278" y="3417">checkpoints</text>
-<text class="t" x="390" y="3400">No client yet.</text>
-<text class="t" x="740" y="3400">#70</text>
-<path class="l" d="M0 3425.5H800"/>
-<text class="t b" x="6" y="3445">Cloudflare: Durable Objects, state</text>
-<text class="t b" x="6" y="3463">kept beside the code</text>
-<circle class="dev" cx="283" cy="3440" r="5"/>
-<text class="t" x="293" y="3445">0/2</text>
-<text class="s" x="278" y="3462">checkpoints</text>
-<text class="t" x="390" y="3445">Needs infra-functions-cloudflare</text>
-<text class="t" x="390" y="3463">first.</text>
-<text class="t" x="740" y="3445">#70</text>
-<path class="l" d="M0 3473.5H800"/>
-<path class="l" d="M0.5 0V3474"/>
-<path class="l" d="M272 0V3474"/>
-<path class="l" d="M384 0V3474"/>
-<path class="l" d="M640 0V3474"/>
-<path class="l" d="M734 0V3474"/>
-<path class="l" d="M799.5 0V3474"/>
+<path class="l" d="M0 3266.5H800"/>
+<rect class="odd" y="3267" width="800" height="48"/>
+<text class="t b" x="6" y="3286">Cloudflare: Workers in front of the</text>
+<text class="t b" x="6" y="3304">CDN cache</text>
+<circle class="dev" cx="283" cy="3281" r="5"/>
+<text class="t" x="293" y="3286">0/2</text>
+<text class="s" x="278" y="3303">checkpoints</text>
+<text class="t" x="390" y="3286">Needs infra-functions-cloudflare</text>
+<text class="t" x="390" y="3304">first.</text>
+<text class="t" x="740" y="3286">#1419</text>
+<path class="l" d="M0 3314.5H800"/>
+<text class="t b" x="6" y="3334">Cloudflare: D1, SQLite as a service</text>
+<circle class="dev" cx="283" cy="3329" r="5"/>
+<text class="t" x="293" y="3334">0/2</text>
+<text class="s" x="278" y="3351">checkpoints</text>
+<text class="t" x="390" y="3334">No client yet.</text>
+<text class="t" x="740" y="3334">#1420</text>
+<path class="l" d="M0 3359.5H800"/>
+<rect class="odd" y="3360" width="800" height="48"/>
+<text class="t b" x="6" y="3379">Cloudflare: Durable Objects, state</text>
+<text class="t b" x="6" y="3397">kept beside the code</text>
+<circle class="dev" cx="283" cy="3374" r="5"/>
+<text class="t" x="293" y="3379">0/2</text>
+<text class="s" x="278" y="3396">checkpoints</text>
+<text class="t" x="390" y="3379">Needs infra-functions-cloudflare</text>
+<text class="t" x="390" y="3397">first.</text>
+<text class="t" x="740" y="3379">#1420</text>
+<path class="l" d="M0 3407.5H800"/>
+<path class="l" d="M0.5 0V3408"/>
+<path class="l" d="M272 0V3408"/>
+<path class="l" d="M384 0V3408"/>
+<path class="l" d="M640 0V3408"/>
+<path class="l" d="M734 0V3408"/>
+<path class="l" d="M799.5 0V3408"/>
 </svg>
