@@ -77,10 +77,10 @@
 <circle class="yes" cx="331" cy="254" r="5"/>
 <text class="t" x="341" y="259">5</text>
 <circle class="dev" cx="451" cy="254" r="5"/>
-<text class="t" x="461" y="259">6</text>
+<text class="t" x="461" y="259">7</text>
 <circle class="plan" cx="571" cy="254" r="5"/>
-<text class="t" x="581" y="259">54</text>
-<text class="t" x="686" y="259">65</text>
+<text class="t" x="581" y="259">60</text>
+<text class="t" x="686" y="259">72</text>
 <path class="l" d="M0 269.5H800"/>
 <text class="t b" x="6" y="289">GPUs, accelerators and Python</text>
 <circle class="yes" cx="331" cy="284" r="5"/>

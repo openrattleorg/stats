@@ -1,153 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="393" viewBox="0 0 800 393" role="img"><title>Infra: storage, databases, queues and AI</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="393"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="402" viewBox="0 0 800 402" role="img"><title>Infra: storage, databases, queues and AI</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.plan{fill:#8b5a35}.research{fill:#8250df}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.plan{fill:#b07d52}.research{fill:#ab7df8}.no{fill:#f85149}}</style><rect class="bg" width="800" height="402"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
-<text class="t b" font-size="13" x="156" y="19">Google Cloud</text>
-<text class="t b" font-size="13" x="264.3" y="19">AWS</text>
-<text class="t b" font-size="13" x="372.7" y="19">Azure</text>
-<text class="t b" font-size="13" x="481" y="19">Oracle Cloud</text>
-<text class="t b" font-size="13" x="589.3" y="19">Backblaze</text>
-<text class="t b" font-size="13" x="697.7" y="19">GitHub</text>
+<text class="t b" font-size="12" x="111" y="19">Google Cloud</text>
+<text class="t b" font-size="12" x="210" y="19">AWS</text>
+<text class="t b" font-size="12" x="309" y="19">Azure</text>
+<text class="t b" font-size="12" x="408" y="19">Oracle Cloud</text>
+<text class="t b" font-size="12" x="507" y="19">Cloudflare</text>
+<text class="t b" font-size="12" x="606" y="19">Backblaze</text>
+<text class="t b" font-size="12" x="705" y="19">GitHub</text>
 <path class="l" d="M0 29.5H800"/>
-<text class="t b" x="6" y="49">Object storage</text>
-<circle class="dev" cx="161" cy="44" r="5"/>
-<text class="t" x="171" y="49">In dev</text>
-<text class="s" x="156" y="66">Cloud Storage</text>
-<circle class="dev" cx="269.3" cy="44" r="5"/>
-<text class="t" x="279.3" y="49">In dev</text>
-<text class="s" x="264.3" y="66">S3</text>
-<circle class="plan" cx="377.7" cy="44" r="5"/>
-<text class="t" x="387.7" y="49">Roadmap</text>
-<text class="s" x="372.7" y="66">Blob Storage</text>
-<circle class="dev" cx="486" cy="44" r="5"/>
-<text class="t" x="496" y="49">In dev</text>
-<text class="s" x="481" y="66">Object Storage</text>
-<circle class="dev" cx="594.3" cy="44" r="5"/>
-<text class="t" x="604.3" y="49">In dev</text>
-<text class="s" x="589.3" y="66">B2</text>
-<circle class="na" cx="702.7" cy="44" r="4.3"/>
-<text class="t" x="712.7" y="49">n/a</text>
+<text class="t b" font-size="12" x="4" y="49">Object storage</text>
+<circle class="dev" cx="116" cy="44" r="5"/>
+<text class="t" font-size="12" x="124" y="49">In dev</text>
+<text class="s" style="font-size:11px" x="111" y="66">Cloud Storage</text>
+<circle class="dev" cx="215" cy="44" r="5"/>
+<text class="t" font-size="12" x="223" y="49">In dev</text>
+<text class="s" style="font-size:11px" x="210" y="66">S3</text>
+<circle class="plan" cx="314" cy="44" r="5"/>
+<text class="t" font-size="12" x="322" y="49">Roadmap</text>
+<text class="s" style="font-size:11px" x="309" y="66">Blob Storage</text>
+<circle class="dev" cx="413" cy="44" r="5"/>
+<text class="t" font-size="12" x="421" y="49">In dev</text>
+<text class="s" style="font-size:11px" x="408" y="66">Object Storage</text>
+<circle class="dev" cx="512" cy="44" r="5"/>
+<text class="t" font-size="12" x="520" y="49">In dev</text>
+<text class="s" style="font-size:11px" x="507" y="66">R2</text>
+<circle class="dev" cx="611" cy="44" r="5"/>
+<text class="t" font-size="12" x="619" y="49">In dev</text>
+<text class="s" style="font-size:11px" x="606" y="66">B2</text>
+<circle class="na" cx="710" cy="44" r="4.3"/>
+<text class="t" font-size="12" x="718" y="49">n/a</text>
 <path class="l" d="M0 74.5H800"/>
-<rect class="odd" y="75" width="800" height="45"/>
-<text class="t b" x="6" y="94">Managed Postgres</text>
-<circle class="dev" cx="161" cy="89" r="5"/>
-<text class="t" x="171" y="94">In dev</text>
-<text class="s" x="156" y="111">Cloud SQL</text>
-<circle class="dev" cx="269.3" cy="89" r="5"/>
-<text class="t" x="279.3" y="94">In dev</text>
-<text class="s" x="264.3" y="111">RDS, Aurora</text>
-<circle class="dev" cx="377.7" cy="89" r="5"/>
-<text class="t" x="387.7" y="94">In dev</text>
-<text class="s" x="372.7" y="111">Azure Database</text>
-<circle class="dev" cx="486" cy="89" r="5"/>
-<text class="t" x="496" y="94">In dev</text>
-<text class="s" x="481" y="111">OCI PostgreSQL</text>
-<circle class="na" cx="594.3" cy="89" r="4.3"/>
-<text class="t" x="604.3" y="94">n/a</text>
-<circle class="na" cx="702.7" cy="89" r="4.3"/>
-<text class="t" x="712.7" y="94">n/a</text>
-<path class="l" d="M0 119.5H800"/>
-<text class="t b" x="6" y="139">Message queues</text>
-<circle class="plan" cx="161" cy="134" r="5"/>
-<text class="t" x="171" y="139">Roadmap</text>
-<text class="s" x="156" y="156">Pub/Sub</text>
-<circle class="plan" cx="269.3" cy="134" r="5"/>
-<text class="t" x="279.3" y="139">Roadmap</text>
-<text class="s" x="264.3" y="156">SQS</text>
-<circle class="plan" cx="377.7" cy="134" r="5"/>
-<text class="t" x="387.7" y="139">Roadmap</text>
-<text class="s" x="372.7" y="156">Service Bus</text>
-<circle class="plan" cx="486" cy="134" r="5"/>
-<text class="t" x="496" y="139">Roadmap</text>
-<text class="s" x="481" y="156">OCI Queue</text>
-<circle class="na" cx="594.3" cy="134" r="4.3"/>
-<text class="t" x="604.3" y="139">n/a</text>
-<circle class="na" cx="702.7" cy="134" r="4.3"/>
-<text class="t" x="712.7" y="139">n/a</text>
-<path class="l" d="M0 164.5H800"/>
-<rect class="odd" y="165" width="800" height="60"/>
-<text class="t b" x="6" y="184">Secrets</text>
-<circle class="plan" cx="161" cy="179" r="5"/>
-<text class="t" x="171" y="184">Roadmap</text>
-<text class="s" x="156" y="201">Secret Manager</text>
-<circle class="plan" cx="269.3" cy="179" r="5"/>
-<text class="t" x="279.3" y="184">Roadmap</text>
-<text class="s" x="264.3" y="201">Secrets</text>
-<text class="s" x="264.3" y="216">Manager</text>
-<circle class="plan" cx="377.7" cy="179" r="5"/>
-<text class="t" x="387.7" y="184">Roadmap</text>
-<text class="s" x="372.7" y="201">Key Vault</text>
-<circle class="plan" cx="486" cy="179" r="5"/>
-<text class="t" x="496" y="184">Roadmap</text>
-<text class="s" x="481" y="201">OCI Vault</text>
-<circle class="na" cx="594.3" cy="179" r="4.3"/>
-<text class="t" x="604.3" y="184">n/a</text>
-<circle class="plan" cx="702.7" cy="179" r="5"/>
-<text class="t" x="712.7" y="184">Roadmap</text>
-<text class="s" x="697.7" y="201">Actions secrets</text>
-<path class="l" d="M0 224.5H800"/>
-<text class="t b" x="6" y="244">Document</text>
-<text class="t b" x="6" y="262">database</text>
-<circle class="plan" cx="161" cy="239" r="5"/>
-<text class="t" x="171" y="244">Roadmap</text>
-<text class="s" x="156" y="261">Firestore</text>
-<circle class="plan" cx="269.3" cy="239" r="5"/>
-<text class="t" x="279.3" y="244">Roadmap</text>
-<text class="s" x="264.3" y="261">DynamoDB</text>
-<circle class="plan" cx="377.7" cy="239" r="5"/>
-<text class="t" x="387.7" y="244">Roadmap</text>
-<text class="s" x="372.7" y="261">Cosmos DB</text>
-<circle class="plan" cx="486" cy="239" r="5"/>
-<text class="t" x="496" y="244">Roadmap</text>
-<text class="s" x="481" y="261">OCI NoSQL</text>
-<circle class="na" cx="594.3" cy="239" r="4.3"/>
-<text class="t" x="604.3" y="244">n/a</text>
-<circle class="na" cx="702.7" cy="239" r="4.3"/>
-<text class="t" x="712.7" y="244">n/a</text>
-<path class="l" d="M0 272.5H800"/>
-<rect class="odd" y="273" width="800" height="60"/>
-<text class="t b" x="6" y="292">Data warehouse</text>
-<circle class="plan" cx="161" cy="287" r="5"/>
-<text class="t" x="171" y="292">Roadmap</text>
-<text class="s" x="156" y="309">BigQuery</text>
-<circle class="plan" cx="269.3" cy="287" r="5"/>
-<text class="t" x="279.3" y="292">Roadmap</text>
-<text class="s" x="264.3" y="309">Redshift</text>
-<circle class="plan" cx="377.7" cy="287" r="5"/>
-<text class="t" x="387.7" y="292">Roadmap</text>
-<text class="s" x="372.7" y="309">Synapse</text>
-<circle class="plan" cx="486" cy="287" r="5"/>
-<text class="t" x="496" y="292">Roadmap</text>
-<text class="s" x="481" y="309">Autonomous</text>
-<text class="s" x="481" y="324">Data Warehouse</text>
-<circle class="na" cx="594.3" cy="287" r="4.3"/>
-<text class="t" x="604.3" y="292">n/a</text>
-<circle class="na" cx="702.7" cy="287" r="4.3"/>
-<text class="t" x="712.7" y="292">n/a</text>
-<path class="l" d="M0 332.5H800"/>
-<text class="t b" x="6" y="352">Hosted AI models</text>
-<circle class="plan" cx="161" cy="347" r="5"/>
-<text class="t" x="171" y="352">Roadmap</text>
-<text class="s" x="156" y="369">Vertex AI</text>
-<circle class="plan" cx="269.3" cy="347" r="5"/>
-<text class="t" x="279.3" y="352">Roadmap</text>
-<text class="s" x="264.3" y="369">Bedrock</text>
-<circle class="plan" cx="377.7" cy="347" r="5"/>
-<text class="t" x="387.7" y="352">Roadmap</text>
-<text class="s" x="372.7" y="369">Azure OpenAI</text>
-<circle class="plan" cx="486" cy="347" r="5"/>
-<text class="t" x="496" y="352">Roadmap</text>
-<text class="s" x="481" y="369">OCI Generative</text>
-<text class="s" x="481" y="384">AI</text>
-<circle class="na" cx="594.3" cy="347" r="4.3"/>
-<text class="t" x="604.3" y="352">n/a</text>
-<circle class="na" cx="702.7" cy="347" r="4.3"/>
-<text class="t" x="712.7" y="352">n/a</text>
-<path class="l" d="M0 392.5H800"/>
-<path class="l" d="M0.5 0V393"/>
-<path class="l" d="M150 0V393"/>
-<path class="l" d="M258.333 0V393"/>
-<path class="l" d="M366.667 0V393"/>
-<path class="l" d="M475 0V393"/>
-<path class="l" d="M583.333 0V393"/>
-<path class="l" d="M691.667 0V393"/>
-<path class="l" d="M799.5 0V393"/>
+<rect class="odd" y="75" width="800" height="48"/>
+<text class="t b" font-size="12" x="4" y="94">Managed</text>
+<text class="t b" font-size="12" x="4" y="112">Postgres</text>
+<circle class="dev" cx="116" cy="89" r="5"/>
+<text class="t" font-size="12" x="124" y="94">In dev</text>
+<text class="s" style="font-size:11px" x="111" y="111">Cloud SQL</text>
+<circle class="dev" cx="215" cy="89" r="5"/>
+<text class="t" font-size="12" x="223" y="94">In dev</text>
+<text class="s" style="font-size:11px" x="210" y="111">RDS, Aurora</text>
+<circle class="dev" cx="314" cy="89" r="5"/>
+<text class="t" font-size="12" x="322" y="94">In dev</text>
+<text class="s" style="font-size:11px" x="309" y="111">Azure Database</text>
+<circle class="dev" cx="413" cy="89" r="5"/>
+<text class="t" font-size="12" x="421" y="94">In dev</text>
+<text class="s" style="font-size:11px" x="408" y="111">OCI PostgreSQL</text>
+<circle class="na" cx="512" cy="89" r="4.3"/>
+<text class="t" font-size="12" x="520" y="94">n/a</text>
+<circle class="na" cx="611" cy="89" r="4.3"/>
+<text class="t" font-size="12" x="619" y="94">n/a</text>
+<circle class="na" cx="710" cy="89" r="4.3"/>
+<text class="t" font-size="12" x="718" y="94">n/a</text>
+<path class="l" d="M0 122.5H800"/>
+<text class="t b" font-size="12" x="4" y="142">Message</text>
+<text class="t b" font-size="12" x="4" y="160">queues</text>
+<circle class="plan" cx="116" cy="137" r="5"/>
+<text class="t" font-size="12" x="124" y="142">Roadmap</text>
+<text class="s" style="font-size:11px" x="111" y="159">Pub/Sub</text>
+<circle class="plan" cx="215" cy="137" r="5"/>
+<text class="t" font-size="12" x="223" y="142">Roadmap</text>
+<text class="s" style="font-size:11px" x="210" y="159">SQS</text>
+<circle class="plan" cx="314" cy="137" r="5"/>
+<text class="t" font-size="12" x="322" y="142">Roadmap</text>
+<text class="s" style="font-size:11px" x="309" y="159">Service Bus</text>
+<circle class="plan" cx="413" cy="137" r="5"/>
+<text class="t" font-size="12" x="421" y="142">Roadmap</text>
+<text class="s" style="font-size:11px" x="408" y="159">OCI Queue</text>
+<circle class="plan" cx="512" cy="137" r="5"/>
+<text class="t" font-size="12" x="520" y="142">Roadmap</text>
+<text class="s" style="font-size:11px" x="507" y="159">Queues</text>
+<circle class="na" cx="611" cy="137" r="4.3"/>
+<text class="t" font-size="12" x="619" y="142">n/a</text>
+<circle class="na" cx="710" cy="137" r="4.3"/>
+<text class="t" font-size="12" x="718" y="142">n/a</text>
+<path class="l" d="M0 170.5H800"/>
+<rect class="odd" y="171" width="800" height="45"/>
+<text class="t b" font-size="12" x="4" y="190">Secrets</text>
+<circle class="plan" cx="116" cy="185" r="5"/>
+<text class="t" font-size="12" x="124" y="190">Roadmap</text>
+<text class="s" style="font-size:11px" x="111" y="207">Secret Manager</text>
+<circle class="plan" cx="215" cy="185" r="5"/>
+<text class="t" font-size="12" x="223" y="190">Roadmap</text>
+<text class="s" style="font-size:11px" x="210" y="207">Secrets Manager</text>
+<circle class="plan" cx="314" cy="185" r="5"/>
+<text class="t" font-size="12" x="322" y="190">Roadmap</text>
+<text class="s" style="font-size:11px" x="309" y="207">Key Vault</text>
+<circle class="plan" cx="413" cy="185" r="5"/>
+<text class="t" font-size="12" x="421" y="190">Roadmap</text>
+<text class="s" style="font-size:11px" x="408" y="207">OCI Vault</text>
+<circle class="plan" cx="512" cy="185" r="5"/>
+<text class="t" font-size="12" x="520" y="190">Roadmap</text>
+<text class="s" style="font-size:11px" x="507" y="207">Secrets Store</text>
+<circle class="na" cx="611" cy="185" r="4.3"/>
+<text class="t" font-size="12" x="619" y="190">n/a</text>
+<circle class="plan" cx="710" cy="185" r="5"/>
+<text class="t" font-size="12" x="718" y="190">Roadmap</text>
+<text class="s" style="font-size:11px" x="705" y="207">Actions secrets</text>
+<path class="l" d="M0 215.5H800"/>
+<text class="t b" font-size="12" x="4" y="235">Document and</text>
+<text class="t b" font-size="12" x="4" y="253">key-value</text>
+<text class="t b" font-size="12" x="4" y="271">database</text>
+<circle class="plan" cx="116" cy="230" r="5"/>
+<text class="t" font-size="12" x="124" y="235">Roadmap</text>
+<text class="s" style="font-size:11px" x="111" y="252">Firestore</text>
+<circle class="plan" cx="215" cy="230" r="5"/>
+<text class="t" font-size="12" x="223" y="235">Roadmap</text>
+<text class="s" style="font-size:11px" x="210" y="252">DynamoDB</text>
+<circle class="plan" cx="314" cy="230" r="5"/>
+<text class="t" font-size="12" x="322" y="235">Roadmap</text>
+<text class="s" style="font-size:11px" x="309" y="252">Cosmos DB</text>
+<circle class="plan" cx="413" cy="230" r="5"/>
+<text class="t" font-size="12" x="421" y="235">Roadmap</text>
+<text class="s" style="font-size:11px" x="408" y="252">OCI NoSQL</text>
+<circle class="plan" cx="512" cy="230" r="5"/>
+<text class="t" font-size="12" x="520" y="235">Roadmap</text>
+<text class="s" style="font-size:11px" x="507" y="252">Workers KV</text>
+<circle class="na" cx="611" cy="230" r="4.3"/>
+<text class="t" font-size="12" x="619" y="235">n/a</text>
+<circle class="na" cx="710" cy="230" r="4.3"/>
+<text class="t" font-size="12" x="718" y="235">n/a</text>
+<path class="l" d="M0 281.5H800"/>
+<rect class="odd" y="282" width="800" height="60"/>
+<text class="t b" font-size="12" x="4" y="301">Data</text>
+<text class="t b" font-size="12" x="4" y="319">warehouse</text>
+<circle class="plan" cx="116" cy="296" r="5"/>
+<text class="t" font-size="12" x="124" y="301">Roadmap</text>
+<text class="s" style="font-size:11px" x="111" y="318">BigQuery</text>
+<circle class="plan" cx="215" cy="296" r="5"/>
+<text class="t" font-size="12" x="223" y="301">Roadmap</text>
+<text class="s" style="font-size:11px" x="210" y="318">Redshift</text>
+<circle class="plan" cx="314" cy="296" r="5"/>
+<text class="t" font-size="12" x="322" y="301">Roadmap</text>
+<text class="s" style="font-size:11px" x="309" y="318">Synapse</text>
+<circle class="plan" cx="413" cy="296" r="5"/>
+<text class="t" font-size="12" x="421" y="301">Roadmap</text>
+<text class="s" style="font-size:11px" x="408" y="318">Autonomous</text>
+<text class="s" style="font-size:11px" x="408" y="333">Data Warehouse</text>
+<circle class="plan" cx="512" cy="296" r="5"/>
+<text class="t" font-size="12" x="520" y="301">Roadmap</text>
+<text class="s" style="font-size:11px" x="507" y="318">Basin SQL</text>
+<circle class="na" cx="611" cy="296" r="4.3"/>
+<text class="t" font-size="12" x="619" y="301">n/a</text>
+<circle class="na" cx="710" cy="296" r="4.3"/>
+<text class="t" font-size="12" x="718" y="301">n/a</text>
+<path class="l" d="M0 341.5H800"/>
+<text class="t b" font-size="12" x="4" y="361">Hosted AI</text>
+<text class="t b" font-size="12" x="4" y="379">models</text>
+<circle class="plan" cx="116" cy="356" r="5"/>
+<text class="t" font-size="12" x="124" y="361">Roadmap</text>
+<text class="s" style="font-size:11px" x="111" y="378">Vertex AI</text>
+<circle class="plan" cx="215" cy="356" r="5"/>
+<text class="t" font-size="12" x="223" y="361">Roadmap</text>
+<text class="s" style="font-size:11px" x="210" y="378">Bedrock</text>
+<circle class="plan" cx="314" cy="356" r="5"/>
+<text class="t" font-size="12" x="322" y="361">Roadmap</text>
+<text class="s" style="font-size:11px" x="309" y="378">Azure OpenAI</text>
+<circle class="plan" cx="413" cy="356" r="5"/>
+<text class="t" font-size="12" x="421" y="361">Roadmap</text>
+<text class="s" style="font-size:11px" x="408" y="378">OCI Generative</text>
+<text class="s" style="font-size:11px" x="408" y="393">AI</text>
+<circle class="plan" cx="512" cy="356" r="5"/>
+<text class="t" font-size="12" x="520" y="361">Roadmap</text>
+<text class="s" style="font-size:11px" x="507" y="378">Workers AI</text>
+<circle class="na" cx="611" cy="356" r="4.3"/>
+<text class="t" font-size="12" x="619" y="361">n/a</text>
+<circle class="na" cx="710" cy="356" r="4.3"/>
+<text class="t" font-size="12" x="718" y="361">n/a</text>
+<path class="l" d="M0 401.5H800"/>
+<path class="l" d="M0.5 0V402"/>
+<path class="l" d="M107 0V402"/>
+<path class="l" d="M206 0V402"/>
+<path class="l" d="M305 0V402"/>
+<path class="l" d="M404 0V402"/>
+<path class="l" d="M503 0V402"/>
+<path class="l" d="M602 0V402"/>
+<path class="l" d="M701 0V402"/>
+<path class="l" d="M799.5 0V402"/>
 </svg>
