@@ -1,6 +1,6 @@
 # Open Rattle in numbers
 
-Counted 22 December 2026, 18:19 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 22 December 2026, 18:24 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
@@ -16,7 +16,7 @@ Counted 22 December 2026, 18:19 UTC. A job counts again about every six minutes 
 | 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 2986&nbsp;commits · 48&nbsp;people · 77&nbsp;stars |
 | 2. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 182&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 3. [springmin/rattle](https://github.com/springmin/rattle) | 176&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 4. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 125&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
+| 4. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 127&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 5. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 7&nbsp;stars |
 | 6. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 88&nbsp;commits · 1&nbsp;person · 2&nbsp;stars |
 | 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
