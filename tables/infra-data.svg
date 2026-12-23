@@ -174,25 +174,25 @@
 <path class="l" d="M0 410.5H800"/>
 <text class="t b" font-size="12" x="4" y="430">Hosted AI</text>
 <text class="t b" font-size="12" x="4" y="448">models</text>
-<circle class="dev" cx="116" cy="425" r="5"/>
-<text class="t" font-size="12" x="124" y="430">0/2</text>
+<circle class="yes" cx="116" cy="425" r="5"/>
+<text class="t" font-size="12" x="124" y="430">2/2</text>
 <text class="s" style="font-size:11px" x="111" y="447">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="462">Vertex AI</text>
-<circle class="dev" cx="215" cy="425" r="5"/>
-<text class="t" font-size="12" x="223" y="430">0/2</text>
+<circle class="yes" cx="215" cy="425" r="5"/>
+<text class="t" font-size="12" x="223" y="430">2/2</text>
 <text class="s" style="font-size:11px" x="210" y="447">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="462">Bedrock</text>
-<circle class="dev" cx="314" cy="425" r="5"/>
-<text class="t" font-size="12" x="322" y="430">0/2</text>
+<circle class="yes" cx="314" cy="425" r="5"/>
+<text class="t" font-size="12" x="322" y="430">2/2</text>
 <text class="s" style="font-size:11px" x="309" y="447">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="462">Azure OpenAI</text>
-<circle class="dev" cx="413" cy="425" r="5"/>
-<text class="t" font-size="12" x="421" y="430">0/2</text>
+<circle class="yes" cx="413" cy="425" r="5"/>
+<text class="t" font-size="12" x="421" y="430">2/2</text>
 <text class="s" style="font-size:11px" x="408" y="447">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="462">OCI Generative</text>
 <text class="s" style="font-size:11px" x="408" y="477">AI</text>
-<circle class="dev" cx="512" cy="425" r="5"/>
-<text class="t" font-size="12" x="520" y="430">0/2</text>
+<circle class="yes" cx="512" cy="425" r="5"/>
+<text class="t" font-size="12" x="520" y="430">2/2</text>
 <text class="s" style="font-size:11px" x="507" y="447">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="462">Workers AI</text>
 <circle class="na" cx="611" cy="425" r="4.3"/>

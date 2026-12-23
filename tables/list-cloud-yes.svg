@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="624" viewBox="0 0 800 624" role="img"><title>Cloud and infrastructure: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="624"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="672" viewBox="0 0 800 672" role="img"><title>Cloud and infrastructure: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="672"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -70,62 +70,72 @@
 <text class="t" x="646" y="337">2026-12-23</text>
 <path class="l" d="M0 365.5H800"/>
 <rect class="odd" y="366" width="800" height="48"/>
-<text class="t b" x="6" y="385">Sign in with any OpenID Connect</text>
-<text class="t b" x="6" y="403">provider</text>
+<text class="t b" x="6" y="385">AI models hosted by a cloud, called</text>
+<text class="t b" x="6" y="403">from a server</text>
 <circle class="yes" cx="283" cy="380" r="5"/>
 <text class="t" x="293" y="385">2/2</text>
 <text class="s" x="278" y="402">checkpoints</text>
-<text class="t" x="390" y="385">a_person_signs_in</text>
+<text class="t" x="390" y="385">a_recorded_answer_is_read_</text>
+<text class="t" x="390" y="403">whole_and_streamed</text>
 <text class="t" x="646" y="385">2026-12-23</text>
-<text class="t" x="740" y="385">#1408</text>
+<text class="t" x="740" y="385">#1431</text>
 <path class="l" d="M0 413.5H800"/>
-<text class="t b" x="6" y="433">Check a provider's ID token (RS256</text>
-<text class="t b" x="6" y="451">and ES256 signatures)</text>
+<text class="t b" x="6" y="433">Sign in with any OpenID Connect</text>
+<text class="t b" x="6" y="451">provider</text>
 <circle class="yes" cx="283" cy="428" r="5"/>
 <text class="t" x="293" y="433">2/2</text>
 <text class="s" x="278" y="450">checkpoints</text>
-<text class="t" x="390" y="433">the_examples_of_openid_connect_</text>
-<text class="t" x="390" y="451">core_verify</text>
-<text class="t" x="646" y="433">2026-12-22</text>
-<text class="t" x="740" y="433">#1375</text>
+<text class="t" x="390" y="433">a_person_signs_in</text>
+<text class="t" x="646" y="433">2026-12-23</text>
+<text class="t" x="740" y="433">#1408</text>
 <path class="l" d="M0 461.5H800"/>
-<rect class="odd" y="462" width="800" height="66"/>
-<text class="t b" x="6" y="481">Read the signed-in person's name</text>
-<text class="t b" x="6" y="499">and email from the provider</text>
+<rect class="odd" y="462" width="800" height="48"/>
+<text class="t b" x="6" y="481">Check a provider's ID token (RS256</text>
+<text class="t b" x="6" y="499">and ES256 signatures)</text>
 <circle class="yes" cx="283" cy="476" r="5"/>
 <text class="t" x="293" y="481">2/2</text>
 <text class="s" x="278" y="498">checkpoints</text>
-<text class="t" x="390" y="481">the_name_and_the_address_come_</text>
-<text class="t" x="390" y="499">from_the_provider_and_may_be_</text>
-<text class="t" x="390" y="517">missing</text>
-<text class="t" x="646" y="481">2026-12-23</text>
-<text class="t" x="740" y="481">#1414</text>
-<path class="l" d="M0 527.5H800"/>
-<text class="t b" x="6" y="547">Stay signed in: renew a provider's</text>
-<text class="t b" x="6" y="565">token</text>
-<circle class="yes" cx="283" cy="542" r="5"/>
-<text class="t" x="293" y="547">2/2</text>
-<text class="s" x="278" y="564">checkpoints</text>
-<text class="t" x="390" y="547">a_renewal_leaves_the_refresh_</text>
-<text class="t" x="390" y="565">token_to_use_next</text>
-<text class="t" x="646" y="547">2026-12-23</text>
-<text class="t" x="740" y="547">#1414</text>
+<text class="t" x="390" y="481">the_examples_of_openid_connect_</text>
+<text class="t" x="390" y="499">core_verify</text>
+<text class="t" x="646" y="481">2026-12-22</text>
+<text class="t" x="740" y="481">#1375</text>
+<path class="l" d="M0 509.5H800"/>
+<text class="t b" x="6" y="529">Read the signed-in person's name</text>
+<text class="t b" x="6" y="547">and email from the provider</text>
+<circle class="yes" cx="283" cy="524" r="5"/>
+<text class="t" x="293" y="529">2/2</text>
+<text class="s" x="278" y="546">checkpoints</text>
+<text class="t" x="390" y="529">the_name_and_the_address_come_</text>
+<text class="t" x="390" y="547">from_the_provider_and_may_be_</text>
+<text class="t" x="390" y="565">missing</text>
+<text class="t" x="646" y="529">2026-12-23</text>
+<text class="t" x="740" y="529">#1414</text>
 <path class="l" d="M0 575.5H800"/>
 <rect class="odd" y="576" width="800" height="48"/>
-<text class="t b" x="6" y="595">Sign out at the provider: revoke its</text>
+<text class="t b" x="6" y="595">Stay signed in: renew a provider's</text>
 <text class="t b" x="6" y="613">token</text>
 <circle class="yes" cx="283" cy="590" r="5"/>
 <text class="t" x="293" y="595">2/2</text>
 <text class="s" x="278" y="612">checkpoints</text>
-<text class="t" x="390" y="595">a_token_that_was_given_back_is_</text>
-<text class="t" x="390" y="613">dead</text>
+<text class="t" x="390" y="595">a_renewal_leaves_the_refresh_</text>
+<text class="t" x="390" y="613">token_to_use_next</text>
 <text class="t" x="646" y="595">2026-12-23</text>
 <text class="t" x="740" y="595">#1414</text>
 <path class="l" d="M0 623.5H800"/>
-<path class="l" d="M0.5 0V624"/>
-<path class="l" d="M272 0V624"/>
-<path class="l" d="M384 0V624"/>
-<path class="l" d="M640 0V624"/>
-<path class="l" d="M734 0V624"/>
-<path class="l" d="M799.5 0V624"/>
+<text class="t b" x="6" y="643">Sign out at the provider: revoke its</text>
+<text class="t b" x="6" y="661">token</text>
+<circle class="yes" cx="283" cy="638" r="5"/>
+<text class="t" x="293" y="643">2/2</text>
+<text class="s" x="278" y="660">checkpoints</text>
+<text class="t" x="390" y="643">a_token_that_was_given_back_is_</text>
+<text class="t" x="390" y="661">dead</text>
+<text class="t" x="646" y="643">2026-12-23</text>
+<text class="t" x="740" y="643">#1414</text>
+<path class="l" d="M0 671.5H800"/>
+<path class="l" d="M0.5 0V672"/>
+<path class="l" d="M272 0V672"/>
+<path class="l" d="M384 0V672"/>
+<path class="l" d="M640 0V672"/>
+<path class="l" d="M734 0V672"/>
+<path class="l" d="M799.5 0V672"/>
 </svg>
