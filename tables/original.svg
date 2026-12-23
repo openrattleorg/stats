@@ -46,7 +46,7 @@
 <text class="t b" x="6" y="319">Web server and databases</text>
 <text class="t" x="326" y="319">1/32</text>
 <text class="s" x="326" y="336">features</text>
-<text class="t" x="566" y="319">28/32</text>
+<text class="t" x="566" y="319">29/32</text>
 <text class="s" x="566" y="336">features</text>
 <path class="l" d="M0 344.5H800"/>
 <rect class="odd" y="345" width="800" height="45"/>
@@ -72,7 +72,7 @@
 <text class="t b" x="6" y="499">Everything</text>
 <text class="t" x="326" y="499">121/539</text>
 <text class="s" x="326" y="516">features</text>
-<text class="t" x="566" y="499">323/539</text>
+<text class="t" x="566" y="499">324/539</text>
 <text class="s" x="566" y="516">features</text>
 <path class="l" d="M0 524.5H800"/>
 <rect class="odd" y="525" width="800" height="30"/>

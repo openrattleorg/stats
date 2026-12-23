@@ -7,9 +7,9 @@
 <path class="l" d="M0 29.5H800"/>
 <text class="t b" x="6" y="49">Everything</text>
 <circle class="dev" cx="331" cy="44" r="5"/>
-<text class="t" x="341" y="49">320/515</text>
+<text class="t" x="341" y="49">321/515</text>
 <text class="s" x="326" y="66">features</text>
-<text class="t" x="486" y="49">195</text>
+<text class="t" x="486" y="49">194</text>
 <text class="t" x="646" y="49">515</text>
 <path class="l" d="M0 74.5H800"/>
 <rect class="odd" y="75" width="800" height="45"/>
@@ -60,9 +60,9 @@
 <rect class="odd" y="345" width="800" height="45"/>
 <text class="t b" x="6" y="364">Backend and servers</text>
 <circle class="dev" cx="331" cy="359" r="5"/>
-<text class="t" x="341" y="364">28/32</text>
+<text class="t" x="341" y="364">29/32</text>
 <text class="s" x="326" y="381">features</text>
-<text class="t" x="486" y="364">4</text>
+<text class="t" x="486" y="364">3</text>
 <text class="t" x="646" y="364">32</text>
 <path class="l" d="M0 389.5H800"/>
 <text class="t b" x="6" y="409">Cloud and infrastructure</text>

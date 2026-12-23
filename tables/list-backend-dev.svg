@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="237" viewBox="0 0 800 237" role="img"><title>Backend and servers: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="237"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="171" viewBox="0 0 800 171" role="img"><title>Backend and servers: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="171"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -22,28 +22,18 @@
 <text class="t" x="390" y="97">Left: runs against more clients</text>
 <text class="t" x="740" y="97">#272</text>
 <path class="l" d="M0 122.5H800"/>
-<text class="t b" x="6" y="142">HTTP/3 over QUIC</text>
+<text class="t b" x="6" y="142">Graceful shutdown on SIGTERM:</text>
+<text class="t b" x="6" y="160">finish open requests, then stop</text>
 <circle class="dev" cx="283" cy="137" r="5"/>
-<text class="t" x="293" y="142">6/9</text>
+<text class="t" x="293" y="142">1/2</text>
 <text class="s" x="278" y="159">checkpoints</text>
-<text class="t" x="390" y="142">Left: the TLS handshake; the</text>
-<text class="t" x="390" y="160">connection that joins the parts; the</text>
-<text class="t" x="390" y="178">UDP socket of the server</text>
-<text class="t" x="740" y="142">#273</text>
-<path class="l" d="M0 188.5H800"/>
-<rect class="odd" y="189" width="800" height="48"/>
-<text class="t b" x="6" y="208">Graceful shutdown on SIGTERM:</text>
-<text class="t b" x="6" y="226">finish open requests, then stop</text>
-<circle class="dev" cx="283" cy="203" r="5"/>
-<text class="t" x="293" y="208">1/2</text>
-<text class="s" x="278" y="225">checkpoints</text>
-<text class="t" x="390" y="208">Left: SIGTERM starts it</text>
-<text class="t" x="740" y="208">#279</text>
-<path class="l" d="M0 236.5H800"/>
-<path class="l" d="M0.5 0V237"/>
-<path class="l" d="M272 0V237"/>
-<path class="l" d="M384 0V237"/>
-<path class="l" d="M640 0V237"/>
-<path class="l" d="M734 0V237"/>
-<path class="l" d="M799.5 0V237"/>
+<text class="t" x="390" y="142">Left: SIGTERM starts it</text>
+<text class="t" x="740" y="142">#279</text>
+<path class="l" d="M0 170.5H800"/>
+<path class="l" d="M0.5 0V171"/>
+<path class="l" d="M272 0V171"/>
+<path class="l" d="M384 0V171"/>
+<path class="l" d="M640 0V171"/>
+<path class="l" d="M734 0V171"/>
+<path class="l" d="M799.5 0V171"/>
 </svg>
