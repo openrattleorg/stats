@@ -12,10 +12,10 @@
 <path class="l" d="M0 47.5H800"/>
 <text class="t b" x="6" y="67">Everything</text>
 <circle class="dev" cx="181" cy="62" r="5"/>
-<text class="t" x="191" y="67">149/165</text>
+<text class="t" x="191" y="67">150/165</text>
 <text class="s" x="176" y="84">features</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">108/157</text>
+<text class="t" x="281" y="67">109/157</text>
 <text class="s" x="266" y="84">features</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
 <text class="t" x="371" y="67">5/154</text>
@@ -366,11 +366,11 @@
 <path class="l" d="M0 743.5H800"/>
 <rect class="odd" y="744" width="800" height="45"/>
 <text class="t b" x="6" y="763">Server functions</text>
-<circle class="dev" cx="181" cy="758" r="5"/>
-<text class="t" x="191" y="763">9/10</text>
+<circle class="yes" cx="181" cy="758" r="5"/>
+<text class="t" x="191" y="763">10/10</text>
 <text class="s" x="176" y="780">features</text>
 <circle class="dev" cx="271" cy="758" r="5"/>
-<text class="t" x="281" y="763">0/10</text>
+<text class="t" x="281" y="763">1/10</text>
 <text class="s" x="266" y="780">features</text>
 <circle class="dev" cx="361" cy="758" r="5"/>
 <text class="t" x="371" y="763">0/10</text>
