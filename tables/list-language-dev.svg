@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="654" viewBox="0 0 800 654" role="img"><title>Language: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="654"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1014" viewBox="0 0 800 1014" role="img"><title>Language: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1014"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -15,102 +15,122 @@
 <text class="t" x="390" y="67">editions</text>
 <text class="t" x="740" y="49">#1500</text>
 <path class="l" d="M0 77.5H800"/>
-<rect class="odd" y="78" width="800" height="66"/>
+<rect class="odd" y="78" width="800" height="138"/>
 <text class="t b" x="6" y="97">async closures that lend their</text>
 <text class="t b" x="6" y="115">captures, and AsyncFn</text>
 <circle class="dev" cx="283" cy="92" r="5"/>
 <text class="t" x="293" y="97">0/2</text>
 <text class="s" x="278" y="114">checkpoints</text>
-<text class="t" x="390" y="97">REFERENCE.md: an async closure</text>
-<text class="t" x="390" y="115">can't lend its captures yet, and</text>
-<text class="t" x="390" y="133">there is no AsyncFn.</text>
+<text class="t" x="390" y="97">AsyncFn, AsyncFnMut and</text>
+<text class="t" x="390" y="115">AsyncFnOnce bounds work</text>
+<text class="t" x="390" y="133">(rattle/tests/dialect/async_bounds).</text>
+<text class="t" x="390" y="151">REFERENCE.md: an async closure</text>
+<text class="t" x="390" y="169">can't lend its captures to its future</text>
+<text class="t" x="390" y="187">yet, so one that changes a capture</text>
+<text class="t" x="390" y="205">is only AsyncFnOnce.</text>
 <text class="t" x="740" y="97">#225</text>
-<path class="l" d="M0 143.5H800"/>
-<text class="t b" x="6" y="163">Procedural macros (derive,</text>
-<text class="t b" x="6" y="181">attribute and function-like)</text>
-<circle class="dev" cx="283" cy="158" r="5"/>
-<text class="t" x="293" y="163">0/2</text>
-<text class="s" x="278" y="180">checkpoints</text>
-<text class="t" x="390" y="163">REFERENCE.md lists procedural</text>
-<text class="t" x="390" y="181">macros as missing. Needs a design</text>
-<text class="t" x="390" y="199">(an RFC) first.</text>
-<text class="t" x="740" y="163">#226</text>
-<path class="l" d="M0 209.5H800"/>
-<rect class="odd" y="210" width="800" height="66"/>
-<text class="t b" x="6" y="229">union types</text>
-<circle class="dev" cx="283" cy="224" r="5"/>
-<text class="t" x="293" y="229">0/2</text>
-<text class="s" x="278" y="246">checkpoints</text>
-<text class="t" x="390" y="229">REFERENCE.md lists union as</text>
-<text class="t" x="390" y="247">missing. Needed for some C</text>
-<text class="t" x="390" y="265">interop.</text>
-<text class="t" x="740" y="229">#228</text>
-<path class="l" d="M0 275.5H800"/>
-<text class="t b" x="6" y="295">repr(C) and repr(packed) layouts</text>
-<circle class="dev" cx="283" cy="290" r="5"/>
-<text class="t" x="293" y="295">0/2</text>
-<text class="s" x="278" y="312">checkpoints</text>
-<text class="t" x="390" y="295">REFERENCE.md lists repr(C) and</text>
-<text class="t" x="390" y="313">repr(packed) as missing; C and</text>
-<text class="t" x="390" y="331">Python interop need repr(C).</text>
-<text class="t" x="740" y="295">#229</text>
-<path class="l" d="M0 341.5H800"/>
-<rect class="odd" y="342" width="800" height="66"/>
-<text class="t b" x="6" y="361">Inline assembly (asm!) and</text>
-<text class="t b" x="6" y="379">core::arch intrinsics</text>
-<circle class="dev" cx="283" cy="356" r="5"/>
-<text class="t" x="293" y="361">0/2</text>
-<text class="s" x="278" y="378">checkpoints</text>
-<text class="t" x="390" y="361">REFERENCE.md lists both as</text>
-<text class="t" x="390" y="379">missing. SIMD and GPU work want</text>
-<text class="t" x="390" y="397">core::arch.</text>
-<text class="t" x="740" y="361">#230</text>
-<path class="l" d="M0 407.5H800"/>
-<text class="t b" x="6" y="427">Build scripts that run before a</text>
-<text class="t b" x="6" y="445">crate compiles</text>
-<circle class="dev" cx="283" cy="422" r="5"/>
-<text class="t" x="293" y="427">0/2</text>
-<text class="s" x="278" y="444">checkpoints</text>
-<text class="t" x="390" y="427">REFERENCE.md lists build scripts</text>
-<text class="t" x="390" y="445">as missing; tied to the package</text>
-<text class="t" x="390" y="463">manager design</text>
-<text class="t" x="390" y="481">(rfcs/0157-packages.md).</text>
-<text class="t" x="740" y="427">#232</text>
-<path class="l" d="M0 491.5H800"/>
-<rect class="odd" y="492" width="800" height="66"/>
-<text class="t b" x="6" y="511">Overflow checks that do not stop</text>
-<text class="t b" x="6" y="529">loops from vectorizing</text>
-<circle class="dev" cx="283" cy="506" r="5"/>
-<text class="t" x="293" y="511">0/2</text>
-<text class="s" x="278" y="528">checkpoints</text>
-<text class="t" x="390" y="511">Overflow checks keep a matmul</text>
-<text class="t" x="390" y="529">loop scalar, 10-11x slower than</text>
-<text class="t" x="390" y="547">Rust.</text>
-<text class="t" x="740" y="511">#108</text>
-<path class="l" d="M0 557.5H800"/>
-<text class="t b" x="6" y="577">#[link], extern "system" and</text>
-<text class="t b" x="6" y="595">statics in extern blocks</text>
-<circle class="dev" cx="283" cy="572" r="5"/>
-<text class="t" x="293" y="577">0/2</text>
-<text class="s" x="278" y="594">checkpoints</text>
-<text class="t" x="390" y="577">REFERENCE.md lists all three as</text>
-<text class="t" x="390" y="595">refused.</text>
-<text class="t" x="740" y="577">#886</text>
-<path class="l" d="M0 605.5H800"/>
-<rect class="odd" y="606" width="800" height="48"/>
-<text class="t b" x="6" y="625">Volatile memory access and a</text>
-<text class="t b" x="6" y="643">custom global allocator</text>
-<circle class="dev" cx="283" cy="620" r="5"/>
-<text class="t" x="293" y="625">0/2</text>
-<text class="s" x="278" y="642">checkpoints</text>
-<text class="t" x="390" y="625">REFERENCE.md: read_volatile and</text>
-<text class="t" x="390" y="643">GlobalAlloc are refused.</text>
-<text class="t" x="740" y="625">#886</text>
-<path class="l" d="M0 653.5H800"/>
-<path class="l" d="M0.5 0V654"/>
-<path class="l" d="M272 0V654"/>
-<path class="l" d="M384 0V654"/>
-<path class="l" d="M640 0V654"/>
-<path class="l" d="M734 0V654"/>
-<path class="l" d="M799.5 0V654"/>
+<path class="l" d="M0 215.5H800"/>
+<text class="t b" x="6" y="235">Procedural macros (derive,</text>
+<text class="t b" x="6" y="253">attribute and function-like)</text>
+<circle class="dev" cx="283" cy="230" r="5"/>
+<text class="t" x="293" y="235">0/2</text>
+<text class="s" x="278" y="252">checkpoints</text>
+<text class="t" x="390" y="235">REFERENCE.md lists procedural</text>
+<text class="t" x="390" y="253">macros as missing. Needs a design</text>
+<text class="t" x="390" y="271">(an RFC) first.</text>
+<text class="t" x="740" y="235">#226</text>
+<path class="l" d="M0 281.5H800"/>
+<rect class="odd" y="282" width="800" height="156"/>
+<text class="t b" x="6" y="301">union types</text>
+<circle class="dev" cx="283" cy="296" r="5"/>
+<text class="t" x="293" y="301">0/2</text>
+<text class="s" x="278" y="318">checkpoints</text>
+<text class="t" x="390" y="301">A union is defined, made from one</text>
+<text class="t" x="390" y="319">field, and read and written by field</text>
+<text class="t" x="390" y="337">in unsafe code</text>
+<text class="t" x="390" y="355">(tests/dialect/unions). It can't be</text>
+<text class="t" x="390" y="373">matched, held by a constant or</text>
+<text class="t" x="390" y="391">passed to C by value, and fields of</text>
+<text class="t" x="390" y="409">different types must have sizes</text>
+<text class="t" x="390" y="427">known where it is declared.</text>
+<text class="t" x="740" y="301">#228</text>
+<path class="l" d="M0 437.5H800"/>
+<text class="t b" x="6" y="457">repr(C) and repr(packed) layouts</text>
+<circle class="dev" cx="283" cy="452" r="5"/>
+<text class="t" x="293" y="457">0/2</text>
+<text class="s" x="278" y="474">checkpoints</text>
+<text class="t" x="390" y="457">repr(C) works on structs and on</text>
+<text class="t" x="390" y="475">enums, and repr(packed) and</text>
+<text class="t" x="390" y="493">repr(packed(N)) on structs, tested</text>
+<text class="t" x="390" y="511">in rattle/tests/dialect/c_layouts</text>
+<text class="t" x="390" y="529">against rustc's sizes and offsets.</text>
+<text class="t" x="390" y="547">Still refused: a packed struct with</text>
+<text class="t" x="390" y="565">a field aligned to more than N, and</text>
+<text class="t" x="390" y="583">a repr(C) enum where a variant's</text>
+<text class="t" x="390" y="601">first field needs less alignment</text>
+<text class="t" x="390" y="619">than another variant's fields. MIR</text>
+<text class="t" x="390" y="637">has no layout rule for either.</text>
+<text class="t" x="740" y="457">#229</text>
+<path class="l" d="M0 647.5H800"/>
+<rect class="odd" y="648" width="800" height="66"/>
+<text class="t b" x="6" y="667">Inline assembly (asm!) and</text>
+<text class="t b" x="6" y="685">core::arch intrinsics</text>
+<circle class="dev" cx="283" cy="662" r="5"/>
+<text class="t" x="293" y="667">0/2</text>
+<text class="s" x="278" y="684">checkpoints</text>
+<text class="t" x="390" y="667">REFERENCE.md lists both as</text>
+<text class="t" x="390" y="685">missing. SIMD and GPU work want</text>
+<text class="t" x="390" y="703">core::arch.</text>
+<text class="t" x="740" y="667">#230</text>
+<path class="l" d="M0 713.5H800"/>
+<text class="t b" x="6" y="733">Build scripts that run before a</text>
+<text class="t b" x="6" y="751">crate compiles</text>
+<circle class="dev" cx="283" cy="728" r="5"/>
+<text class="t" x="293" y="733">0/2</text>
+<text class="s" x="278" y="750">checkpoints</text>
+<text class="t" x="390" y="733">REFERENCE.md lists build scripts</text>
+<text class="t" x="390" y="751">as missing; tied to the package</text>
+<text class="t" x="390" y="769">manager design</text>
+<text class="t" x="390" y="787">(rfcs/0157-packages.md).</text>
+<text class="t" x="740" y="733">#232</text>
+<path class="l" d="M0 797.5H800"/>
+<rect class="odd" y="798" width="800" height="66"/>
+<text class="t b" x="6" y="817">Overflow checks that do not stop</text>
+<text class="t b" x="6" y="835">loops from vectorizing</text>
+<circle class="dev" cx="283" cy="812" r="5"/>
+<text class="t" x="293" y="817">0/2</text>
+<text class="s" x="278" y="834">checkpoints</text>
+<text class="t" x="390" y="817">Overflow checks keep a matmul</text>
+<text class="t" x="390" y="835">loop scalar, 10-11x slower than</text>
+<text class="t" x="390" y="853">Rust.</text>
+<text class="t" x="740" y="817">#108</text>
+<path class="l" d="M0 863.5H800"/>
+<text class="t b" x="6" y="883">#[link], extern "system" and</text>
+<text class="t b" x="6" y="901">statics in extern blocks</text>
+<circle class="dev" cx="283" cy="878" r="5"/>
+<text class="t" x="293" y="883">0/2</text>
+<text class="s" x="278" y="900">checkpoints</text>
+<text class="t" x="390" y="883">Statics in extern "C" blocks work</text>
+<text class="t" x="390" y="901">on x86-64 Linux (tests/ffi/statics).</text>
+<text class="t" x="390" y="919">REFERENCE.md lists #[link] and</text>
+<text class="t" x="390" y="937">extern "system" as refused.</text>
+<text class="t" x="740" y="883">#886</text>
+<path class="l" d="M0 947.5H800"/>
+<rect class="odd" y="948" width="800" height="66"/>
+<text class="t b" x="6" y="967">Volatile memory access and a</text>
+<text class="t b" x="6" y="985">custom global allocator</text>
+<circle class="dev" cx="283" cy="962" r="5"/>
+<text class="t" x="293" y="967">0/2</text>
+<text class="s" x="278" y="984">checkpoints</text>
+<text class="t" x="390" y="967">Volatile reads and writes work</text>
+<text class="t" x="390" y="985">(rattle/tests/dialect/volatile).</text>
+<text class="t" x="390" y="1003">GlobalAlloc is still refused.</text>
+<text class="t" x="740" y="967">#886</text>
+<path class="l" d="M0 1013.5H800"/>
+<path class="l" d="M0.5 0V1014"/>
+<path class="l" d="M272 0V1014"/>
+<path class="l" d="M384 0V1014"/>
+<path class="l" d="M640 0V1014"/>
+<path class="l" d="M734 0V1014"/>
+<path class="l" d="M799.5 0V1014"/>
 </svg>
