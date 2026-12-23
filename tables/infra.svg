@@ -13,16 +13,16 @@
 <text class="t" font-size="12" x="124" y="49">2/2</text>
 <text class="s" style="font-size:11px" x="111" y="66">features · Cloud</text>
 <text class="s" style="font-size:11px" x="111" y="81">Run</text>
-<circle class="dev" cx="215" cy="44" r="5"/>
-<text class="t" font-size="12" x="223" y="49">0/2</text>
+<circle class="yes" cx="215" cy="44" r="5"/>
+<text class="t" font-size="12" x="223" y="49">2/2</text>
 <text class="s" style="font-size:11px" x="210" y="66">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="81">ECS</text>
 <circle class="dev" cx="314" cy="44" r="5"/>
 <text class="t" font-size="12" x="322" y="49">0/2</text>
 <text class="s" style="font-size:11px" x="309" y="66">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="81">Container Apps</text>
-<circle class="dev" cx="413" cy="44" r="5"/>
-<text class="t" font-size="12" x="421" y="49">0/2</text>
+<circle class="yes" cx="413" cy="44" r="5"/>
+<text class="t" font-size="12" x="421" y="49">2/2</text>
 <text class="s" style="font-size:11px" x="408" y="66">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="81">Container</text>
 <text class="s" style="font-size:11px" x="408" y="96">Instances</text>
