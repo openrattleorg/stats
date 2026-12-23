@@ -180,23 +180,23 @@
 <text class="t b" font-size="12" x="4" y="484">Container</text>
 <text class="t b" font-size="12" x="4" y="502">registry</text>
 <circle class="dev" cx="116" cy="479" r="5"/>
-<text class="t" font-size="12" x="124" y="484">0/2</text>
+<text class="t" font-size="12" x="124" y="484">2/4</text>
 <text class="s" style="font-size:11px" x="111" y="501">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="516">Artifact Registry</text>
 <circle class="dev" cx="215" cy="479" r="5"/>
-<text class="t" font-size="12" x="223" y="484">0/2</text>
+<text class="t" font-size="12" x="223" y="484">2/4</text>
 <text class="s" style="font-size:11px" x="210" y="501">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="516">ECR</text>
 <circle class="dev" cx="314" cy="479" r="5"/>
-<text class="t" font-size="12" x="322" y="484">0/2</text>
+<text class="t" font-size="12" x="322" y="484">2/4</text>
 <text class="s" style="font-size:11px" x="309" y="501">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="516">ACR</text>
 <circle class="dev" cx="413" cy="479" r="5"/>
-<text class="t" font-size="12" x="421" y="484">0/2</text>
+<text class="t" font-size="12" x="421" y="484">2/4</text>
 <text class="s" style="font-size:11px" x="408" y="501">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="516">OCIR</text>
 <circle class="dev" cx="512" cy="479" r="5"/>
-<text class="t" font-size="12" x="520" y="484">0/2</text>
+<text class="t" font-size="12" x="520" y="484">2/4</text>
 <text class="s" style="font-size:11px" x="507" y="501">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="516">Containers</text>
 <text class="s" style="font-size:11px" x="507" y="531">registry</text>
@@ -258,29 +258,29 @@
 <rect class="odd" y="675" width="800" height="60"/>
 <text class="t b" font-size="12" x="4" y="694">Deploy from CI</text>
 <circle class="dev" cx="116" cy="689" r="5"/>
-<text class="t" font-size="12" x="124" y="694">0/2</text>
+<text class="t" font-size="12" x="124" y="694">2/4</text>
 <text class="s" style="font-size:11px" x="111" y="711">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="726">from Actions</text>
 <circle class="dev" cx="215" cy="689" r="5"/>
-<text class="t" font-size="12" x="223" y="694">0/2</text>
+<text class="t" font-size="12" x="223" y="694">2/4</text>
 <text class="s" style="font-size:11px" x="210" y="711">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="726">from Actions</text>
 <circle class="dev" cx="314" cy="689" r="5"/>
-<text class="t" font-size="12" x="322" y="694">0/2</text>
+<text class="t" font-size="12" x="322" y="694">2/4</text>
 <text class="s" style="font-size:11px" x="309" y="711">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="726">from Actions</text>
 <circle class="dev" cx="413" cy="689" r="5"/>
-<text class="t" font-size="12" x="421" y="694">0/2</text>
+<text class="t" font-size="12" x="421" y="694">2/4</text>
 <text class="s" style="font-size:11px" x="408" y="711">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="726">from Actions</text>
 <circle class="dev" cx="512" cy="689" r="5"/>
-<text class="t" font-size="12" x="520" y="694">0/2</text>
+<text class="t" font-size="12" x="520" y="694">2/4</text>
 <text class="s" style="font-size:11px" x="507" y="711">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="726">from Actions</text>
 <circle class="na" cx="611" cy="689" r="4.3"/>
 <text class="t" font-size="12" x="619" y="694">n/a</text>
 <circle class="dev" cx="710" cy="689" r="5"/>
-<text class="t" font-size="12" x="718" y="694">0/2</text>
+<text class="t" font-size="12" x="718" y="694">2/4</text>
 <text class="s" style="font-size:11px" x="705" y="711">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="705" y="726">the action itself</text>
 <path class="l" d="M0 734.5H800"/>
