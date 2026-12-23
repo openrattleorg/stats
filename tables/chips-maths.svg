@@ -236,7 +236,7 @@
 <text class="t b" font-size="12" x="4" y="535">Neural network</text>
 <text class="t b" font-size="12" x="4" y="553">library</text>
 <circle class="dev" cx="116" cy="530" r="5"/>
-<text class="t" font-size="12" x="124" y="535">0/2</text>
+<text class="t" font-size="12" x="124" y="535">1/2</text>
 <text class="s" style="font-size:11px" x="111" y="552">checkpoints</text>
 <text class="s" style="font-size:11px" x="111" y="567">· cuDNN</text>
 <circle class="dev" cx="193" cy="530" r="5"/>
