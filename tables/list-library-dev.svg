@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="372" viewBox="0 0 800 372" role="img"><title>Standard library: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="372"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="324" viewBox="0 0 800 324" role="img"><title>Standard library: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="324"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -26,48 +26,39 @@
 <text class="t" x="390" y="133">and VecDeque and Rc and Arc</text>
 <text class="t" x="740" y="97">#881</text>
 <path class="l" d="M0 143.5H800"/>
-<text class="t b" x="6" y="163">Unix domain sockets: streams,</text>
-<text class="t b" x="6" y="181">listeners and datagrams</text>
+<text class="t b" x="6" y="163">Start a child process</text>
 <circle class="dev" cx="283" cy="158" r="5"/>
-<text class="t" x="293" y="163">2/3</text>
+<text class="t" x="293" y="163">0/2</text>
 <text class="s" x="278" y="180">checkpoints</text>
-<text class="t" x="390" y="163">Left: a CI job that runs the test</text>
-<text class="t" x="740" y="163">#1493</text>
+<text class="t" x="390" y="163">REFERENCE.md: the standard</text>
+<text class="t" x="390" y="181">library can't start a process.</text>
+<text class="t" x="740" y="163">#237</text>
 <path class="l" d="M0 191.5H800"/>
 <rect class="odd" y="192" width="800" height="48"/>
-<text class="t b" x="6" y="211">Start a child process</text>
+<text class="t b" x="6" y="211">mmap, mprotect and io_uring on</text>
+<text class="t b" x="6" y="229">Linux</text>
 <circle class="dev" cx="283" cy="206" r="5"/>
 <text class="t" x="293" y="211">0/2</text>
 <text class="s" x="278" y="228">checkpoints</text>
-<text class="t" x="390" y="211">REFERENCE.md: the standard</text>
-<text class="t" x="390" y="229">library can't start a process.</text>
-<text class="t" x="740" y="211">#237</text>
+<text class="t" x="390" y="211">REFERENCE.md: os::linux has only</text>
+<text class="t" x="390" y="229">some system calls.</text>
+<text class="t" x="740" y="211">#239</text>
 <path class="l" d="M0 239.5H800"/>
-<text class="t b" x="6" y="259">mmap, mprotect and io_uring on</text>
-<text class="t b" x="6" y="277">Linux</text>
+<text class="t b" x="6" y="259">Backtraces that name the calls</text>
+<text class="t b" x="6" y="277">that led to a point</text>
 <circle class="dev" cx="283" cy="254" r="5"/>
 <text class="t" x="293" y="259">0/2</text>
 <text class="s" x="278" y="276">checkpoints</text>
-<text class="t" x="390" y="259">REFERENCE.md: os::linux has only</text>
-<text class="t" x="390" y="277">some system calls.</text>
-<text class="t" x="740" y="259">#239</text>
-<path class="l" d="M0 287.5H800"/>
-<rect class="odd" y="288" width="800" height="84"/>
-<text class="t b" x="6" y="307">Backtraces that name the calls</text>
-<text class="t b" x="6" y="325">that led to a point</text>
-<circle class="dev" cx="283" cy="302" r="5"/>
-<text class="t" x="293" y="307">0/2</text>
-<text class="s" x="278" y="324">checkpoints</text>
-<text class="t" x="390" y="307">Only the types exist, so that an</text>
-<text class="t" x="390" y="325">error that carries one compiles. A</text>
-<text class="t" x="390" y="343">backtrace has no frames, since</text>
-<text class="t" x="390" y="361">nothing can walk the stack.</text>
-<text class="t" x="740" y="307">#1494</text>
-<path class="l" d="M0 371.5H800"/>
-<path class="l" d="M0.5 0V372"/>
-<path class="l" d="M272 0V372"/>
-<path class="l" d="M384 0V372"/>
-<path class="l" d="M640 0V372"/>
-<path class="l" d="M734 0V372"/>
-<path class="l" d="M799.5 0V372"/>
+<text class="t" x="390" y="259">Only the types exist, so that an</text>
+<text class="t" x="390" y="277">error that carries one compiles. A</text>
+<text class="t" x="390" y="295">backtrace has no frames, since</text>
+<text class="t" x="390" y="313">nothing can walk the stack.</text>
+<text class="t" x="740" y="259">#1494</text>
+<path class="l" d="M0 323.5H800"/>
+<path class="l" d="M0.5 0V324"/>
+<path class="l" d="M272 0V324"/>
+<path class="l" d="M384 0V324"/>
+<path class="l" d="M640 0V324"/>
+<path class="l" d="M734 0V324"/>
+<path class="l" d="M799.5 0V324"/>
 </svg>

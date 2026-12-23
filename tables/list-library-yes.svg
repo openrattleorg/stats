@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2034" viewBox="0 0 800 2034" role="img"><title>Standard library: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2034"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2082" viewBox="0 0 800 2082" role="img"><title>Standard library: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2082"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -254,67 +254,76 @@
 <text class="s" x="278" y="1632">checkpoints</text>
 <text class="t" x="390" y="1615">Rattle's own test suite</text>
 <path class="l" d="M0 1643.5H800"/>
-<rect class="odd" y="1644" width="800" height="66"/>
-<text class="t b" x="6" y="1663">Directories, metadata,</text>
-<text class="t b" x="6" y="1681">permissions, symlinks and</text>
-<text class="t b" x="6" y="1699">canonical paths</text>
+<rect class="odd" y="1644" width="800" height="48"/>
+<text class="t b" x="6" y="1663">Unix domain sockets: streams,</text>
+<text class="t b" x="6" y="1681">listeners and datagrams</text>
 <circle class="yes" cx="283" cy="1658" r="5"/>
 <text class="t" x="293" y="1663">2/2</text>
 <text class="s" x="278" y="1680">checkpoints</text>
 <text class="t" x="390" y="1663">Rattle's own test suite</text>
-<path class="l" d="M0 1709.5H800"/>
-<text class="t b" x="6" y="1729">Telling whether a stream is a</text>
-<text class="t b" x="6" y="1747">terminal</text>
-<circle class="yes" cx="283" cy="1724" r="5"/>
-<text class="t" x="293" y="1729">2/2</text>
-<text class="s" x="278" y="1746">checkpoints</text>
-<text class="t" x="390" y="1729">Rattle's own test suite</text>
+<text class="t" x="646" y="1663">2026-12-23</text>
+<path class="l" d="M0 1691.5H800"/>
+<text class="t b" x="6" y="1711">Directories, metadata,</text>
+<text class="t b" x="6" y="1729">permissions, symlinks and</text>
+<text class="t b" x="6" y="1747">canonical paths</text>
+<circle class="yes" cx="283" cy="1706" r="5"/>
+<text class="t" x="293" y="1711">2/2</text>
+<text class="s" x="278" y="1728">checkpoints</text>
+<text class="t" x="390" y="1711">Rattle's own test suite</text>
 <path class="l" d="M0 1757.5H800"/>
-<rect class="odd" y="1758" width="800" height="45"/>
-<text class="t b" x="6" y="1777">Handling Unix signals</text>
+<rect class="odd" y="1758" width="800" height="48"/>
+<text class="t b" x="6" y="1777">Telling whether a stream is a</text>
+<text class="t b" x="6" y="1795">terminal</text>
 <circle class="yes" cx="283" cy="1772" r="5"/>
 <text class="t" x="293" y="1777">2/2</text>
 <text class="s" x="278" y="1794">checkpoints</text>
 <text class="t" x="390" y="1777">Rattle's own test suite</text>
-<path class="l" d="M0 1802.5H800"/>
-<text class="t b" x="6" y="1822">Layouts and raw allocation</text>
-<circle class="yes" cx="283" cy="1817" r="5"/>
-<text class="t" x="293" y="1822">2/2</text>
-<text class="s" x="278" y="1839">checkpoints</text>
-<text class="t" x="390" y="1822">Rattle's own test suite</text>
-<path class="l" d="M0 1847.5H800"/>
-<rect class="odd" y="1848" width="800" height="45"/>
-<text class="t b" x="6" y="1867">Optimizer hints</text>
-<circle class="yes" cx="283" cy="1862" r="5"/>
-<text class="t" x="293" y="1867">2/2</text>
-<text class="s" x="278" y="1884">checkpoints</text>
-<text class="t" x="390" y="1867">Rattle's own test suite</text>
-<path class="l" d="M0 1892.5H800"/>
-<text class="t b" x="6" y="1912">Array methods: map, from_fn,</text>
-<text class="t b" x="6" y="1930">iteration by value</text>
-<circle class="yes" cx="283" cy="1907" r="5"/>
-<text class="t" x="293" y="1912">2/2</text>
-<text class="s" x="278" y="1929">checkpoints</text>
-<text class="t" x="390" y="1912">Rattle's own test suite</text>
+<path class="l" d="M0 1805.5H800"/>
+<text class="t b" x="6" y="1825">Handling Unix signals</text>
+<circle class="yes" cx="283" cy="1820" r="5"/>
+<text class="t" x="293" y="1825">2/2</text>
+<text class="s" x="278" y="1842">checkpoints</text>
+<text class="t" x="390" y="1825">Rattle's own test suite</text>
+<path class="l" d="M0 1850.5H800"/>
+<rect class="odd" y="1851" width="800" height="45"/>
+<text class="t b" x="6" y="1870">Layouts and raw allocation</text>
+<circle class="yes" cx="283" cy="1865" r="5"/>
+<text class="t" x="293" y="1870">2/2</text>
+<text class="s" x="278" y="1887">checkpoints</text>
+<text class="t" x="390" y="1870">Rattle's own test suite</text>
+<path class="l" d="M0 1895.5H800"/>
+<text class="t b" x="6" y="1915">Optimizer hints</text>
+<circle class="yes" cx="283" cy="1910" r="5"/>
+<text class="t" x="293" y="1915">2/2</text>
+<text class="s" x="278" y="1932">checkpoints</text>
+<text class="t" x="390" y="1915">Rattle's own test suite</text>
 <path class="l" d="M0 1940.5H800"/>
-<rect class="odd" y="1941" width="800" height="45"/>
-<text class="t b" x="6" y="1960">The map entry API</text>
+<rect class="odd" y="1941" width="800" height="48"/>
+<text class="t b" x="6" y="1960">Array methods: map, from_fn,</text>
+<text class="t b" x="6" y="1978">iteration by value</text>
 <circle class="yes" cx="283" cy="1955" r="5"/>
 <text class="t" x="293" y="1960">2/2</text>
 <text class="s" x="278" y="1977">checkpoints</text>
 <text class="t" x="390" y="1960">Rattle's own test suite</text>
-<path class="l" d="M0 1985.5H800"/>
-<text class="t b" x="6" y="2005">VecDeque, BinaryHeap and</text>
-<text class="t b" x="6" y="2023">LinkedList</text>
-<circle class="yes" cx="283" cy="2000" r="5"/>
-<text class="t" x="293" y="2005">2/2</text>
-<text class="s" x="278" y="2022">checkpoints</text>
-<text class="t" x="390" y="2005">Rattle's own test suite</text>
+<path class="l" d="M0 1988.5H800"/>
+<text class="t b" x="6" y="2008">The map entry API</text>
+<circle class="yes" cx="283" cy="2003" r="5"/>
+<text class="t" x="293" y="2008">2/2</text>
+<text class="s" x="278" y="2025">checkpoints</text>
+<text class="t" x="390" y="2008">Rattle's own test suite</text>
 <path class="l" d="M0 2033.5H800"/>
-<path class="l" d="M0.5 0V2034"/>
-<path class="l" d="M272 0V2034"/>
-<path class="l" d="M384 0V2034"/>
-<path class="l" d="M640 0V2034"/>
-<path class="l" d="M734 0V2034"/>
-<path class="l" d="M799.5 0V2034"/>
+<rect class="odd" y="2034" width="800" height="48"/>
+<text class="t b" x="6" y="2053">VecDeque, BinaryHeap and</text>
+<text class="t b" x="6" y="2071">LinkedList</text>
+<circle class="yes" cx="283" cy="2048" r="5"/>
+<text class="t" x="293" y="2053">2/2</text>
+<text class="s" x="278" y="2070">checkpoints</text>
+<text class="t" x="390" y="2053">Rattle's own test suite</text>
+<path class="l" d="M0 2081.5H800"/>
+<path class="l" d="M0.5 0V2082"/>
+<path class="l" d="M272 0V2082"/>
+<path class="l" d="M384 0V2082"/>
+<path class="l" d="M640 0V2082"/>
+<path class="l" d="M734 0V2082"/>
+<path class="l" d="M799.5 0V2082"/>
 </svg>

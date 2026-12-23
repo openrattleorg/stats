@@ -12,15 +12,15 @@
 <path class="l" d="M0 74.5H800"/>
 <rect class="odd" y="75" width="800" height="45"/>
 <text class="t b" x="6" y="94">Standard library</text>
-<text class="t" x="326" y="94">37/47</text>
+<text class="t" x="326" y="94">38/47</text>
 <text class="s" x="326" y="111">features</text>
-<text class="t" x="566" y="94">41/47</text>
+<text class="t" x="566" y="94">42/47</text>
 <text class="s" x="566" y="111">features</text>
 <path class="l" d="M0 119.5H800"/>
 <text class="t b" x="6" y="139">Compiler</text>
-<text class="t" x="326" y="139">5/19</text>
+<text class="t" x="326" y="139">6/19</text>
 <text class="s" x="326" y="156">features</text>
-<text class="t" x="566" y="139">6/19</text>
+<text class="t" x="566" y="139">7/19</text>
 <text class="s" x="566" y="156">features</text>
 <path class="l" d="M0 164.5H800"/>
 <rect class="odd" y="165" width="800" height="45"/>
@@ -70,9 +70,9 @@
 <text class="s" x="566" y="471">features</text>
 <path class="l" d="M0 479.5H800"/>
 <text class="t b" x="6" y="499">Everything</text>
-<text class="t" x="326" y="499">119/539</text>
+<text class="t" x="326" y="499">121/539</text>
 <text class="s" x="326" y="516">features</text>
-<text class="t" x="566" y="499">283/539</text>
+<text class="t" x="566" y="499">285/539</text>
 <text class="s" x="566" y="516">features</text>
 <path class="l" d="M0 524.5H800"/>
 <rect class="odd" y="525" width="800" height="30"/>
