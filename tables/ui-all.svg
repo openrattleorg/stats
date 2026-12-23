@@ -12,10 +12,10 @@
 <path class="l" d="M0 47.5H800"/>
 <text class="t b" x="6" y="67">Everything</text>
 <circle class="dev" cx="181" cy="62" r="5"/>
-<text class="t" x="191" y="67">143/165</text>
+<text class="t" x="191" y="67">148/165</text>
 <text class="s" x="176" y="84">features</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">102/157</text>
+<text class="t" x="281" y="67">107/157</text>
 <text class="s" x="266" y="84">features</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
 <text class="t" x="371" y="67">5/154</text>
@@ -180,11 +180,11 @@
 <rect class="odd" y="372" width="800" height="48"/>
 <text class="t b" x="6" y="391">Ready-made</text>
 <text class="t b" x="6" y="409">components</text>
-<circle class="dev" cx="181" cy="386" r="5"/>
-<text class="t" x="191" y="391">9/14</text>
+<circle class="yes" cx="181" cy="386" r="5"/>
+<text class="t" x="191" y="391">14/14</text>
 <text class="s" x="176" y="408">features</text>
 <circle class="dev" cx="271" cy="386" r="5"/>
-<text class="t" x="281" y="391">6/14</text>
+<text class="t" x="281" y="391">11/14</text>
 <text class="s" x="266" y="408">features</text>
 <circle class="dev" cx="361" cy="386" r="5"/>
 <text class="t" x="371" y="391">0/14</text>

@@ -84,9 +84,8 @@
 <text class="t" x="731" y="196">1/3</text>
 <text class="s" x="716" y="213">checkpoints</text>
 <path class="l" d="M0 224.5H800"/>
-<rect class="odd" y="225" width="800" height="48"/>
-<text class="t b" x="6" y="244">Navigation menu and</text>
-<text class="t b" x="6" y="262">sidebar</text>
+<rect class="odd" y="225" width="800" height="45"/>
+<text class="t b" x="6" y="244">Progress bar</text>
 <circle class="yes" cx="181" cy="239" r="5"/>
 <text class="t" x="191" y="244">2/2</text>
 <text class="s" x="176" y="261">checkpoints</text>
@@ -108,243 +107,244 @@
 <circle class="dev" cx="721" cy="239" r="5"/>
 <text class="t" x="731" y="244">1/3</text>
 <text class="s" x="716" y="261">checkpoints</text>
-<path class="l" d="M0 272.5H800"/>
-<text class="t b" x="6" y="292">Toolbar and toggle</text>
-<text class="t b" x="6" y="310">group</text>
-<circle class="yes" cx="181" cy="287" r="5"/>
-<text class="t" x="191" y="292">2/2</text>
-<text class="s" x="176" y="309">checkpoints</text>
-<circle class="yes" cx="271" cy="287" r="5"/>
-<text class="t" x="281" y="292">3/3</text>
-<text class="s" x="266" y="309">checkpoints</text>
-<circle class="dev" cx="361" cy="287" r="5"/>
-<text class="t" x="371" y="292">1/3</text>
-<text class="s" x="356" y="309">checkpoints</text>
-<circle class="dev" cx="451" cy="287" r="5"/>
-<text class="t" x="461" y="292">1/3</text>
-<text class="s" x="446" y="309">checkpoints</text>
-<circle class="dev" cx="541" cy="287" r="5"/>
-<text class="t" x="551" y="292">1/3</text>
-<text class="s" x="536" y="309">checkpoints</text>
-<circle class="dev" cx="631" cy="287" r="5"/>
-<text class="t" x="641" y="292">1/3</text>
-<text class="s" x="626" y="309">checkpoints</text>
-<circle class="dev" cx="721" cy="287" r="5"/>
-<text class="t" x="731" y="292">1/3</text>
-<text class="s" x="716" y="309">checkpoints</text>
-<path class="l" d="M0 320.5H800"/>
-<rect class="odd" y="321" width="800" height="48"/>
-<text class="t b" x="6" y="340">Table with sorting</text>
-<text class="t b" x="6" y="358">and filters</text>
-<circle class="yes" cx="181" cy="335" r="5"/>
-<text class="t" x="191" y="340">2/2</text>
-<text class="s" x="176" y="357">checkpoints</text>
-<circle class="yes" cx="271" cy="335" r="5"/>
-<text class="t" x="281" y="340">3/3</text>
-<text class="s" x="266" y="357">checkpoints</text>
-<circle class="dev" cx="361" cy="335" r="5"/>
-<text class="t" x="371" y="340">1/3</text>
-<text class="s" x="356" y="357">checkpoints</text>
-<circle class="dev" cx="451" cy="335" r="5"/>
-<text class="t" x="461" y="340">1/3</text>
-<text class="s" x="446" y="357">checkpoints</text>
-<circle class="dev" cx="541" cy="335" r="5"/>
-<text class="t" x="551" y="340">1/3</text>
-<text class="s" x="536" y="357">checkpoints</text>
-<circle class="dev" cx="631" cy="335" r="5"/>
-<text class="t" x="641" y="340">1/3</text>
-<text class="s" x="626" y="357">checkpoints</text>
-<circle class="dev" cx="721" cy="335" r="5"/>
-<text class="t" x="731" y="340">1/3</text>
-<text class="s" x="716" y="357">checkpoints</text>
-<path class="l" d="M0 368.5H800"/>
-<text class="t b" x="6" y="388">Tree view</text>
-<circle class="yes" cx="181" cy="383" r="5"/>
-<text class="t" x="191" y="388">2/2</text>
-<text class="s" x="176" y="405">checkpoints</text>
-<circle class="yes" cx="271" cy="383" r="5"/>
-<text class="t" x="281" y="388">3/3</text>
-<text class="s" x="266" y="405">checkpoints</text>
-<circle class="dev" cx="361" cy="383" r="5"/>
-<text class="t" x="371" y="388">1/3</text>
-<text class="s" x="356" y="405">checkpoints</text>
-<circle class="dev" cx="451" cy="383" r="5"/>
-<text class="t" x="461" y="388">1/3</text>
-<text class="s" x="446" y="405">checkpoints</text>
-<circle class="dev" cx="541" cy="383" r="5"/>
-<text class="t" x="551" y="388">1/3</text>
-<text class="s" x="536" y="405">checkpoints</text>
-<circle class="dev" cx="631" cy="383" r="5"/>
-<text class="t" x="641" y="388">1/3</text>
-<text class="s" x="626" y="405">checkpoints</text>
-<circle class="dev" cx="721" cy="383" r="5"/>
-<text class="t" x="731" y="388">1/3</text>
-<text class="s" x="716" y="405">checkpoints</text>
-<path class="l" d="M0 413.5H800"/>
-<rect class="odd" y="414" width="800" height="45"/>
-<text class="t b" x="6" y="433">Carousel</text>
-<circle class="yes" cx="181" cy="428" r="5"/>
-<text class="t" x="191" y="433">2/2</text>
-<text class="s" x="176" y="450">checkpoints</text>
-<circle class="yes" cx="271" cy="428" r="5"/>
-<text class="t" x="281" y="433">3/3</text>
-<text class="s" x="266" y="450">checkpoints</text>
-<circle class="dev" cx="361" cy="428" r="5"/>
-<text class="t" x="371" y="433">1/3</text>
-<text class="s" x="356" y="450">checkpoints</text>
-<circle class="dev" cx="451" cy="428" r="5"/>
-<text class="t" x="461" y="433">1/3</text>
-<text class="s" x="446" y="450">checkpoints</text>
-<circle class="dev" cx="541" cy="428" r="5"/>
-<text class="t" x="551" y="433">1/3</text>
-<text class="s" x="536" y="450">checkpoints</text>
-<circle class="dev" cx="631" cy="428" r="5"/>
-<text class="t" x="641" y="433">1/3</text>
-<text class="s" x="626" y="450">checkpoints</text>
-<circle class="dev" cx="721" cy="428" r="5"/>
-<text class="t" x="731" y="433">1/3</text>
-<text class="s" x="716" y="450">checkpoints</text>
-<path class="l" d="M0 458.5H800"/>
-<text class="t b" x="6" y="478">Chart components</text>
-<circle class="yes" cx="181" cy="473" r="5"/>
-<text class="t" x="191" y="478">2/2</text>
-<text class="s" x="176" y="495">checkpoints</text>
-<circle class="yes" cx="271" cy="473" r="5"/>
-<text class="t" x="281" y="478">3/3</text>
-<text class="s" x="266" y="495">checkpoints</text>
-<circle class="dev" cx="361" cy="473" r="5"/>
-<text class="t" x="371" y="478">1/3</text>
-<text class="s" x="356" y="495">checkpoints</text>
-<circle class="dev" cx="451" cy="473" r="5"/>
-<text class="t" x="461" y="478">1/3</text>
-<text class="s" x="446" y="495">checkpoints</text>
-<circle class="dev" cx="541" cy="473" r="5"/>
-<text class="t" x="551" y="478">1/3</text>
-<text class="s" x="536" y="495">checkpoints</text>
-<circle class="dev" cx="631" cy="473" r="5"/>
-<text class="t" x="641" y="478">1/3</text>
-<text class="s" x="626" y="495">checkpoints</text>
-<circle class="dev" cx="721" cy="473" r="5"/>
-<text class="t" x="731" y="478">1/3</text>
-<text class="s" x="716" y="495">checkpoints</text>
-<path class="l" d="M0 503.5H800"/>
-<rect class="odd" y="504" width="800" height="45"/>
-<text class="t b" x="6" y="523">Progress bar</text>
-<circle class="dev" cx="181" cy="518" r="5"/>
-<text class="t" x="191" y="523">0/2</text>
-<text class="s" x="176" y="540">checkpoints</text>
-<circle class="dev" cx="271" cy="518" r="5"/>
-<text class="t" x="281" y="523">0/3</text>
-<text class="s" x="266" y="540">checkpoints</text>
-<circle class="dev" cx="361" cy="518" r="5"/>
-<text class="t" x="371" y="523">0/3</text>
-<text class="s" x="356" y="540">checkpoints</text>
-<circle class="dev" cx="451" cy="518" r="5"/>
-<text class="t" x="461" y="523">0/3</text>
-<text class="s" x="446" y="540">checkpoints</text>
-<circle class="dev" cx="541" cy="518" r="5"/>
-<text class="t" x="551" y="523">0/3</text>
-<text class="s" x="536" y="540">checkpoints</text>
-<circle class="dev" cx="631" cy="518" r="5"/>
-<text class="t" x="641" y="523">0/3</text>
-<text class="s" x="626" y="540">checkpoints</text>
-<circle class="dev" cx="721" cy="518" r="5"/>
-<text class="t" x="731" y="523">0/3</text>
-<text class="s" x="716" y="540">checkpoints</text>
+<path class="l" d="M0 269.5H800"/>
+<text class="t b" x="6" y="289">Loading spinner and</text>
+<text class="t b" x="6" y="307">skeleton</text>
+<circle class="yes" cx="181" cy="284" r="5"/>
+<text class="t" x="191" y="289">2/2</text>
+<text class="s" x="176" y="306">checkpoints</text>
+<circle class="yes" cx="271" cy="284" r="5"/>
+<text class="t" x="281" y="289">3/3</text>
+<text class="s" x="266" y="306">checkpoints</text>
+<circle class="dev" cx="361" cy="284" r="5"/>
+<text class="t" x="371" y="289">1/3</text>
+<text class="s" x="356" y="306">checkpoints</text>
+<circle class="dev" cx="451" cy="284" r="5"/>
+<text class="t" x="461" y="289">1/3</text>
+<text class="s" x="446" y="306">checkpoints</text>
+<circle class="dev" cx="541" cy="284" r="5"/>
+<text class="t" x="551" y="289">1/3</text>
+<text class="s" x="536" y="306">checkpoints</text>
+<circle class="dev" cx="631" cy="284" r="5"/>
+<text class="t" x="641" y="289">1/3</text>
+<text class="s" x="626" y="306">checkpoints</text>
+<circle class="dev" cx="721" cy="284" r="5"/>
+<text class="t" x="731" y="289">1/3</text>
+<text class="s" x="716" y="306">checkpoints</text>
+<path class="l" d="M0 317.5H800"/>
+<rect class="odd" y="318" width="800" height="45"/>
+<text class="t b" x="6" y="337">Avatar and badge</text>
+<circle class="yes" cx="181" cy="332" r="5"/>
+<text class="t" x="191" y="337">2/2</text>
+<text class="s" x="176" y="354">checkpoints</text>
+<circle class="yes" cx="271" cy="332" r="5"/>
+<text class="t" x="281" y="337">3/3</text>
+<text class="s" x="266" y="354">checkpoints</text>
+<circle class="dev" cx="361" cy="332" r="5"/>
+<text class="t" x="371" y="337">1/3</text>
+<text class="s" x="356" y="354">checkpoints</text>
+<circle class="dev" cx="451" cy="332" r="5"/>
+<text class="t" x="461" y="337">1/3</text>
+<text class="s" x="446" y="354">checkpoints</text>
+<circle class="dev" cx="541" cy="332" r="5"/>
+<text class="t" x="551" y="337">1/3</text>
+<text class="s" x="536" y="354">checkpoints</text>
+<circle class="dev" cx="631" cy="332" r="5"/>
+<text class="t" x="641" y="337">1/3</text>
+<text class="s" x="626" y="354">checkpoints</text>
+<circle class="dev" cx="721" cy="332" r="5"/>
+<text class="t" x="731" y="337">1/3</text>
+<text class="s" x="716" y="354">checkpoints</text>
+<path class="l" d="M0 362.5H800"/>
+<text class="t b" x="6" y="382">Breadcrumb</text>
+<circle class="yes" cx="181" cy="377" r="5"/>
+<text class="t" x="191" y="382">2/2</text>
+<text class="s" x="176" y="399">checkpoints</text>
+<circle class="yes" cx="271" cy="377" r="5"/>
+<text class="t" x="281" y="382">3/3</text>
+<text class="s" x="266" y="399">checkpoints</text>
+<circle class="dev" cx="361" cy="377" r="5"/>
+<text class="t" x="371" y="382">1/3</text>
+<text class="s" x="356" y="399">checkpoints</text>
+<circle class="dev" cx="451" cy="377" r="5"/>
+<text class="t" x="461" y="382">1/3</text>
+<text class="s" x="446" y="399">checkpoints</text>
+<circle class="dev" cx="541" cy="377" r="5"/>
+<text class="t" x="551" y="382">1/3</text>
+<text class="s" x="536" y="399">checkpoints</text>
+<circle class="dev" cx="631" cy="377" r="5"/>
+<text class="t" x="641" y="382">1/3</text>
+<text class="s" x="626" y="399">checkpoints</text>
+<circle class="dev" cx="721" cy="377" r="5"/>
+<text class="t" x="731" y="382">1/3</text>
+<text class="s" x="716" y="399">checkpoints</text>
+<path class="l" d="M0 407.5H800"/>
+<rect class="odd" y="408" width="800" height="45"/>
+<text class="t b" x="6" y="427">Pagination</text>
+<circle class="yes" cx="181" cy="422" r="5"/>
+<text class="t" x="191" y="427">2/2</text>
+<text class="s" x="176" y="444">checkpoints</text>
+<circle class="yes" cx="271" cy="422" r="5"/>
+<text class="t" x="281" y="427">3/3</text>
+<text class="s" x="266" y="444">checkpoints</text>
+<circle class="dev" cx="361" cy="422" r="5"/>
+<text class="t" x="371" y="427">1/3</text>
+<text class="s" x="356" y="444">checkpoints</text>
+<circle class="dev" cx="451" cy="422" r="5"/>
+<text class="t" x="461" y="427">1/3</text>
+<text class="s" x="446" y="444">checkpoints</text>
+<circle class="dev" cx="541" cy="422" r="5"/>
+<text class="t" x="551" y="427">1/3</text>
+<text class="s" x="536" y="444">checkpoints</text>
+<circle class="dev" cx="631" cy="422" r="5"/>
+<text class="t" x="641" y="427">1/3</text>
+<text class="s" x="626" y="444">checkpoints</text>
+<circle class="dev" cx="721" cy="422" r="5"/>
+<text class="t" x="731" y="427">1/3</text>
+<text class="s" x="716" y="444">checkpoints</text>
+<path class="l" d="M0 452.5H800"/>
+<text class="t b" x="6" y="472">Navigation menu and</text>
+<text class="t b" x="6" y="490">sidebar</text>
+<circle class="yes" cx="181" cy="467" r="5"/>
+<text class="t" x="191" y="472">2/2</text>
+<text class="s" x="176" y="489">checkpoints</text>
+<circle class="yes" cx="271" cy="467" r="5"/>
+<text class="t" x="281" y="472">3/3</text>
+<text class="s" x="266" y="489">checkpoints</text>
+<circle class="dev" cx="361" cy="467" r="5"/>
+<text class="t" x="371" y="472">1/3</text>
+<text class="s" x="356" y="489">checkpoints</text>
+<circle class="dev" cx="451" cy="467" r="5"/>
+<text class="t" x="461" y="472">1/3</text>
+<text class="s" x="446" y="489">checkpoints</text>
+<circle class="dev" cx="541" cy="467" r="5"/>
+<text class="t" x="551" y="472">1/3</text>
+<text class="s" x="536" y="489">checkpoints</text>
+<circle class="dev" cx="631" cy="467" r="5"/>
+<text class="t" x="641" y="472">1/3</text>
+<text class="s" x="626" y="489">checkpoints</text>
+<circle class="dev" cx="721" cy="467" r="5"/>
+<text class="t" x="731" y="472">1/3</text>
+<text class="s" x="716" y="489">checkpoints</text>
+<path class="l" d="M0 500.5H800"/>
+<rect class="odd" y="501" width="800" height="48"/>
+<text class="t b" x="6" y="520">Toolbar and toggle</text>
+<text class="t b" x="6" y="538">group</text>
+<circle class="yes" cx="181" cy="515" r="5"/>
+<text class="t" x="191" y="520">2/2</text>
+<text class="s" x="176" y="537">checkpoints</text>
+<circle class="yes" cx="271" cy="515" r="5"/>
+<text class="t" x="281" y="520">3/3</text>
+<text class="s" x="266" y="537">checkpoints</text>
+<circle class="dev" cx="361" cy="515" r="5"/>
+<text class="t" x="371" y="520">1/3</text>
+<text class="s" x="356" y="537">checkpoints</text>
+<circle class="dev" cx="451" cy="515" r="5"/>
+<text class="t" x="461" y="520">1/3</text>
+<text class="s" x="446" y="537">checkpoints</text>
+<circle class="dev" cx="541" cy="515" r="5"/>
+<text class="t" x="551" y="520">1/3</text>
+<text class="s" x="536" y="537">checkpoints</text>
+<circle class="dev" cx="631" cy="515" r="5"/>
+<text class="t" x="641" y="520">1/3</text>
+<text class="s" x="626" y="537">checkpoints</text>
+<circle class="dev" cx="721" cy="515" r="5"/>
+<text class="t" x="731" y="520">1/3</text>
+<text class="s" x="716" y="537">checkpoints</text>
 <path class="l" d="M0 548.5H800"/>
-<text class="t b" x="6" y="568">Loading spinner and</text>
-<text class="t b" x="6" y="586">skeleton</text>
-<circle class="dev" cx="181" cy="563" r="5"/>
-<text class="t" x="191" y="568">0/2</text>
+<text class="t b" x="6" y="568">Table with sorting</text>
+<text class="t b" x="6" y="586">and filters</text>
+<circle class="yes" cx="181" cy="563" r="5"/>
+<text class="t" x="191" y="568">2/2</text>
 <text class="s" x="176" y="585">checkpoints</text>
-<circle class="dev" cx="271" cy="563" r="5"/>
-<text class="t" x="281" y="568">0/3</text>
+<circle class="yes" cx="271" cy="563" r="5"/>
+<text class="t" x="281" y="568">3/3</text>
 <text class="s" x="266" y="585">checkpoints</text>
 <circle class="dev" cx="361" cy="563" r="5"/>
-<text class="t" x="371" y="568">0/3</text>
+<text class="t" x="371" y="568">1/3</text>
 <text class="s" x="356" y="585">checkpoints</text>
 <circle class="dev" cx="451" cy="563" r="5"/>
-<text class="t" x="461" y="568">0/3</text>
+<text class="t" x="461" y="568">1/3</text>
 <text class="s" x="446" y="585">checkpoints</text>
 <circle class="dev" cx="541" cy="563" r="5"/>
-<text class="t" x="551" y="568">0/3</text>
+<text class="t" x="551" y="568">1/3</text>
 <text class="s" x="536" y="585">checkpoints</text>
 <circle class="dev" cx="631" cy="563" r="5"/>
-<text class="t" x="641" y="568">0/3</text>
+<text class="t" x="641" y="568">1/3</text>
 <text class="s" x="626" y="585">checkpoints</text>
 <circle class="dev" cx="721" cy="563" r="5"/>
-<text class="t" x="731" y="568">0/3</text>
+<text class="t" x="731" y="568">1/3</text>
 <text class="s" x="716" y="585">checkpoints</text>
 <path class="l" d="M0 596.5H800"/>
 <rect class="odd" y="597" width="800" height="45"/>
-<text class="t b" x="6" y="616">Avatar and badge</text>
-<circle class="dev" cx="181" cy="611" r="5"/>
-<text class="t" x="191" y="616">0/2</text>
+<text class="t b" x="6" y="616">Tree view</text>
+<circle class="yes" cx="181" cy="611" r="5"/>
+<text class="t" x="191" y="616">2/2</text>
 <text class="s" x="176" y="633">checkpoints</text>
-<circle class="dev" cx="271" cy="611" r="5"/>
-<text class="t" x="281" y="616">0/3</text>
+<circle class="yes" cx="271" cy="611" r="5"/>
+<text class="t" x="281" y="616">3/3</text>
 <text class="s" x="266" y="633">checkpoints</text>
 <circle class="dev" cx="361" cy="611" r="5"/>
-<text class="t" x="371" y="616">0/3</text>
+<text class="t" x="371" y="616">1/3</text>
 <text class="s" x="356" y="633">checkpoints</text>
 <circle class="dev" cx="451" cy="611" r="5"/>
-<text class="t" x="461" y="616">0/3</text>
+<text class="t" x="461" y="616">1/3</text>
 <text class="s" x="446" y="633">checkpoints</text>
 <circle class="dev" cx="541" cy="611" r="5"/>
-<text class="t" x="551" y="616">0/3</text>
+<text class="t" x="551" y="616">1/3</text>
 <text class="s" x="536" y="633">checkpoints</text>
 <circle class="dev" cx="631" cy="611" r="5"/>
-<text class="t" x="641" y="616">0/3</text>
+<text class="t" x="641" y="616">1/3</text>
 <text class="s" x="626" y="633">checkpoints</text>
 <circle class="dev" cx="721" cy="611" r="5"/>
-<text class="t" x="731" y="616">0/3</text>
+<text class="t" x="731" y="616">1/3</text>
 <text class="s" x="716" y="633">checkpoints</text>
 <path class="l" d="M0 641.5H800"/>
-<text class="t b" x="6" y="661">Breadcrumb</text>
-<circle class="dev" cx="181" cy="656" r="5"/>
-<text class="t" x="191" y="661">0/2</text>
+<text class="t b" x="6" y="661">Carousel</text>
+<circle class="yes" cx="181" cy="656" r="5"/>
+<text class="t" x="191" y="661">2/2</text>
 <text class="s" x="176" y="678">checkpoints</text>
-<circle class="dev" cx="271" cy="656" r="5"/>
-<text class="t" x="281" y="661">0/3</text>
+<circle class="yes" cx="271" cy="656" r="5"/>
+<text class="t" x="281" y="661">3/3</text>
 <text class="s" x="266" y="678">checkpoints</text>
 <circle class="dev" cx="361" cy="656" r="5"/>
-<text class="t" x="371" y="661">0/3</text>
+<text class="t" x="371" y="661">1/3</text>
 <text class="s" x="356" y="678">checkpoints</text>
 <circle class="dev" cx="451" cy="656" r="5"/>
-<text class="t" x="461" y="661">0/3</text>
+<text class="t" x="461" y="661">1/3</text>
 <text class="s" x="446" y="678">checkpoints</text>
 <circle class="dev" cx="541" cy="656" r="5"/>
-<text class="t" x="551" y="661">0/3</text>
+<text class="t" x="551" y="661">1/3</text>
 <text class="s" x="536" y="678">checkpoints</text>
 <circle class="dev" cx="631" cy="656" r="5"/>
-<text class="t" x="641" y="661">0/3</text>
+<text class="t" x="641" y="661">1/3</text>
 <text class="s" x="626" y="678">checkpoints</text>
 <circle class="dev" cx="721" cy="656" r="5"/>
-<text class="t" x="731" y="661">0/3</text>
+<text class="t" x="731" y="661">1/3</text>
 <text class="s" x="716" y="678">checkpoints</text>
 <path class="l" d="M0 686.5H800"/>
 <rect class="odd" y="687" width="800" height="45"/>
-<text class="t b" x="6" y="706">Pagination</text>
-<circle class="dev" cx="181" cy="701" r="5"/>
-<text class="t" x="191" y="706">0/2</text>
+<text class="t b" x="6" y="706">Chart components</text>
+<circle class="yes" cx="181" cy="701" r="5"/>
+<text class="t" x="191" y="706">2/2</text>
 <text class="s" x="176" y="723">checkpoints</text>
-<circle class="dev" cx="271" cy="701" r="5"/>
-<text class="t" x="281" y="706">0/3</text>
+<circle class="yes" cx="271" cy="701" r="5"/>
+<text class="t" x="281" y="706">3/3</text>
 <text class="s" x="266" y="723">checkpoints</text>
 <circle class="dev" cx="361" cy="701" r="5"/>
-<text class="t" x="371" y="706">0/3</text>
+<text class="t" x="371" y="706">1/3</text>
 <text class="s" x="356" y="723">checkpoints</text>
 <circle class="dev" cx="451" cy="701" r="5"/>
-<text class="t" x="461" y="706">0/3</text>
+<text class="t" x="461" y="706">1/3</text>
 <text class="s" x="446" y="723">checkpoints</text>
 <circle class="dev" cx="541" cy="701" r="5"/>
-<text class="t" x="551" y="706">0/3</text>
+<text class="t" x="551" y="706">1/3</text>
 <text class="s" x="536" y="723">checkpoints</text>
 <circle class="dev" cx="631" cy="701" r="5"/>
-<text class="t" x="641" y="706">0/3</text>
+<text class="t" x="641" y="706">1/3</text>
 <text class="s" x="626" y="723">checkpoints</text>
 <circle class="dev" cx="721" cy="701" r="5"/>
-<text class="t" x="731" y="706">0/3</text>
+<text class="t" x="731" y="706">1/3</text>
 <text class="s" x="716" y="723">checkpoints</text>
 <path class="l" d="M0 731.5H800"/>
 <path class="l" d="M0.5 0V732"/>
