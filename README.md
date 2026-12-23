@@ -21,8 +21,8 @@ Counted 23 December 2026, 22:27 UTC. A job counts again about every six minutes 
 | 6. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
 | 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 8. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 76&nbsp;commits · 1&nbsp;person · 3&nbsp;stars |
-| 9. [i098/rattle.wasm](https://github.com/i098/rattle.wasm) | 57&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 10. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 56&nbsp;commits · 9&nbsp;people · 10&nbsp;stars |
+| 9. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 58&nbsp;commits · 9&nbsp;people · 10&nbsp;stars |
+| 10. [i098/rattle.wasm](https://github.com/i098/rattle.wasm) | 57&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 
