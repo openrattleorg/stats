@@ -133,8 +133,8 @@
 <text class="t" font-size="12" x="520" y="352">n/a</text>
 <circle class="na" cx="611" cy="347" r="4.3"/>
 <text class="t" font-size="12" x="619" y="352">n/a</text>
-<circle class="dev" cx="710" cy="347" r="5"/>
-<text class="t" font-size="12" x="718" y="352">2/3</text>
+<circle class="yes" cx="710" cy="347" r="5"/>
+<text class="t" font-size="12" x="718" y="352">2/2</text>
 <text class="s" style="font-size:11px" x="705" y="369">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="705" y="384">Releases</text>
 <path class="l" d="M0 392.5H800"/>
