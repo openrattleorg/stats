@@ -1,28 +1,28 @@
 # Open Rattle in numbers
 
-Counted 23 December 2026, 13:00 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 23 December 2026, 13:05 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 3175 |
+| Commits ahead of upstream | 3207 |
 | Contributors | 54 |
-| Pull requests merged | 1027 |
+| Pull requests merged | 1028 |
 | Stars | 89 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 3175&nbsp;commits · 54&nbsp;people · 89&nbsp;stars |
-| 2. [springmin/rattle](https://github.com/springmin/rattle) | 192&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 3207&nbsp;commits · 54&nbsp;people · 89&nbsp;stars |
+| 2. [springmin/rattle](https://github.com/springmin/rattle) | 193&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 3. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 188&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 4. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 165&nbsp;commits · 2&nbsp;people · 2&nbsp;stars |
-| 5. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 131&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
+| 5. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 134&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 6. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
 | 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 8. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 76&nbsp;commits · 1&nbsp;person · 3&nbsp;stars |
 | 9. [chigwell/rattlex](https://github.com/chigwell/rattlex) | 50&nbsp;commits · 1&nbsp;person · 50&nbsp;stars |
-| 10. [i098/rattle.wasm](https://github.com/i098/rattle.wasm) | 49&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 10. [i098/rattle.wasm](https://github.com/i098/rattle.wasm) | 50&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 
