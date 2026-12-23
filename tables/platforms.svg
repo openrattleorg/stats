@@ -60,7 +60,7 @@
 <text class="t b" font-size="12" x="4" y="163">Rattle compiler</text>
 <text class="t b" font-size="12" x="4" y="181">runs on it</text>
 <circle class="dev" cx="116" cy="158" r="5"/>
-<text class="t" font-size="12" x="124" y="163">19/49</text>
+<text class="t" font-size="12" x="124" y="163">22/49</text>
 <text class="s" style="font-size:11px" x="111" y="180">features</text>
 <circle class="dev" cx="193" cy="158" r="5"/>
 <text class="t" font-size="12" x="201" y="163">0/49</text>
