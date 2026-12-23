@@ -7,9 +7,9 @@
 <path class="l" d="M0 29.5H800"/>
 <text class="t b" x="6" y="49">Everything</text>
 <circle class="dev" cx="331" cy="44" r="5"/>
-<text class="t" x="341" y="49">326/515</text>
+<text class="t" x="341" y="49">327/515</text>
 <text class="s" x="326" y="66">features</text>
-<text class="t" x="486" y="49">189</text>
+<text class="t" x="486" y="49">188</text>
 <text class="t" x="646" y="49">515</text>
 <path class="l" d="M0 74.5H800"/>
 <rect class="odd" y="75" width="800" height="45"/>
@@ -45,9 +45,9 @@
 <rect class="odd" y="255" width="800" height="45"/>
 <text class="t b" x="6" y="274">Tools</text>
 <circle class="dev" cx="331" cy="269" r="5"/>
-<text class="t" x="341" y="274">15/30</text>
+<text class="t" x="341" y="274">16/30</text>
 <text class="s" x="326" y="291">features</text>
-<text class="t" x="486" y="274">15</text>
+<text class="t" x="486" y="274">14</text>
 <text class="t" x="646" y="274">30</text>
 <path class="l" d="M0 299.5H800"/>
 <text class="t b" x="6" y="319">Front end and UI</text>
