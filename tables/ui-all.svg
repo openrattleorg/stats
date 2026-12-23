@@ -12,13 +12,13 @@
 <path class="l" d="M0 47.5H800"/>
 <text class="t b" x="6" y="67">Everything</text>
 <circle class="dev" cx="181" cy="62" r="5"/>
-<text class="t" x="191" y="67">150/165</text>
+<text class="t" x="191" y="67">151/165</text>
 <text class="s" x="176" y="84">features</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
-<text class="t" x="281" y="67">109/157</text>
+<text class="t" x="281" y="67">110/157</text>
 <text class="s" x="266" y="84">features</text>
 <circle class="dev" cx="361" cy="62" r="5"/>
-<text class="t" x="371" y="67">5/154</text>
+<text class="t" x="371" y="67">6/154</text>
 <text class="s" x="356" y="84">features</text>
 <circle class="dev" cx="451" cy="62" r="5"/>
 <text class="t" x="461" y="67">3/154</text>
@@ -300,14 +300,14 @@
 <path class="l" d="M0 605.5H800"/>
 <text class="t b" x="6" y="625">Async work and</text>
 <text class="t b" x="6" y="643">timers</text>
-<circle class="dev" cx="181" cy="620" r="5"/>
-<text class="t" x="191" y="625">6/7</text>
+<circle class="yes" cx="181" cy="620" r="5"/>
+<text class="t" x="191" y="625">7/7</text>
 <text class="s" x="176" y="642">features</text>
 <circle class="dev" cx="271" cy="620" r="5"/>
-<text class="t" x="281" y="625">0/7</text>
+<text class="t" x="281" y="625">1/7</text>
 <text class="s" x="266" y="642">features</text>
 <circle class="dev" cx="361" cy="620" r="5"/>
-<text class="t" x="371" y="625">0/7</text>
+<text class="t" x="371" y="625">1/7</text>
 <text class="s" x="356" y="642">features</text>
 <circle class="dev" cx="451" cy="620" r="5"/>
 <text class="t" x="461" y="625">0/7</text>
