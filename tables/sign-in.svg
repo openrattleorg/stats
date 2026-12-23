@@ -368,8 +368,8 @@
 <text class="t" font-size="12" x="557.1" y="832">2/2</text>
 <text class="s" style="font-size:11px" x="544.1" y="849">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="544.1" y="864">ends sessions</text>
-<circle class="dev" cx="635.8" cy="827" r="5"/>
-<text class="t" font-size="12" x="643.8" y="832">0/2</text>
+<circle class="yes" cx="635.8" cy="827" r="5"/>
+<text class="t" font-size="12" x="643.8" y="832">2/2</text>
 <text class="s" style="font-size:11px" x="630.8" y="849">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="630.8" y="864">your server</text>
 <circle class="na" cx="722.4" cy="827" r="4.3"/>

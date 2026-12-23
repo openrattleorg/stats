@@ -53,7 +53,7 @@
 <text class="t b" x="6" y="364">Cloud, deploy and sign-in</text>
 <text class="t" x="326" y="364">0/72</text>
 <text class="s" x="326" y="381">features</text>
-<text class="t" x="566" y="364">13/72</text>
+<text class="t" x="566" y="364">14/72</text>
 <text class="s" x="566" y="381">features</text>
 <path class="l" d="M0 389.5H800"/>
 <text class="t b" x="6" y="409">Systems it runs on</text>
@@ -72,7 +72,7 @@
 <text class="t b" x="6" y="499">Everything</text>
 <text class="t" x="326" y="499">121/539</text>
 <text class="s" x="326" y="516">features</text>
-<text class="t" x="566" y="499">330/539</text>
+<text class="t" x="566" y="499">331/539</text>
 <text class="s" x="566" y="516">features</text>
 <path class="l" d="M0 524.5H800"/>
 <rect class="odd" y="525" width="800" height="30"/>
