@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1182" viewBox="0 0 800 1182" role="img"><title>Tools: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1182"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1218" viewBox="0 0 800 1218" role="img"><title>Tools: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1218"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -14,180 +14,182 @@
 <text class="t" x="390" y="49">Left: an index that is online</text>
 <text class="t" x="740" y="49">#1381</text>
 <path class="l" d="M0 77.5H800"/>
-<rect class="odd" y="78" width="800" height="48"/>
-<text class="t b" x="6" y="97">Try the language in a browser</text>
+<rect class="odd" y="78" width="800" height="84"/>
+<text class="t b" x="6" y="97">Code coverage reports</text>
 <circle class="dev" cx="283" cy="92" r="5"/>
-<text class="t" x="293" y="97">0/2</text>
+<text class="t" x="293" y="97">2/6</text>
 <text class="s" x="278" y="114">checkpoints</text>
-<text class="t" x="390" y="97">The proof checker runs in the</text>
-<text class="t" x="390" y="115">browser; the compiler does not yet.</text>
-<text class="t" x="740" y="97">#1370</text>
-<path class="l" d="M0 125.5H800"/>
-<text class="t b" x="6" y="145">A language server for Rattle source</text>
-<text class="t b" x="6" y="163">in editors</text>
-<circle class="dev" cx="283" cy="140" r="5"/>
-<text class="t" x="293" y="145">0/2</text>
-<text class="s" x="278" y="162">checkpoints</text>
-<text class="t" x="390" y="145">stack/lsp shows the compiler's</text>
-<text class="t" x="390" y="163">errors as you type and answers</text>
-<text class="t" x="390" y="181">hover, go to definition, completion,</text>
-<text class="t" x="390" y="199">references and document symbols</text>
-<text class="t" x="390" y="217">by name and scope. It knows no</text>
-<text class="t" x="390" y="235">types, so it does not resolve</text>
-<text class="t" x="390" y="253">methods, it refuses a rename that</text>
-<text class="t" x="390" y="271">needs them, and it has no code</text>
-<text class="t" x="390" y="289">actions. antt-lsp serves AnTT files.</text>
-<text class="t" x="740" y="145">#1163</text>
-<path class="l" d="M0 299.5H800"/>
-<rect class="odd" y="300" width="800" height="66"/>
-<text class="t b" x="6" y="319">Editor help that knows types:</text>
-<text class="t b" x="6" y="337">methods, code actions, inlay hints</text>
-<text class="t b" x="6" y="355">and signature help</text>
-<circle class="dev" cx="283" cy="314" r="5"/>
-<text class="t" x="293" y="319">0/2</text>
-<text class="s" x="278" y="336">checkpoints</text>
-<text class="t" x="390" y="319">stack/lsp reads names and scopes,</text>
-<text class="t" x="390" y="337">not types.</text>
-<text class="t" x="740" y="319">#1365</text>
-<path class="l" d="M0 365.5H800"/>
-<text class="t b" x="6" y="385">An agent toolkit for proofs (MCP</text>
-<text class="t b" x="6" y="403">server, CI action, benchmark)</text>
-<circle class="dev" cx="283" cy="380" r="5"/>
-<text class="t" x="293" y="385">0/2</text>
-<text class="s" x="278" y="402">checkpoints</text>
-<text class="t" x="390" y="385">Not finished</text>
-<text class="t" x="740" y="385">#128</text>
-<path class="l" d="M0 413.5H800"/>
-<rect class="odd" y="414" width="800" height="48"/>
-<text class="t b" x="6" y="433">A linter with style and correctness</text>
-<text class="t b" x="6" y="451">checks</text>
-<circle class="dev" cx="283" cy="428" r="5"/>
-<text class="t" x="293" y="433">0/2</text>
-<text class="s" x="278" y="450">checkpoints</text>
-<text class="t" x="390" y="433">There are no lints yet; see</text>
-<text class="t" x="390" y="451">compiler-warnings.</text>
-<text class="t" x="740" y="433">#878</text>
-<path class="l" d="M0 461.5H800"/>
-<text class="t b" x="6" y="481">Benchmarks</text>
-<circle class="dev" cx="283" cy="476" r="5"/>
-<text class="t" x="293" y="481">0/2</text>
-<text class="s" x="278" y="498">checkpoints</text>
-<text class="t" x="390" y="481">No benchmark harness; stack/</text>
-<text class="t" x="390" y="499">crates time by hand.</text>
-<text class="t" x="740" y="481">#880</text>
-<path class="l" d="M0 509.5H800"/>
-<rect class="odd" y="510" width="800" height="48"/>
-<text class="t b" x="6" y="529">Code coverage reports</text>
-<circle class="dev" cx="283" cy="524" r="5"/>
-<text class="t" x="293" y="529">0/2</text>
-<text class="s" x="278" y="546">checkpoints</text>
-<text class="t" x="390" y="529">The backend emits no coverage</text>
-<text class="t" x="390" y="547">counters.</text>
-<text class="t" x="740" y="529">#880</text>
-<path class="l" d="M0 557.5H800"/>
-<text class="t b" x="6" y="577">Fuzz testing of a user's crate</text>
-<circle class="dev" cx="283" cy="572" r="5"/>
-<text class="t" x="293" y="577">0/2</text>
-<text class="s" x="278" y="594">checkpoints</text>
-<text class="t" x="390" y="577">cargo rattle supports user-crate</text>
-<text class="t" x="390" y="595">fuzz testing, but it is not</text>
-<text class="t" x="390" y="613">coverage-guided and its automated</text>
-<text class="t" x="390" y="631">subprocess tests use a compiler</text>
-<text class="t" x="390" y="649">stand-in.</text>
-<text class="t" x="740" y="577">#880</text>
-<path class="l" d="M0 659.5H800"/>
-<rect class="odd" y="660" width="800" height="48"/>
-<text class="t b" x="6" y="679">Examples in doc comments run as</text>
-<text class="t b" x="6" y="697">tests</text>
-<circle class="dev" cx="283" cy="674" r="5"/>
-<text class="t" x="293" y="679">0/2</text>
-<text class="s" x="278" y="696">checkpoints</text>
-<text class="t" x="390" y="679">Doc comments are kept for docs,</text>
-<text class="t" x="390" y="697">but their code blocks are never run.</text>
-<text class="t" x="740" y="679">#880</text>
-<path class="l" d="M0 707.5H800"/>
-<text class="t b" x="6" y="727">Workspaces, feature flags and a</text>
-<text class="t b" x="6" y="745">lock file</text>
-<circle class="dev" cx="283" cy="722" r="5"/>
-<text class="t" x="293" y="727">0/2</text>
-<text class="s" x="278" y="744">checkpoints</text>
-<text class="t" x="390" y="727">cargo rattle supports workspaces</text>
-<text class="t" x="390" y="745">and a shared Rattle.lock.json, but</text>
-<text class="t" x="390" y="763">manifest feature flags are still</text>
-<text class="t" x="390" y="781">missing.</text>
-<text class="t" x="740" y="727">#897</text>
-<path class="l" d="M0 791.5H800"/>
-<rect class="odd" y="792" width="800" height="84"/>
-<text class="t b" x="6" y="811">Publish a package to a shared index</text>
-<circle class="dev" cx="283" cy="806" r="5"/>
-<text class="t" x="293" y="811">0/2</text>
-<text class="s" x="278" y="828">checkpoints</text>
-<text class="t" x="390" y="811">cargo rattle publish writes the</text>
-<text class="t" x="390" y="829">entry for an index, with tests</text>
-<text class="t" x="390" y="847">against a sample one; no index is</text>
-<text class="t" x="390" y="865">online yet.</text>
-<text class="t" x="740" y="811">#1381</text>
-<path class="l" d="M0 875.5H800"/>
-<text class="t b" x="6" y="895">Search the package index from the</text>
-<text class="t b" x="6" y="913">command line</text>
-<circle class="dev" cx="283" cy="890" r="5"/>
-<text class="t" x="293" y="895">0/2</text>
-<text class="s" x="278" y="912">checkpoints</text>
-<text class="t" x="390" y="895">cargo rattle search reads an index,</text>
-<text class="t" x="390" y="913">with tests against a sample one; no</text>
-<text class="t" x="390" y="931">index is online yet.</text>
-<text class="t" x="740" y="895">#1381</text>
-<path class="l" d="M0 941.5H800"/>
-<rect class="odd" y="942" width="800" height="48"/>
-<text class="t b" x="6" y="961">Print the dependency graph</text>
-<circle class="dev" cx="283" cy="956" r="5"/>
-<text class="t" x="293" y="961">0/2</text>
-<text class="s" x="278" y="978">checkpoints</text>
-<text class="t" x="390" y="961">stack/cargo-rattle has no tree</text>
-<text class="t" x="390" y="979">command.</text>
-<text class="t" x="740" y="961">#897</text>
-<path class="l" d="M0 989.5H800"/>
-<text class="t b" x="6" y="1009">Copy every dependency's source</text>
-<text class="t b" x="6" y="1027">into the repo</text>
-<circle class="dev" cx="283" cy="1004" r="5"/>
-<text class="t" x="293" y="1009">0/2</text>
-<text class="s" x="278" y="1026">checkpoints</text>
-<text class="t" x="390" y="1009">stack/cargo-rattle has no vendor</text>
-<text class="t" x="390" y="1027">command.</text>
-<text class="t" x="740" y="1009">#897</text>
-<path class="l" d="M0 1037.5H800"/>
-<rect class="odd" y="1038" width="800" height="48"/>
-<text class="t b" x="6" y="1057">Build and install a binary package</text>
-<circle class="dev" cx="283" cy="1052" r="5"/>
-<text class="t" x="293" y="1057">0/2</text>
-<text class="s" x="278" y="1074">checkpoints</text>
-<text class="t" x="390" y="1057">stack/cargo-rattle has no install</text>
-<text class="t" x="390" y="1075">command.</text>
-<text class="t" x="740" y="1057">#897</text>
-<path class="l" d="M0 1085.5H800"/>
-<text class="t b" x="6" y="1105">Move dependencies to newer</text>
-<text class="t b" x="6" y="1123">versions within their bounds</text>
-<circle class="dev" cx="283" cy="1100" r="5"/>
-<text class="t" x="293" y="1105">0/2</text>
-<text class="s" x="278" y="1122">checkpoints</text>
-<text class="t" x="390" y="1105">Dependencies are pinned by sha256</text>
-<text class="t" x="390" y="1123">and changed by hand.</text>
-<text class="t" x="740" y="1105">#897</text>
-<path class="l" d="M0 1133.5H800"/>
-<rect class="odd" y="1134" width="800" height="48"/>
-<text class="t b" x="6" y="1153">Machine-readable package and</text>
-<text class="t b" x="6" y="1171">dependency data</text>
-<circle class="dev" cx="283" cy="1148" r="5"/>
-<text class="t" x="293" y="1153">0/2</text>
-<text class="s" x="278" y="1170">checkpoints</text>
-<text class="t" x="390" y="1153">stack/cargo-rattle has no metadata</text>
-<text class="t" x="390" y="1171">command.</text>
-<text class="t" x="740" y="1153">#897</text>
-<path class="l" d="M0 1181.5H800"/>
-<path class="l" d="M0.5 0V1182"/>
-<path class="l" d="M272 0V1182"/>
-<path class="l" d="M384 0V1182"/>
-<path class="l" d="M640 0V1182"/>
-<path class="l" d="M734 0V1182"/>
-<path class="l" d="M799.5 0V1182"/>
+<text class="t" x="390" y="97">Left: coverage of tests; how often</text>
+<text class="t" x="390" y="115">a line ran; match arms and closures</text>
+<text class="t" x="390" y="133">without braces; a CI test with the</text>
+<text class="t" x="390" y="151">real compiler</text>
+<text class="t" x="740" y="97">#880</text>
+<path class="l" d="M0 161.5H800"/>
+<text class="t b" x="6" y="181">Try the language in a browser</text>
+<circle class="dev" cx="283" cy="176" r="5"/>
+<text class="t" x="293" y="181">0/2</text>
+<text class="s" x="278" y="198">checkpoints</text>
+<text class="t" x="390" y="181">The proof checker runs in the</text>
+<text class="t" x="390" y="199">browser; the compiler does not yet.</text>
+<text class="t" x="740" y="181">#1370</text>
+<path class="l" d="M0 209.5H800"/>
+<rect class="odd" y="210" width="800" height="174"/>
+<text class="t b" x="6" y="229">A language server for Rattle source</text>
+<text class="t b" x="6" y="247">in editors</text>
+<circle class="dev" cx="283" cy="224" r="5"/>
+<text class="t" x="293" y="229">0/2</text>
+<text class="s" x="278" y="246">checkpoints</text>
+<text class="t" x="390" y="229">stack/lsp shows the compiler's</text>
+<text class="t" x="390" y="247">errors as you type and answers</text>
+<text class="t" x="390" y="265">hover, go to definition, completion,</text>
+<text class="t" x="390" y="283">references and document symbols</text>
+<text class="t" x="390" y="301">by name and scope. It knows no</text>
+<text class="t" x="390" y="319">types, so it does not resolve</text>
+<text class="t" x="390" y="337">methods, it refuses a rename that</text>
+<text class="t" x="390" y="355">needs them, and it has no code</text>
+<text class="t" x="390" y="373">actions. antt-lsp serves AnTT files.</text>
+<text class="t" x="740" y="229">#1163</text>
+<path class="l" d="M0 383.5H800"/>
+<text class="t b" x="6" y="403">Editor help that knows types:</text>
+<text class="t b" x="6" y="421">methods, code actions, inlay hints</text>
+<text class="t b" x="6" y="439">and signature help</text>
+<circle class="dev" cx="283" cy="398" r="5"/>
+<text class="t" x="293" y="403">0/2</text>
+<text class="s" x="278" y="420">checkpoints</text>
+<text class="t" x="390" y="403">stack/lsp reads names and scopes,</text>
+<text class="t" x="390" y="421">not types.</text>
+<text class="t" x="740" y="403">#1365</text>
+<path class="l" d="M0 449.5H800"/>
+<rect class="odd" y="450" width="800" height="48"/>
+<text class="t b" x="6" y="469">An agent toolkit for proofs (MCP</text>
+<text class="t b" x="6" y="487">server, CI action, benchmark)</text>
+<circle class="dev" cx="283" cy="464" r="5"/>
+<text class="t" x="293" y="469">0/2</text>
+<text class="s" x="278" y="486">checkpoints</text>
+<text class="t" x="390" y="469">Not finished</text>
+<text class="t" x="740" y="469">#128</text>
+<path class="l" d="M0 497.5H800"/>
+<text class="t b" x="6" y="517">A linter with style and correctness</text>
+<text class="t b" x="6" y="535">checks</text>
+<circle class="dev" cx="283" cy="512" r="5"/>
+<text class="t" x="293" y="517">0/2</text>
+<text class="s" x="278" y="534">checkpoints</text>
+<text class="t" x="390" y="517">There are no lints yet; see</text>
+<text class="t" x="390" y="535">compiler-warnings.</text>
+<text class="t" x="740" y="517">#878</text>
+<path class="l" d="M0 545.5H800"/>
+<rect class="odd" y="546" width="800" height="48"/>
+<text class="t b" x="6" y="565">Benchmarks</text>
+<circle class="dev" cx="283" cy="560" r="5"/>
+<text class="t" x="293" y="565">0/2</text>
+<text class="s" x="278" y="582">checkpoints</text>
+<text class="t" x="390" y="565">No benchmark harness; stack/</text>
+<text class="t" x="390" y="583">crates time by hand.</text>
+<text class="t" x="740" y="565">#880</text>
+<path class="l" d="M0 593.5H800"/>
+<text class="t b" x="6" y="613">Fuzz testing of a user's crate</text>
+<circle class="dev" cx="283" cy="608" r="5"/>
+<text class="t" x="293" y="613">0/2</text>
+<text class="s" x="278" y="630">checkpoints</text>
+<text class="t" x="390" y="613">cargo rattle supports user-crate</text>
+<text class="t" x="390" y="631">fuzz testing, but it is not</text>
+<text class="t" x="390" y="649">coverage-guided and its automated</text>
+<text class="t" x="390" y="667">subprocess tests use a compiler</text>
+<text class="t" x="390" y="685">stand-in.</text>
+<text class="t" x="740" y="613">#880</text>
+<path class="l" d="M0 695.5H800"/>
+<rect class="odd" y="696" width="800" height="48"/>
+<text class="t b" x="6" y="715">Examples in doc comments run as</text>
+<text class="t b" x="6" y="733">tests</text>
+<circle class="dev" cx="283" cy="710" r="5"/>
+<text class="t" x="293" y="715">0/2</text>
+<text class="s" x="278" y="732">checkpoints</text>
+<text class="t" x="390" y="715">Doc comments are kept for docs,</text>
+<text class="t" x="390" y="733">but their code blocks are never run.</text>
+<text class="t" x="740" y="715">#880</text>
+<path class="l" d="M0 743.5H800"/>
+<text class="t b" x="6" y="763">Workspaces, feature flags and a</text>
+<text class="t b" x="6" y="781">lock file</text>
+<circle class="dev" cx="283" cy="758" r="5"/>
+<text class="t" x="293" y="763">0/2</text>
+<text class="s" x="278" y="780">checkpoints</text>
+<text class="t" x="390" y="763">cargo rattle supports workspaces</text>
+<text class="t" x="390" y="781">and a shared Rattle.lock.json, but</text>
+<text class="t" x="390" y="799">manifest feature flags are still</text>
+<text class="t" x="390" y="817">missing.</text>
+<text class="t" x="740" y="763">#897</text>
+<path class="l" d="M0 827.5H800"/>
+<rect class="odd" y="828" width="800" height="84"/>
+<text class="t b" x="6" y="847">Publish a package to a shared index</text>
+<circle class="dev" cx="283" cy="842" r="5"/>
+<text class="t" x="293" y="847">0/2</text>
+<text class="s" x="278" y="864">checkpoints</text>
+<text class="t" x="390" y="847">cargo rattle publish writes the</text>
+<text class="t" x="390" y="865">entry for an index, with tests</text>
+<text class="t" x="390" y="883">against a sample one; no index is</text>
+<text class="t" x="390" y="901">online yet.</text>
+<text class="t" x="740" y="847">#1381</text>
+<path class="l" d="M0 911.5H800"/>
+<text class="t b" x="6" y="931">Search the package index from the</text>
+<text class="t b" x="6" y="949">command line</text>
+<circle class="dev" cx="283" cy="926" r="5"/>
+<text class="t" x="293" y="931">0/2</text>
+<text class="s" x="278" y="948">checkpoints</text>
+<text class="t" x="390" y="931">cargo rattle search reads an index,</text>
+<text class="t" x="390" y="949">with tests against a sample one; no</text>
+<text class="t" x="390" y="967">index is online yet.</text>
+<text class="t" x="740" y="931">#1381</text>
+<path class="l" d="M0 977.5H800"/>
+<rect class="odd" y="978" width="800" height="48"/>
+<text class="t b" x="6" y="997">Print the dependency graph</text>
+<circle class="dev" cx="283" cy="992" r="5"/>
+<text class="t" x="293" y="997">0/2</text>
+<text class="s" x="278" y="1014">checkpoints</text>
+<text class="t" x="390" y="997">stack/cargo-rattle has no tree</text>
+<text class="t" x="390" y="1015">command.</text>
+<text class="t" x="740" y="997">#897</text>
+<path class="l" d="M0 1025.5H800"/>
+<text class="t b" x="6" y="1045">Copy every dependency's source</text>
+<text class="t b" x="6" y="1063">into the repo</text>
+<circle class="dev" cx="283" cy="1040" r="5"/>
+<text class="t" x="293" y="1045">0/2</text>
+<text class="s" x="278" y="1062">checkpoints</text>
+<text class="t" x="390" y="1045">stack/cargo-rattle has no vendor</text>
+<text class="t" x="390" y="1063">command.</text>
+<text class="t" x="740" y="1045">#897</text>
+<path class="l" d="M0 1073.5H800"/>
+<rect class="odd" y="1074" width="800" height="48"/>
+<text class="t b" x="6" y="1093">Build and install a binary package</text>
+<circle class="dev" cx="283" cy="1088" r="5"/>
+<text class="t" x="293" y="1093">0/2</text>
+<text class="s" x="278" y="1110">checkpoints</text>
+<text class="t" x="390" y="1093">stack/cargo-rattle has no install</text>
+<text class="t" x="390" y="1111">command.</text>
+<text class="t" x="740" y="1093">#897</text>
+<path class="l" d="M0 1121.5H800"/>
+<text class="t b" x="6" y="1141">Move dependencies to newer</text>
+<text class="t b" x="6" y="1159">versions within their bounds</text>
+<circle class="dev" cx="283" cy="1136" r="5"/>
+<text class="t" x="293" y="1141">0/2</text>
+<text class="s" x="278" y="1158">checkpoints</text>
+<text class="t" x="390" y="1141">Dependencies are pinned by sha256</text>
+<text class="t" x="390" y="1159">and changed by hand.</text>
+<text class="t" x="740" y="1141">#897</text>
+<path class="l" d="M0 1169.5H800"/>
+<rect class="odd" y="1170" width="800" height="48"/>
+<text class="t b" x="6" y="1189">Machine-readable package and</text>
+<text class="t b" x="6" y="1207">dependency data</text>
+<circle class="dev" cx="283" cy="1184" r="5"/>
+<text class="t" x="293" y="1189">0/2</text>
+<text class="s" x="278" y="1206">checkpoints</text>
+<text class="t" x="390" y="1189">stack/cargo-rattle has no metadata</text>
+<text class="t" x="390" y="1207">command.</text>
+<text class="t" x="740" y="1189">#897</text>
+<path class="l" d="M0 1217.5H800"/>
+<path class="l" d="M0.5 0V1218"/>
+<path class="l" d="M272 0V1218"/>
+<path class="l" d="M384 0V1218"/>
+<path class="l" d="M640 0V1218"/>
+<path class="l" d="M734 0V1218"/>
+<path class="l" d="M799.5 0V1218"/>
 </svg>
