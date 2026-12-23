@@ -1,6 +1,6 @@
 # Open Rattle in numbers
 
-Counted 23 December 2026, 14:08 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 23 December 2026, 14:13 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
@@ -21,8 +21,8 @@ Counted 23 December 2026, 14:08 UTC. A job counts again about every six minutes 
 | 6. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
 | 7. [BppAur/rattle-macosx](https://github.com/BppAur/rattle-macosx) | 82&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 8. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 76&nbsp;commits · 1&nbsp;person · 3&nbsp;stars |
-| 9. [chigwell/rattlex](https://github.com/chigwell/rattlex) | 50&nbsp;commits · 1&nbsp;person · 50&nbsp;stars |
-| 10. [i098/rattle.wasm](https://github.com/i098/rattle.wasm) | 50&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 9. [i098/rattle.wasm](https://github.com/i098/rattle.wasm) | 51&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 10. [chigwell/rattlex](https://github.com/chigwell/rattlex) | 50&nbsp;commits · 1&nbsp;person · 50&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 
