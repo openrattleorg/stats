@@ -5,22 +5,22 @@
 <text class="t b" font-size="13" x="566" y="19">Open Rattle</text>
 <path class="l" d="M0 29.5H800"/>
 <text class="t b" x="6" y="49">Language</text>
-<text class="t" x="326" y="49">65/78</text>
+<text class="t" x="326" y="49">65/79</text>
 <text class="s" x="326" y="66">features</text>
-<text class="t" x="566" y="49">68/78</text>
+<text class="t" x="566" y="49">68/79</text>
 <text class="s" x="566" y="66">features</text>
 <path class="l" d="M0 74.5H800"/>
 <rect class="odd" y="75" width="800" height="45"/>
 <text class="t b" x="6" y="94">Standard library</text>
-<text class="t" x="326" y="94">37/45</text>
+<text class="t" x="326" y="94">37/47</text>
 <text class="s" x="326" y="111">features</text>
-<text class="t" x="566" y="94">41/45</text>
+<text class="t" x="566" y="94">41/47</text>
 <text class="s" x="566" y="111">features</text>
 <path class="l" d="M0 119.5H800"/>
 <text class="t b" x="6" y="139">Compiler</text>
-<text class="t" x="326" y="139">5/18</text>
+<text class="t" x="326" y="139">5/19</text>
 <text class="s" x="326" y="156">features</text>
-<text class="t" x="566" y="139">6/18</text>
+<text class="t" x="566" y="139">6/19</text>
 <text class="s" x="566" y="156">features</text>
 <path class="l" d="M0 164.5H800"/>
 <rect class="odd" y="165" width="800" height="45"/>
@@ -44,9 +44,9 @@
 <text class="s" x="566" y="291">features</text>
 <path class="l" d="M0 299.5H800"/>
 <text class="t b" x="6" y="319">Web server and databases</text>
-<text class="t" x="326" y="319">1/30</text>
+<text class="t" x="326" y="319">1/32</text>
 <text class="s" x="326" y="336">features</text>
-<text class="t" x="566" y="319">26/30</text>
+<text class="t" x="566" y="319">28/32</text>
 <text class="s" x="566" y="336">features</text>
 <path class="l" d="M0 344.5H800"/>
 <rect class="odd" y="345" width="800" height="45"/>
@@ -70,9 +70,9 @@
 <text class="s" x="566" y="471">features</text>
 <path class="l" d="M0 479.5H800"/>
 <text class="t b" x="6" y="499">Everything</text>
-<text class="t" x="326" y="499">119/533</text>
+<text class="t" x="326" y="499">119/539</text>
 <text class="s" x="326" y="516">features</text>
-<text class="t" x="566" y="499">280/533</text>
+<text class="t" x="566" y="499">282/539</text>
 <text class="s" x="566" y="516">features</text>
 <path class="l" d="M0 524.5H800"/>
 <rect class="odd" y="525" width="800" height="30"/>

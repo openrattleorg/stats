@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1386" viewBox="0 0 800 1386" role="img"><title>Backend and servers: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1386"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1482" viewBox="0 0 800 1482" role="img"><title>Backend and servers: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1482"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -172,93 +172,112 @@
 <text class="t" x="740" y="889">#276</text>
 <path class="l" d="M0 917.5H800"/>
 <rect class="odd" y="918" width="800" height="48"/>
-<text class="t b" x="6" y="937">Cookies and signed sessions</text>
+<text class="t b" x="6" y="937">Limit how many requests a client</text>
+<text class="t b" x="6" y="955">may make</text>
 <circle class="yes" cx="283" cy="932" r="5"/>
 <text class="t" x="293" y="937">2/2</text>
 <text class="s" x="278" y="954">checkpoints</text>
-<text class="t" x="390" y="937">a_session_goes_through_the_</text>
-<text class="t" x="390" y="955">server_and_back</text>
-<text class="t" x="646" y="937">2026-12-19</text>
+<text class="t" x="390" y="937">a_burst_passes_and_the_next_is_</text>
+<text class="t" x="390" y="955">refused_with_the_time_to_wait</text>
+<text class="t" x="646" y="937">2026-12-23</text>
 <path class="l" d="M0 965.5H800"/>
-<text class="t b" x="6" y="985">Authentication: password hashing</text>
-<text class="t b" x="6" y="1003">and bearer tokens</text>
+<text class="t b" x="6" y="985">Refuse requests that another site</text>
+<text class="t b" x="6" y="1003">makes with a user's cookies</text>
 <circle class="yes" cx="283" cy="980" r="5"/>
 <text class="t" x="293" y="985">2/2</text>
 <text class="s" x="278" y="1002">checkpoints</text>
-<text class="t" x="390" y="985">the_hs256_example_of_rfc_7515_</text>
-<text class="t" x="390" y="1003">verifies</text>
-<text class="t" x="646" y="985">2026-12-20</text>
-<text class="t" x="740" y="985">#278</text>
+<text class="t" x="390" y="985">cross_site_same_site_and_</text>
+<text class="t" x="390" y="1003">unknown_values_are_refused</text>
+<text class="t" x="646" y="985">2026-12-23</text>
 <path class="l" d="M0 1013.5H800"/>
 <rect class="odd" y="1014" width="800" height="48"/>
-<text class="t b" x="6" y="1033">An HTTP client</text>
+<text class="t b" x="6" y="1033">Cookies and signed sessions</text>
 <circle class="yes" cx="283" cy="1028" r="5"/>
 <text class="t" x="293" y="1033">2/2</text>
 <text class="s" x="278" y="1050">checkpoints</text>
-<text class="t" x="390" y="1033">the_client_talks_to_the_stack_</text>
-<text class="t" x="390" y="1051">server</text>
+<text class="t" x="390" y="1033">a_session_goes_through_the_</text>
+<text class="t" x="390" y="1051">server_and_back</text>
 <text class="t" x="646" y="1033">2026-12-19</text>
-<text class="t" x="740" y="1033">#280</text>
 <path class="l" d="M0 1061.5H800"/>
-<text class="t b" x="6" y="1081">An embedded SQL database</text>
+<text class="t b" x="6" y="1081">Authentication: password hashing</text>
+<text class="t b" x="6" y="1099">and bearer tokens</text>
 <circle class="yes" cx="283" cy="1076" r="5"/>
 <text class="t" x="293" y="1081">2/2</text>
 <text class="s" x="278" y="1098">checkpoints</text>
-<text class="t" x="390" y="1081">what_committed_is_there_when_</text>
-<text class="t" x="390" y="1099">it_opens_again</text>
-<text class="t" x="646" y="1081">2026-12-21</text>
+<text class="t" x="390" y="1081">the_hs256_example_of_rfc_7515_</text>
+<text class="t" x="390" y="1099">verifies</text>
+<text class="t" x="646" y="1081">2026-12-20</text>
+<text class="t" x="740" y="1081">#278</text>
 <path class="l" d="M0 1109.5H800"/>
 <rect class="odd" y="1110" width="800" height="48"/>
-<text class="t b" x="6" y="1129">A Postgres client</text>
+<text class="t b" x="6" y="1129">An HTTP client</text>
 <circle class="yes" cx="283" cy="1124" r="5"/>
 <text class="t" x="293" y="1129">2/2</text>
 <text class="s" x="278" y="1146">checkpoints</text>
-<text class="t" x="390" y="1129">a_session_signs_in_with_scram_</text>
-<text class="t" x="390" y="1147">asks_and_ends_in_order</text>
-<text class="t" x="646" y="1129">2026-12-20</text>
+<text class="t" x="390" y="1129">the_client_talks_to_the_stack_</text>
+<text class="t" x="390" y="1147">server</text>
+<text class="t" x="646" y="1129">2026-12-19</text>
+<text class="t" x="740" y="1129">#280</text>
 <path class="l" d="M0 1157.5H800"/>
-<text class="t b" x="6" y="1177">Structured logs and traces</text>
+<text class="t b" x="6" y="1177">An embedded SQL database</text>
 <circle class="yes" cx="283" cy="1172" r="5"/>
 <text class="t" x="293" y="1177">2/2</text>
 <text class="s" x="278" y="1194">checkpoints</text>
-<text class="t" x="390" y="1177">a_line_is_time_level_message_</text>
-<text class="t" x="390" y="1195">then_the_fields</text>
-<text class="t" x="646" y="1177">2026-12-20</text>
+<text class="t" x="390" y="1177">what_committed_is_there_when_</text>
+<text class="t" x="390" y="1195">it_opens_again</text>
+<text class="t" x="646" y="1177">2026-12-21</text>
 <path class="l" d="M0 1205.5H800"/>
 <rect class="odd" y="1206" width="800" height="48"/>
-<text class="t b" x="6" y="1225">Configuration from the environment</text>
-<text class="t b" x="6" y="1243">and arguments</text>
+<text class="t b" x="6" y="1225">A Postgres client</text>
 <circle class="yes" cx="283" cy="1220" r="5"/>
 <text class="t" x="293" y="1225">2/2</text>
 <text class="s" x="278" y="1242">checkpoints</text>
-<text class="t" x="390" y="1225">Rattle's own test suite</text>
+<text class="t" x="390" y="1225">a_session_signs_in_with_scram_</text>
+<text class="t" x="390" y="1243">asks_and_ends_in_order</text>
+<text class="t" x="646" y="1225">2026-12-20</text>
 <path class="l" d="M0 1253.5H800"/>
-<text class="t b" x="6" y="1273">Background jobs and scheduled</text>
-<text class="t b" x="6" y="1291">tasks</text>
+<text class="t b" x="6" y="1273">Structured logs and traces</text>
 <circle class="yes" cx="283" cy="1268" r="5"/>
 <text class="t" x="293" y="1273">2/2</text>
 <text class="s" x="278" y="1290">checkpoints</text>
-<text class="t" x="390" y="1273">a_queue_retries_failures_with_</text>
-<text class="t" x="390" y="1291">doubling_waits_and_shuts_down_</text>
-<text class="t" x="390" y="1309">gracefully</text>
+<text class="t" x="390" y="1273">a_line_is_time_level_message_</text>
+<text class="t" x="390" y="1291">then_the_fields</text>
 <text class="t" x="646" y="1273">2026-12-20</text>
-<text class="t" x="740" y="1273">#284</text>
-<path class="l" d="M0 1319.5H800"/>
-<rect class="odd" y="1320" width="800" height="66"/>
-<text class="t b" x="6" y="1339">One-time codes from an</text>
-<text class="t b" x="6" y="1357">authenticator app (TOTP and HOTP)</text>
-<circle class="yes" cx="283" cy="1334" r="5"/>
-<text class="t" x="293" y="1339">2/2</text>
-<text class="s" x="278" y="1356">checkpoints</text>
-<text class="t" x="390" y="1339">totp_gives_the_values_of_rfc_</text>
-<text class="t" x="390" y="1357">6238_appendix_b_for_the_three_</text>
-<text class="t" x="390" y="1375">hashes</text>
-<text class="t" x="646" y="1339">2026-12-21</text>
-<path class="l" d="M0 1385.5H800"/>
-<path class="l" d="M0.5 0V1386"/>
-<path class="l" d="M272 0V1386"/>
-<path class="l" d="M384 0V1386"/>
-<path class="l" d="M640 0V1386"/>
-<path class="l" d="M734 0V1386"/>
-<path class="l" d="M799.5 0V1386"/>
+<path class="l" d="M0 1301.5H800"/>
+<rect class="odd" y="1302" width="800" height="48"/>
+<text class="t b" x="6" y="1321">Configuration from the environment</text>
+<text class="t b" x="6" y="1339">and arguments</text>
+<circle class="yes" cx="283" cy="1316" r="5"/>
+<text class="t" x="293" y="1321">2/2</text>
+<text class="s" x="278" y="1338">checkpoints</text>
+<text class="t" x="390" y="1321">Rattle's own test suite</text>
+<path class="l" d="M0 1349.5H800"/>
+<text class="t b" x="6" y="1369">Background jobs and scheduled</text>
+<text class="t b" x="6" y="1387">tasks</text>
+<circle class="yes" cx="283" cy="1364" r="5"/>
+<text class="t" x="293" y="1369">2/2</text>
+<text class="s" x="278" y="1386">checkpoints</text>
+<text class="t" x="390" y="1369">a_queue_retries_failures_with_</text>
+<text class="t" x="390" y="1387">doubling_waits_and_shuts_down_</text>
+<text class="t" x="390" y="1405">gracefully</text>
+<text class="t" x="646" y="1369">2026-12-20</text>
+<text class="t" x="740" y="1369">#284</text>
+<path class="l" d="M0 1415.5H800"/>
+<rect class="odd" y="1416" width="800" height="66"/>
+<text class="t b" x="6" y="1435">One-time codes from an</text>
+<text class="t b" x="6" y="1453">authenticator app (TOTP and HOTP)</text>
+<circle class="yes" cx="283" cy="1430" r="5"/>
+<text class="t" x="293" y="1435">2/2</text>
+<text class="s" x="278" y="1452">checkpoints</text>
+<text class="t" x="390" y="1435">totp_gives_the_values_of_rfc_</text>
+<text class="t" x="390" y="1453">6238_appendix_b_for_the_three_</text>
+<text class="t" x="390" y="1471">hashes</text>
+<text class="t" x="646" y="1435">2026-12-21</text>
+<path class="l" d="M0 1481.5H800"/>
+<path class="l" d="M0.5 0V1482"/>
+<path class="l" d="M272 0V1482"/>
+<path class="l" d="M384 0V1482"/>
+<path class="l" d="M640 0V1482"/>
+<path class="l" d="M734 0V1482"/>
+<path class="l" d="M799.5 0V1482"/>
 </svg>
