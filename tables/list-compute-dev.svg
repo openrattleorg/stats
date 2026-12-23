@@ -433,7 +433,7 @@
 <text class="t" x="293" y="2632">0/2</text>
 <text class="s" x="278" y="2649">checkpoints</text>
 <text class="t" x="390" y="2632">Planned as stack/gpu; see</text>
-<text class="t" x="390" y="2650">rfcs/0000-ptx-backend.md.</text>
+<text class="t" x="390" y="2650">rfcs/0993-ptx-backend.md.</text>
 <text class="t" x="740" y="2632">#22</text>
 <path class="l" d="M0 2660.5H800"/>
 <rect class="odd" y="2661" width="800" height="48"/>

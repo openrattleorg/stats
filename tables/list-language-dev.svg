@@ -74,7 +74,7 @@
 <text class="t" x="390" y="427">REFERENCE.md lists build scripts</text>
 <text class="t" x="390" y="445">as missing; tied to the package</text>
 <text class="t" x="390" y="463">manager design</text>
-<text class="t" x="390" y="481">(rfcs/0000-packages.md).</text>
+<text class="t" x="390" y="481">(rfcs/0157-packages.md).</text>
 <text class="t" x="740" y="427">#232</text>
 <path class="l" d="M0 491.5H800"/>
 <rect class="odd" y="492" width="800" height="66"/>
