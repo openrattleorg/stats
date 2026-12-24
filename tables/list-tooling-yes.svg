@@ -28,13 +28,14 @@
 <text class="t" x="390" y="142">Rattle's own test suite</text>
 <path class="l" d="M0 170.5H800"/>
 <rect class="odd" y="171" width="800" height="66"/>
-<text class="t b" x="6" y="190">antt init --project-notes writes the</text>
-<text class="t b" x="6" y="208">project YAML notes a repository</text>
-<text class="t b" x="6" y="226">lacks, only when asked</text>
+<text class="t b" x="6" y="190">antt check of a project writes the</text>
+<text class="t b" x="6" y="208">project YAML notes its repository</text>
+<text class="t b" x="6" y="226">lacks; they are mandatory</text>
 <circle class="yes" cx="283" cy="185" r="5"/>
 <text class="t" x="293" y="190">2/2</text>
 <text class="s" x="278" y="207">checkpoints</text>
-<text class="t" x="390" y="190">a_check_writes_no_project_notes</text>
+<text class="t" x="390" y="190">a_check_of_a_project_writes_the_</text>
+<text class="t" x="390" y="208">missing_notes</text>
 <text class="t" x="646" y="190">2026-12-22</text>
 <path class="l" d="M0 236.5H800"/>
 <text class="t b" x="6" y="256">Profiles that name inlined</text>
