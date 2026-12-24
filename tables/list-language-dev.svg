@@ -9,11 +9,11 @@
 <text class="t b" x="6" y="49">Editions 2015, 2018 and 2021 for .rs</text>
 <text class="t b" x="6" y="67">files</text>
 <circle class="dev" cx="283" cy="44" r="5"/>
-<text class="t" x="293" y="49">5/8</text>
+<text class="t" x="293" y="49">8/10</text>
 <text class="s" x="278" y="66">checkpoints</text>
-<text class="t" x="390" y="49">Left: the paths of 2015; panic!</text>
-<text class="t" x="390" y="67">before 2021; c-string tokens before</text>
-<text class="t" x="390" y="85">2021</text>
+<text class="t" x="390" y="49">Left: use * for the root in 2015;</text>
+<text class="t" x="390" y="67">names of 2015 that are keywords</text>
+<text class="t" x="390" y="85">since</text>
 <text class="t" x="740" y="49">#1500</text>
 <path class="l" d="M0 95.5H800"/>
 <rect class="odd" y="96" width="800" height="138"/>
