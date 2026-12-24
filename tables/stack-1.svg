@@ -7,10 +7,10 @@
 <path class="l" d="M0 29.5H800"/>
 <text class="t b" x="6" y="49">Everything</text>
 <circle class="dev" cx="331" cy="44" r="5"/>
-<text class="t" x="341" y="49">334/515</text>
+<text class="t" x="341" y="49">335/516</text>
 <text class="s" x="326" y="66">features</text>
 <text class="t" x="486" y="49">181</text>
-<text class="t" x="646" y="49">515</text>
+<text class="t" x="646" y="49">516</text>
 <path class="l" d="M0 74.5H800"/>
 <rect class="odd" y="75" width="800" height="45"/>
 <text class="t b" x="6" y="94">Language</text>
@@ -22,10 +22,10 @@
 <path class="l" d="M0 119.5H800"/>
 <text class="t b" x="6" y="139">Standard library</text>
 <circle class="dev" cx="331" cy="134" r="5"/>
-<text class="t" x="341" y="139">42/47</text>
+<text class="t" x="341" y="139">43/48</text>
 <text class="s" x="326" y="156">features</text>
 <text class="t" x="486" y="139">5</text>
-<text class="t" x="646" y="139">47</text>
+<text class="t" x="646" y="139">48</text>
 <path class="l" d="M0 164.5H800"/>
 <rect class="odd" y="165" width="800" height="45"/>
 <text class="t b" x="6" y="184">Compiler</text>

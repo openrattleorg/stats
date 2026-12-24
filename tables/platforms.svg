@@ -98,33 +98,33 @@
 <text class="t b" font-size="12" x="4" y="241">Compiles</text>
 <text class="t b" font-size="12" x="4" y="259">programs for it</text>
 <circle class="dev" cx="116" cy="236" r="5"/>
-<text class="t" font-size="12" x="124" y="241">118/145</text>
+<text class="t" font-size="12" x="124" y="241">119/146</text>
 <text class="s" style="font-size:11px" x="111" y="258">features</text>
 <circle class="dev" cx="193" cy="236" r="5"/>
-<text class="t" font-size="12" x="201" y="241">0/145</text>
+<text class="t" font-size="12" x="201" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="188" y="258">features</text>
 <circle class="dev" cx="270" cy="236" r="5"/>
-<text class="t" font-size="12" x="278" y="241">0/145</text>
+<text class="t" font-size="12" x="278" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="265" y="258">features</text>
 <circle class="dev" cx="347" cy="236" r="5"/>
-<text class="t" font-size="12" x="355" y="241">0/145</text>
+<text class="t" font-size="12" x="355" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="342" y="258">features</text>
 <circle class="dev" cx="424" cy="236" r="5"/>
-<text class="t" font-size="12" x="432" y="241">0/145</text>
+<text class="t" font-size="12" x="432" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="419" y="258">features</text>
 <circle class="dev" cx="501" cy="236" r="5"/>
-<text class="t" font-size="12" x="509" y="241">0/145</text>
+<text class="t" font-size="12" x="509" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="496" y="258">features</text>
 <circle class="dev" cx="578" cy="236" r="5"/>
-<text class="t" font-size="12" x="586" y="241">0/145</text>
+<text class="t" font-size="12" x="586" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="573" y="258">features ·</text>
 <text class="s" style="font-size:11px" x="573" y="273">libraries</text>
 <circle class="dev" cx="655" cy="236" r="5"/>
-<text class="t" font-size="12" x="663" y="241">0/145</text>
+<text class="t" font-size="12" x="663" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="650" y="258">features ·</text>
 <text class="s" style="font-size:11px" x="650" y="273">.so with JNI</text>
 <circle class="dev" cx="732" cy="236" r="5"/>
-<text class="t" font-size="12" x="740" y="241">0/145</text>
+<text class="t" font-size="12" x="740" y="241">0/146</text>
 <text class="s" style="font-size:11px" x="727" y="258">features ·</text>
 <text class="s" style="font-size:11px" x="727" y="273">wasm32 +</text>
 <text class="s" style="font-size:11px" x="727" y="288">WASI, 2027</text>
