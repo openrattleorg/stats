@@ -1,6 +1,6 @@
 # Open Rattle in numbers
 
-Counted 24 December 2026, 20:46 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 24 December 2026, 20:52 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
@@ -22,7 +22,7 @@ Counted 24 December 2026, 20:46 UTC. A job counts again about every six minutes 
 | 7. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 8. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 116&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 9. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
-| 10. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 88&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
+| 10. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 90&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 
