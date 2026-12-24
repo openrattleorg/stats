@@ -9,7 +9,7 @@
 <text class="t b" x="6" y="49">String, maps, Rc and Arc take an</text>
 <text class="t b" x="6" y="67">allocator</text>
 <circle class="dev" cx="283" cy="44" r="5"/>
-<text class="t" x="293" y="49">2/7</text>
+<text class="t" x="293" y="49">3/8</text>
 <text class="s" x="278" y="66">checkpoints</text>
 <text class="t" x="390" y="49">Left: String; the maps; VecDeque;</text>
 <text class="t" x="390" y="67">Rc; Arc</text>
