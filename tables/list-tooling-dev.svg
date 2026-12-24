@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="918" viewBox="0 0 800 918" role="img"><title>Tools: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="918"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="954" viewBox="0 0 800 954" role="img"><title>Tools: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="954"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -58,77 +58,79 @@
 <text class="t" x="390" y="385">Not finished</text>
 <text class="t" x="740" y="385">#128</text>
 <path class="l" d="M0 413.5H800"/>
-<rect class="odd" y="414" width="800" height="120"/>
+<rect class="odd" y="414" width="800" height="156"/>
 <text class="t b" x="6" y="433">A linter with style and correctness</text>
 <text class="t b" x="6" y="451">checks</text>
 <circle class="dev" cx="283" cy="428" r="5"/>
 <text class="t" x="293" y="433">0/2</text>
 <text class="s" x="278" y="450">checkpoints</text>
-<text class="t" x="390" y="433">`rattle lint` has only the lints for</text>
-<text class="t" x="390" y="451">unused code (unused_variables,</text>
-<text class="t" x="390" y="469">dead_code, unused_imports,</text>
-<text class="t" x="390" y="487">unused_mut and unused_must_use),</text>
-<text class="t" x="390" y="505">and no style or correctness check;</text>
-<text class="t" x="390" y="523">see compiler-warnings.</text>
+<text class="t" x="390" y="433">`rattle lint` has only the compiler's</text>
+<text class="t" x="390" y="451">lints for unused code</text>
+<text class="t" x="390" y="469">(unused_variables, dead_code,</text>
+<text class="t" x="390" y="487">unused_imports, unused_mut and</text>
+<text class="t" x="390" y="505">unused_must_use), deprecated and</text>
+<text class="t" x="390" y="523">unfulfilled_lint_expectations, and</text>
+<text class="t" x="390" y="541">no style or correctness check; see</text>
+<text class="t" x="390" y="559">compiler-warnings.</text>
 <text class="t" x="740" y="433">#878</text>
-<path class="l" d="M0 533.5H800"/>
-<text class="t b" x="6" y="553">Workspaces, feature flags and a</text>
-<text class="t b" x="6" y="571">lock file</text>
-<circle class="dev" cx="283" cy="548" r="5"/>
-<text class="t" x="293" y="553">0/2</text>
-<text class="s" x="278" y="570">checkpoints</text>
-<text class="t" x="390" y="553">cargo rattle supports workspaces</text>
-<text class="t" x="390" y="571">and a shared Rattle.lock.json, but</text>
-<text class="t" x="390" y="589">manifest feature flags are still</text>
-<text class="t" x="390" y="607">missing.</text>
-<text class="t" x="740" y="553">#897</text>
-<path class="l" d="M0 617.5H800"/>
-<rect class="odd" y="618" width="800" height="84"/>
-<text class="t b" x="6" y="637">Publish a package to a shared index</text>
-<circle class="dev" cx="283" cy="632" r="5"/>
-<text class="t" x="293" y="637">0/2</text>
-<text class="s" x="278" y="654">checkpoints</text>
-<text class="t" x="390" y="637">cargo rattle publish writes the</text>
-<text class="t" x="390" y="655">entry for an index, with tests</text>
-<text class="t" x="390" y="673">against a sample one; no index is</text>
-<text class="t" x="390" y="691">online yet.</text>
-<text class="t" x="740" y="637">#1381</text>
-<path class="l" d="M0 701.5H800"/>
-<text class="t b" x="6" y="721">Search the package index from the</text>
-<text class="t b" x="6" y="739">command line</text>
-<circle class="dev" cx="283" cy="716" r="5"/>
-<text class="t" x="293" y="721">0/2</text>
-<text class="s" x="278" y="738">checkpoints</text>
-<text class="t" x="390" y="721">cargo rattle search reads an index,</text>
-<text class="t" x="390" y="739">with tests against a sample one; no</text>
-<text class="t" x="390" y="757">index is online yet.</text>
-<text class="t" x="740" y="721">#1381</text>
-<path class="l" d="M0 767.5H800"/>
-<rect class="odd" y="768" width="800" height="84"/>
-<text class="t b" x="6" y="787">Build and install a binary package</text>
-<circle class="dev" cx="283" cy="782" r="5"/>
-<text class="t" x="293" y="787">0/2</text>
-<text class="s" x="278" y="804">checkpoints</text>
-<text class="t" x="390" y="787">`cargo rattle install` builds a</text>
-<text class="t" x="390" y="805">program in a local module with</text>
-<text class="t" x="390" y="823">Bazel and copies it; it cannot</text>
-<text class="t" x="390" y="841">install a package by name yet.</text>
-<text class="t" x="740" y="787">#897</text>
-<path class="l" d="M0 851.5H800"/>
-<text class="t b" x="6" y="871">Move dependencies to newer</text>
-<text class="t b" x="6" y="889">versions within their bounds</text>
-<circle class="dev" cx="283" cy="866" r="5"/>
-<text class="t" x="293" y="871">0/2</text>
-<text class="s" x="278" y="888">checkpoints</text>
-<text class="t" x="390" y="871">`cargo rattle update` works</text>
-<text class="t" x="390" y="889">against an index folder; the public</text>
-<text class="t" x="390" y="907">index holds no package yet (#405).</text>
-<text class="t" x="740" y="871">#897</text>
-<path class="l" d="M0 917.5H800"/>
-<path class="l" d="M0.5 0V918"/>
-<path class="l" d="M272 0V918"/>
-<path class="l" d="M384 0V918"/>
-<path class="l" d="M640 0V918"/>
-<path class="l" d="M734 0V918"/>
-<path class="l" d="M799.5 0V918"/>
+<path class="l" d="M0 569.5H800"/>
+<text class="t b" x="6" y="589">Workspaces, feature flags and a</text>
+<text class="t b" x="6" y="607">lock file</text>
+<circle class="dev" cx="283" cy="584" r="5"/>
+<text class="t" x="293" y="589">0/2</text>
+<text class="s" x="278" y="606">checkpoints</text>
+<text class="t" x="390" y="589">cargo rattle supports workspaces</text>
+<text class="t" x="390" y="607">and a shared Rattle.lock.json, but</text>
+<text class="t" x="390" y="625">manifest feature flags are still</text>
+<text class="t" x="390" y="643">missing.</text>
+<text class="t" x="740" y="589">#897</text>
+<path class="l" d="M0 653.5H800"/>
+<rect class="odd" y="654" width="800" height="84"/>
+<text class="t b" x="6" y="673">Publish a package to a shared index</text>
+<circle class="dev" cx="283" cy="668" r="5"/>
+<text class="t" x="293" y="673">0/2</text>
+<text class="s" x="278" y="690">checkpoints</text>
+<text class="t" x="390" y="673">cargo rattle publish writes the</text>
+<text class="t" x="390" y="691">entry for an index, with tests</text>
+<text class="t" x="390" y="709">against a sample one; no index is</text>
+<text class="t" x="390" y="727">online yet.</text>
+<text class="t" x="740" y="673">#1381</text>
+<path class="l" d="M0 737.5H800"/>
+<text class="t b" x="6" y="757">Search the package index from the</text>
+<text class="t b" x="6" y="775">command line</text>
+<circle class="dev" cx="283" cy="752" r="5"/>
+<text class="t" x="293" y="757">0/2</text>
+<text class="s" x="278" y="774">checkpoints</text>
+<text class="t" x="390" y="757">cargo rattle search reads an index,</text>
+<text class="t" x="390" y="775">with tests against a sample one; no</text>
+<text class="t" x="390" y="793">index is online yet.</text>
+<text class="t" x="740" y="757">#1381</text>
+<path class="l" d="M0 803.5H800"/>
+<rect class="odd" y="804" width="800" height="84"/>
+<text class="t b" x="6" y="823">Build and install a binary package</text>
+<circle class="dev" cx="283" cy="818" r="5"/>
+<text class="t" x="293" y="823">0/2</text>
+<text class="s" x="278" y="840">checkpoints</text>
+<text class="t" x="390" y="823">`cargo rattle install` builds a</text>
+<text class="t" x="390" y="841">program in a local module with</text>
+<text class="t" x="390" y="859">Bazel and copies it; it cannot</text>
+<text class="t" x="390" y="877">install a package by name yet.</text>
+<text class="t" x="740" y="823">#897</text>
+<path class="l" d="M0 887.5H800"/>
+<text class="t b" x="6" y="907">Move dependencies to newer</text>
+<text class="t b" x="6" y="925">versions within their bounds</text>
+<circle class="dev" cx="283" cy="902" r="5"/>
+<text class="t" x="293" y="907">0/2</text>
+<text class="s" x="278" y="924">checkpoints</text>
+<text class="t" x="390" y="907">`cargo rattle update` works</text>
+<text class="t" x="390" y="925">against an index folder; the public</text>
+<text class="t" x="390" y="943">index holds no package yet (#405).</text>
+<text class="t" x="740" y="907">#897</text>
+<path class="l" d="M0 953.5H800"/>
+<path class="l" d="M0.5 0V954"/>
+<path class="l" d="M272 0V954"/>
+<path class="l" d="M384 0V954"/>
+<path class="l" d="M640 0V954"/>
+<path class="l" d="M734 0V954"/>
+<path class="l" d="M799.5 0V954"/>
 </svg>

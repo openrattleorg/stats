@@ -211,23 +211,23 @@
 <text class="t b" font-size="12" x="4" y="559">Logs and</text>
 <text class="t b" font-size="12" x="4" y="577">metrics</text>
 <circle class="dev" cx="116" cy="554" r="5"/>
-<text class="t" font-size="12" x="124" y="559">0/2</text>
+<text class="t" font-size="12" x="124" y="559">2/3</text>
 <text class="s" style="font-size:11px" x="111" y="576">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="591">Cloud Monitoring</text>
 <circle class="dev" cx="215" cy="554" r="5"/>
-<text class="t" font-size="12" x="223" y="559">0/2</text>
+<text class="t" font-size="12" x="223" y="559">2/3</text>
 <text class="s" style="font-size:11px" x="210" y="576">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="591">CloudWatch</text>
 <circle class="dev" cx="314" cy="554" r="5"/>
-<text class="t" font-size="12" x="322" y="559">0/2</text>
+<text class="t" font-size="12" x="322" y="559">2/3</text>
 <text class="s" style="font-size:11px" x="309" y="576">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="591">Azure Monitor</text>
 <circle class="dev" cx="413" cy="554" r="5"/>
-<text class="t" font-size="12" x="421" y="559">0/2</text>
+<text class="t" font-size="12" x="421" y="559">2/3</text>
 <text class="s" style="font-size:11px" x="408" y="576">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="591">OCI Monitoring</text>
 <circle class="dev" cx="512" cy="554" r="5"/>
-<text class="t" font-size="12" x="520" y="559">0/2</text>
+<text class="t" font-size="12" x="520" y="559">2/3</text>
 <text class="s" style="font-size:11px" x="507" y="576">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="591">Workers Logs</text>
 <circle class="na" cx="611" cy="554" r="4.3"/>
