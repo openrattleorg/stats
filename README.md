@@ -18,7 +18,7 @@ Counted 24 December 2026, 06:47 UTC. A job counts again about every six minutes 
 | 3. [springmin/rattle](https://github.com/springmin/rattle) | 236&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 4. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 228&nbsp;commits · 2&nbsp;people · 8&nbsp;stars |
 | 5. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 199&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
-| 6. [disturbing/rattle](https://github.com/disturbing/rattle) | 138&nbsp;commits · 4&nbsp;people · 0&nbsp;stars |
+| 6. [disturbing/rattle](https://github.com/disturbing/rattle) | 139&nbsp;commits · 4&nbsp;people · 0&nbsp;stars |
 | 7. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 8. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
 | 9. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 82&nbsp;commits · 15&nbsp;people · 10&nbsp;stars |
