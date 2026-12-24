@@ -1,26 +1,26 @@
 # Open Rattle in numbers
 
-Counted 24 December 2026, 21:22 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 24 December 2026, 21:28 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 4490 |
+| Commits ahead of upstream | 4494 |
 | Contributors | 89 |
-| Pull requests merged | 1225 |
+| Pull requests merged | 1227 |
 | Stars | 109 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4490&nbsp;commits · 89&nbsp;people · 109&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4494&nbsp;commits · 89&nbsp;people · 109&nbsp;stars |
 | 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 404&nbsp;commits · 6&nbsp;people · 3&nbsp;stars |
-| 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 290&nbsp;commits · 2&nbsp;people · 8&nbsp;stars |
+| 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 293&nbsp;commits · 2&nbsp;people · 8&nbsp;stars |
 | 4. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 5. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 214&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 6. [disturbing/rattle](https://github.com/disturbing/rattle) | 168&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
 | 7. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
-| 8. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 116&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 8. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 119&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 9. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
 | 10. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 90&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
 
