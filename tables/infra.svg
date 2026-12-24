@@ -101,7 +101,7 @@
 <text class="s" style="font-size:11px" x="111" y="306">Service</text>
 <text class="s" style="font-size:11px" x="111" y="321">Extensions</text>
 <circle class="dev" cx="215" cy="269" r="5"/>
-<text class="t" font-size="12" x="223" y="274">0/2</text>
+<text class="t" font-size="12" x="223" y="274">3/6</text>
 <text class="s" style="font-size:11px" x="210" y="291">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="306">Lambda@Edge</text>
 <circle class="na" cx="314" cy="269" r="4.3"/>

@@ -111,145 +111,145 @@
 <text class="t" x="390" y="703">clouds</text>
 <text class="t" x="740" y="667">#1423</text>
 <path class="l" d="M0 713.5H800"/>
-<rect class="odd" y="714" width="800" height="48"/>
-<text class="t b" x="6" y="733">Cloudflare: read and write R2</text>
-<text class="t b" x="6" y="751">storage</text>
+<rect class="odd" y="714" width="800" height="66"/>
+<text class="t b" x="6" y="733">AWS: Lambda@Edge functions</text>
+<text class="t b" x="6" y="751">beside the CDN</text>
 <circle class="dev" cx="283" cy="728" r="5"/>
-<text class="t" x="293" y="733">1/3</text>
+<text class="t" x="293" y="733">3/6</text>
 <text class="s" x="278" y="750">checkpoints</text>
-<text class="t" x="390" y="733">Left: https; a run against</text>
-<text class="t" x="390" y="751">Cloudflare</text>
-<text class="t" x="740" y="733">#1416</text>
-<path class="l" d="M0 761.5H800"/>
-<text class="t b" x="6" y="781">Publish signed images to a registry</text>
-<circle class="dev" cx="283" cy="776" r="5"/>
-<text class="t" x="293" y="781">0/2</text>
-<text class="s" x="278" y="798">checkpoints</text>
-<text class="t" x="390" y="781">Publishing needs the owner's</text>
-<text class="t" x="390" y="799">approval; nothing is pushed today.</text>
-<text class="t" x="740" y="781">#285</text>
-<path class="l" d="M0 809.5H800"/>
-<rect class="odd" y="810" width="800" height="66"/>
-<text class="t b" x="6" y="829">Google Cloud: read and write Cloud</text>
-<text class="t b" x="6" y="847">Storage from a Rattle server</text>
-<circle class="dev" cx="283" cy="824" r="5"/>
-<text class="t" x="293" y="829">0/2</text>
-<text class="s" x="278" y="846">checkpoints</text>
-<text class="t" x="390" y="829">The Cloud Run deploy file works</text>
-<text class="t" x="390" y="847">(cloud-deploy-templates); no</text>
-<text class="t" x="390" y="865">storage client yet.</text>
-<text class="t" x="740" y="829">#1417</text>
+<text class="t" x="390" y="733">Left: a run on the real service;</text>
+<text class="t" x="390" y="751">another bucket as the origin; the</text>
+<text class="t" x="390" y="769">deploy file</text>
+<text class="t" x="740" y="733">#70</text>
+<path class="l" d="M0 779.5H800"/>
+<text class="t b" x="6" y="799">Cloudflare: read and write R2</text>
+<text class="t b" x="6" y="817">storage</text>
+<circle class="dev" cx="283" cy="794" r="5"/>
+<text class="t" x="293" y="799">1/3</text>
+<text class="s" x="278" y="816">checkpoints</text>
+<text class="t" x="390" y="799">Left: https; a run against</text>
+<text class="t" x="390" y="817">Cloudflare</text>
+<text class="t" x="740" y="799">#1416</text>
+<path class="l" d="M0 827.5H800"/>
+<rect class="odd" y="828" width="800" height="48"/>
+<text class="t b" x="6" y="847">Publish signed images to a registry</text>
+<circle class="dev" cx="283" cy="842" r="5"/>
+<text class="t" x="293" y="847">0/2</text>
+<text class="s" x="278" y="864">checkpoints</text>
+<text class="t" x="390" y="847">Publishing needs the owner's</text>
+<text class="t" x="390" y="865">approval; nothing is pushed today.</text>
+<text class="t" x="740" y="847">#285</text>
 <path class="l" d="M0 875.5H800"/>
-<text class="t b" x="6" y="895">Azure: a deploy file for Container</text>
-<text class="t b" x="6" y="913">Apps</text>
+<text class="t b" x="6" y="895">Google Cloud: read and write Cloud</text>
+<text class="t b" x="6" y="913">Storage from a Rattle server</text>
 <circle class="dev" cx="283" cy="890" r="5"/>
 <text class="t" x="293" y="895">0/2</text>
 <text class="s" x="278" y="912">checkpoints</text>
-<text class="t" x="390" y="895">No Azure deploy file yet.</text>
-<text class="t" x="740" y="895">#70</text>
-<path class="l" d="M0 923.5H800"/>
-<rect class="odd" y="924" width="800" height="45"/>
-<text class="t b" x="6" y="943">Azure: read and write Blob Storage</text>
-<circle class="dev" cx="283" cy="938" r="5"/>
-<text class="t" x="293" y="943">0/2</text>
-<text class="s" x="278" y="960">checkpoints</text>
-<text class="t" x="390" y="943">No Azure storage client yet.</text>
-<text class="t" x="740" y="943">#70</text>
-<path class="l" d="M0 968.5H800"/>
-<text class="t b" x="6" y="988">Read secrets from each cloud's</text>
-<text class="t b" x="6" y="1006">secret store</text>
-<circle class="dev" cx="283" cy="983" r="5"/>
-<text class="t" x="293" y="988">0/2</text>
-<text class="s" x="278" y="1005">checkpoints</text>
-<text class="t" x="390" y="988">Configuration comes from the</text>
-<text class="t" x="390" y="1006">environment only</text>
-<text class="t" x="390" y="1024">(backend-config-env).</text>
-<text class="t" x="740" y="988">#1425</text>
+<text class="t" x="390" y="895">The Cloud Run deploy file works</text>
+<text class="t" x="390" y="913">(cloud-deploy-templates); no</text>
+<text class="t" x="390" y="931">storage client yet.</text>
+<text class="t" x="740" y="895">#1417</text>
+<path class="l" d="M0 941.5H800"/>
+<rect class="odd" y="942" width="800" height="48"/>
+<text class="t b" x="6" y="961">Azure: a deploy file for Container</text>
+<text class="t b" x="6" y="979">Apps</text>
+<circle class="dev" cx="283" cy="956" r="5"/>
+<text class="t" x="293" y="961">0/2</text>
+<text class="s" x="278" y="978">checkpoints</text>
+<text class="t" x="390" y="961">No Azure deploy file yet.</text>
+<text class="t" x="740" y="961">#70</text>
+<path class="l" d="M0 989.5H800"/>
+<text class="t b" x="6" y="1009">Azure: read and write Blob Storage</text>
+<circle class="dev" cx="283" cy="1004" r="5"/>
+<text class="t" x="293" y="1009">0/2</text>
+<text class="s" x="278" y="1026">checkpoints</text>
+<text class="t" x="390" y="1009">No Azure storage client yet.</text>
+<text class="t" x="740" y="1009">#70</text>
 <path class="l" d="M0 1034.5H800"/>
 <rect class="odd" y="1035" width="800" height="66"/>
-<text class="t b" x="6" y="1054">Message queues: send and receive</text>
-<text class="t b" x="6" y="1072">jobs</text>
+<text class="t b" x="6" y="1054">Read secrets from each cloud's</text>
+<text class="t b" x="6" y="1072">secret store</text>
 <circle class="dev" cx="283" cy="1049" r="5"/>
 <text class="t" x="293" y="1054">0/2</text>
 <text class="s" x="278" y="1071">checkpoints</text>
-<text class="t" x="390" y="1054">Background jobs run inside one</text>
-<text class="t" x="390" y="1072">server (backend-jobs); no queue</text>
-<text class="t" x="390" y="1090">client yet.</text>
-<text class="t" x="740" y="1054">#1426</text>
+<text class="t" x="390" y="1054">Configuration comes from the</text>
+<text class="t" x="390" y="1072">environment only</text>
+<text class="t" x="390" y="1090">(backend-config-env).</text>
+<text class="t" x="740" y="1054">#1425</text>
 <path class="l" d="M0 1100.5H800"/>
-<text class="t b" x="6" y="1120">Run a job on a schedule from the</text>
-<text class="t b" x="6" y="1138">cloud</text>
+<text class="t b" x="6" y="1120">Message queues: send and receive</text>
+<text class="t b" x="6" y="1138">jobs</text>
 <circle class="dev" cx="283" cy="1115" r="5"/>
 <text class="t" x="293" y="1120">0/2</text>
 <text class="s" x="278" y="1137">checkpoints</text>
-<text class="t" x="390" y="1120">Schedules run inside one server</text>
-<text class="t" x="390" y="1138">only (backend-jobs).</text>
+<text class="t" x="390" y="1120">Background jobs run inside one</text>
+<text class="t" x="390" y="1138">server (backend-jobs); no queue</text>
+<text class="t" x="390" y="1156">client yet.</text>
 <text class="t" x="740" y="1120">#1426</text>
-<path class="l" d="M0 1148.5H800"/>
-<rect class="odd" y="1149" width="800" height="48"/>
-<text class="t b" x="6" y="1168">Publish a static site to storage</text>
-<text class="t b" x="6" y="1186">behind a CDN</text>
-<circle class="dev" cx="283" cy="1163" r="5"/>
-<text class="t" x="293" y="1168">0/2</text>
-<text class="s" x="278" y="1185">checkpoints</text>
-<text class="t" x="390" y="1168">Static pages build (ui-ssg); no</text>
-<text class="t" x="390" y="1186">command publishes them.</text>
-<text class="t" x="740" y="1168">#1427</text>
-<path class="l" d="M0 1196.5H800"/>
-<text class="t b" x="6" y="1216">Send logs and metrics to each</text>
-<text class="t b" x="6" y="1234">cloud's monitoring</text>
-<circle class="dev" cx="283" cy="1211" r="5"/>
-<text class="t" x="293" y="1216">0/2</text>
-<text class="s" x="278" y="1233">checkpoints</text>
-<text class="t" x="390" y="1216">Logs are JSON lines and a metrics</text>
-<text class="t" x="390" y="1234">endpoint exists</text>
-<text class="t" x="390" y="1252">(cloud-health-metrics); nothing</text>
-<text class="t" x="390" y="1270">sends them on.</text>
-<text class="t" x="740" y="1216">#1428</text>
-<path class="l" d="M0 1280.5H800"/>
-<rect class="odd" y="1281" width="800" height="48"/>
-<text class="t b" x="6" y="1300">Document and key-value databases</text>
-<text class="t b" x="6" y="1318">of the clouds</text>
-<circle class="dev" cx="283" cy="1295" r="5"/>
-<text class="t" x="293" y="1300">0/2</text>
-<text class="s" x="278" y="1317">checkpoints</text>
-<text class="t" x="390" y="1300">No client yet.</text>
-<text class="t" x="740" y="1300">#1429</text>
-<path class="l" d="M0 1328.5H800"/>
-<text class="t b" x="6" y="1348">Data warehouses: load rows and</text>
-<text class="t b" x="6" y="1366">run queries</text>
-<circle class="dev" cx="283" cy="1343" r="5"/>
-<text class="t" x="293" y="1348">0/2</text>
-<text class="s" x="278" y="1365">checkpoints</text>
-<text class="t" x="390" y="1348">No client yet.</text>
-<text class="t" x="740" y="1348">#1430</text>
-<path class="l" d="M0 1376.5H800"/>
-<rect class="odd" y="1377" width="800" height="45"/>
-<text class="t b" x="6" y="1396">Google Cloud: Spanner database</text>
-<circle class="dev" cx="283" cy="1391" r="5"/>
-<text class="t" x="293" y="1396">0/2</text>
-<text class="s" x="278" y="1413">checkpoints</text>
-<text class="t" x="390" y="1396">No client yet.</text>
-<text class="t" x="740" y="1396">#1432</text>
-<path class="l" d="M0 1421.5H800"/>
-<text class="t b" x="6" y="1441">AWS: Aurora DSQL database</text>
-<circle class="dev" cx="283" cy="1436" r="5"/>
-<text class="t" x="293" y="1441">0/2</text>
-<text class="s" x="278" y="1458">checkpoints</text>
-<text class="t" x="390" y="1441">No client yet, and no signed sign-in</text>
-<text class="t" x="390" y="1459">tokens for it.</text>
-<text class="t" x="740" y="1441">#1422</text>
-<path class="l" d="M0 1469.5H800"/>
-<rect class="odd" y="1470" width="800" height="66"/>
-<text class="t b" x="6" y="1489">AWS: Lambda@Edge functions</text>
-<text class="t b" x="6" y="1507">beside the CDN</text>
-<circle class="dev" cx="283" cy="1484" r="5"/>
-<text class="t" x="293" y="1489">0/2</text>
-<text class="s" x="278" y="1506">checkpoints</text>
-<text class="t" x="390" y="1489">The Lambda runtime works</text>
-<text class="t" x="390" y="1507">(cloud-serverless); nothing handles</text>
-<text class="t" x="390" y="1525">its CDN events yet.</text>
-<text class="t" x="740" y="1489">#70</text>
+<path class="l" d="M0 1166.5H800"/>
+<rect class="odd" y="1167" width="800" height="48"/>
+<text class="t b" x="6" y="1186">Run a job on a schedule from the</text>
+<text class="t b" x="6" y="1204">cloud</text>
+<circle class="dev" cx="283" cy="1181" r="5"/>
+<text class="t" x="293" y="1186">0/2</text>
+<text class="s" x="278" y="1203">checkpoints</text>
+<text class="t" x="390" y="1186">Schedules run inside one server</text>
+<text class="t" x="390" y="1204">only (backend-jobs).</text>
+<text class="t" x="740" y="1186">#1426</text>
+<path class="l" d="M0 1214.5H800"/>
+<text class="t b" x="6" y="1234">Publish a static site to storage</text>
+<text class="t b" x="6" y="1252">behind a CDN</text>
+<circle class="dev" cx="283" cy="1229" r="5"/>
+<text class="t" x="293" y="1234">0/2</text>
+<text class="s" x="278" y="1251">checkpoints</text>
+<text class="t" x="390" y="1234">Static pages build (ui-ssg); no</text>
+<text class="t" x="390" y="1252">command publishes them.</text>
+<text class="t" x="740" y="1234">#1427</text>
+<path class="l" d="M0 1262.5H800"/>
+<rect class="odd" y="1263" width="800" height="84"/>
+<text class="t b" x="6" y="1282">Send logs and metrics to each</text>
+<text class="t b" x="6" y="1300">cloud's monitoring</text>
+<circle class="dev" cx="283" cy="1277" r="5"/>
+<text class="t" x="293" y="1282">0/2</text>
+<text class="s" x="278" y="1299">checkpoints</text>
+<text class="t" x="390" y="1282">Logs are JSON lines and a metrics</text>
+<text class="t" x="390" y="1300">endpoint exists</text>
+<text class="t" x="390" y="1318">(cloud-health-metrics); nothing</text>
+<text class="t" x="390" y="1336">sends them on.</text>
+<text class="t" x="740" y="1282">#1428</text>
+<path class="l" d="M0 1346.5H800"/>
+<text class="t b" x="6" y="1366">Document and key-value databases</text>
+<text class="t b" x="6" y="1384">of the clouds</text>
+<circle class="dev" cx="283" cy="1361" r="5"/>
+<text class="t" x="293" y="1366">0/2</text>
+<text class="s" x="278" y="1383">checkpoints</text>
+<text class="t" x="390" y="1366">No client yet.</text>
+<text class="t" x="740" y="1366">#1429</text>
+<path class="l" d="M0 1394.5H800"/>
+<rect class="odd" y="1395" width="800" height="48"/>
+<text class="t b" x="6" y="1414">Data warehouses: load rows and</text>
+<text class="t b" x="6" y="1432">run queries</text>
+<circle class="dev" cx="283" cy="1409" r="5"/>
+<text class="t" x="293" y="1414">0/2</text>
+<text class="s" x="278" y="1431">checkpoints</text>
+<text class="t" x="390" y="1414">No client yet.</text>
+<text class="t" x="740" y="1414">#1430</text>
+<path class="l" d="M0 1442.5H800"/>
+<text class="t b" x="6" y="1462">Google Cloud: Spanner database</text>
+<circle class="dev" cx="283" cy="1457" r="5"/>
+<text class="t" x="293" y="1462">0/2</text>
+<text class="s" x="278" y="1479">checkpoints</text>
+<text class="t" x="390" y="1462">No client yet.</text>
+<text class="t" x="740" y="1462">#1432</text>
+<path class="l" d="M0 1487.5H800"/>
+<rect class="odd" y="1488" width="800" height="48"/>
+<text class="t b" x="6" y="1507">AWS: Aurora DSQL database</text>
+<circle class="dev" cx="283" cy="1502" r="5"/>
+<text class="t" x="293" y="1507">0/2</text>
+<text class="s" x="278" y="1524">checkpoints</text>
+<text class="t" x="390" y="1507">No client yet, and no signed sign-in</text>
+<text class="t" x="390" y="1525">tokens for it.</text>
+<text class="t" x="740" y="1507">#1422</text>
 <path class="l" d="M0 1535.5H800"/>
 <text class="t b" x="6" y="1555">Azure: sign in with Entra ID</text>
 <circle class="dev" cx="283" cy="1550" r="5"/>
