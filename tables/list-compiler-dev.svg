@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1218" viewBox="0 0 800 1218" role="img"><title>Compiler: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1218"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1308" viewBox="0 0 800 1308" role="img"><title>Compiler: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1308"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -31,128 +31,134 @@
 <text class="t" x="390" y="205">on macOS and Windows</text>
 <text class="t" x="740" y="115">#779</text>
 <path class="l" d="M0 215.5H800"/>
-<text class="t b" x="6" y="235">Bootstrap the compiler from source</text>
-<text class="t b" x="6" y="253">and get the same bytes</text>
+<text class="t b" x="6" y="235">Download a prebuilt compiler and</text>
+<text class="t b" x="6" y="253">checker</text>
 <circle class="dev" cx="283" cy="230" r="5"/>
-<text class="t" x="293" y="235">0/2</text>
+<text class="t" x="293" y="235">3/9</text>
 <text class="s" x="278" y="252">checkpoints</text>
-<text class="t" x="390" y="235">Two machines got the same bytes</text>
-<text class="t" x="390" y="253">from source at 163b03906</text>
-<text class="t" x="390" y="271">(rattle/docs/bootstrap-linux.md).</text>
-<text class="t" x="390" y="289">The weekly bootstrap.yml now</text>
-<text class="t" x="390" y="307">builds it twice and compares the</text>
-<text class="t" x="390" y="325">bytes. It stays No until that has</text>
-<text class="t" x="390" y="343">passed once.</text>
-<text class="t" x="740" y="235">#233</text>
+<text class="t" x="390" y="235">Left: the release key set by the</text>
+<text class="t" x="390" y="253">owner; the notices of everything</text>
+<text class="t" x="390" y="271">linked into the compiler in the</text>
+<text class="t" x="390" y="289">package; a published release;</text>
+<text class="t" x="390" y="307">macOS - a package once the</text>
+<text class="t" x="390" y="325">compiler runs there; the checker in</text>
+<text class="t" x="390" y="343">the package; package managers</text>
+<text class="t" x="740" y="235">#1371</text>
 <path class="l" d="M0 353.5H800"/>
-<rect class="odd" y="354" width="800" height="48"/>
-<text class="t b" x="6" y="373">Download a prebuilt compiler and</text>
-<text class="t b" x="6" y="391">checker</text>
+<rect class="odd" y="354" width="800" height="138"/>
+<text class="t b" x="6" y="373">Bootstrap the compiler from source</text>
+<text class="t b" x="6" y="391">and get the same bytes</text>
 <circle class="dev" cx="283" cy="368" r="5"/>
 <text class="t" x="293" y="373">0/2</text>
 <text class="s" x="278" y="390">checkpoints</text>
-<text class="t" x="390" y="373">Not finished</text>
-<text class="t" x="740" y="373">#1371</text>
-<path class="l" d="M0 401.5H800"/>
-<text class="t b" x="6" y="421">Build a library that C can link:</text>
-<text class="t b" x="6" y="439">shared and static</text>
-<circle class="dev" cx="283" cy="416" r="5"/>
-<text class="t" x="293" y="421">0/2</text>
-<text class="s" x="278" y="438">checkpoints</text>
-<text class="t" x="390" y="421">On x86-64 Linux,</text>
-<text class="t" x="390" y="439">rattle_shared_library makes a .so,</text>
-<text class="t" x="390" y="457">and rattle_static_library or `rattle</text>
-<text class="t" x="390" y="475">archive` an .a. There is no .dylib or</text>
-<text class="t" x="390" y="493">.dll, and cargo-rattle can't ask for</text>
-<text class="t" x="390" y="511">either.</text>
-<text class="t" x="740" y="421">#1363</text>
-<path class="l" d="M0 521.5H800"/>
-<rect class="odd" y="522" width="800" height="48"/>
-<text class="t b" x="6" y="541">Link-time optimization across</text>
-<text class="t b" x="6" y="559">crates</text>
-<circle class="dev" cx="283" cy="536" r="5"/>
-<text class="t" x="293" y="541">0/2</text>
-<text class="s" x="278" y="558">checkpoints</text>
-<text class="t" x="390" y="541">Each unit is optimized by itself.</text>
-<text class="t" x="740" y="541">#1364</text>
-<path class="l" d="M0 569.5H800"/>
-<text class="t b" x="6" y="589">Profile-guided optimization</text>
-<circle class="dev" cx="283" cy="584" r="5"/>
-<text class="t" x="293" y="589">0/2</text>
-<text class="s" x="278" y="606">checkpoints</text>
-<text class="t" x="390" y="589">There is no way to record a profile</text>
-<text class="t" x="390" y="607">or to use one.</text>
-<text class="t" x="740" y="589">#1364</text>
-<path class="l" d="M0 617.5H800"/>
-<rect class="odd" y="618" width="800" height="120"/>
-<text class="t b" x="6" y="637">Debug information: line tables and</text>
-<text class="t b" x="6" y="655">unwind tables</text>
-<circle class="dev" cx="283" cy="632" r="5"/>
-<text class="t" x="293" y="637">0/2</text>
-<text class="s" x="278" y="654">checkpoints</text>
-<text class="t" x="390" y="637">REFERENCE.md: `rattle build</text>
-<text class="t" x="390" y="655">--unproved -g` maps each function</text>
-<text class="t" x="390" y="673">to the line of its `fn`, but not the</text>
-<text class="t" x="390" y="691">statements inside; no unwind</text>
-<text class="t" x="390" y="709">tables, and proved builds have no</text>
-<text class="t" x="390" y="727">line tables.</text>
-<text class="t" x="740" y="637">#234</text>
-<path class="l" d="M0 737.5H800"/>
-<text class="t b" x="6" y="757">Machine-readable diagnostics for</text>
-<text class="t b" x="6" y="775">tools and agents</text>
-<circle class="dev" cx="283" cy="752" r="5"/>
-<text class="t" x="293" y="757">0/2</text>
-<text class="s" x="278" y="774">checkpoints</text>
-<text class="t" x="390" y="757">Not finished</text>
-<text class="t" x="740" y="757">#127</text>
-<path class="l" d="M0 785.5H800"/>
-<rect class="odd" y="786" width="800" height="48"/>
-<text class="t b" x="6" y="805">A stack overflow prints a message</text>
-<text class="t b" x="6" y="823">instead of a bare trap</text>
-<circle class="dev" cx="283" cy="800" r="5"/>
-<text class="t" x="293" y="805">0/2</text>
-<text class="s" x="278" y="822">checkpoints</text>
-<text class="t" x="390" y="805">Not finished</text>
-<text class="t" x="740" y="805">#126</text>
-<path class="l" d="M0 833.5H800"/>
-<text class="t b" x="6" y="853">Large return values as cheap as in</text>
-<text class="t b" x="6" y="871">Rust</text>
-<circle class="dev" cx="283" cy="848" r="5"/>
-<text class="t" x="293" y="853">0/2</text>
-<text class="s" x="278" y="870">checkpoints</text>
-<text class="t" x="390" y="853">Large inline return values cost</text>
-<text class="t" x="390" y="871">about 2.5x in a router hot path.</text>
-<text class="t" x="740" y="853">#95</text>
-<path class="l" d="M0 881.5H800"/>
-<rect class="odd" y="882" width="800" height="336"/>
-<text class="t b" x="6" y="901">Warnings and lint levels</text>
-<circle class="dev" cx="283" cy="896" r="5"/>
-<text class="t" x="293" y="901">0/2</text>
-<text class="s" x="278" y="918">checkpoints</text>
-<text class="t" x="390" y="901">`rattle lint` finds unused variables,</text>
-<text class="t" x="390" y="919">parameters, private items, imports</text>
-<text class="t" x="390" y="937">and `mut`, and an unused Result or</text>
-<text class="t" x="390" y="955">#[must_use] of a function of the</text>
-<text class="t" x="390" y="973">same crate, and a use of the</text>
-<text class="t" x="390" y="991">crate's own deprecated items. It</text>
-<text class="t" x="390" y="1009">obeys allow, warn, deny, forbid and</text>
-<text class="t" x="390" y="1027">expect, and reports an unfulfilled</text>
-<text class="t" x="390" y="1045">#[expect] of unused_variables and</text>
-<text class="t" x="390" y="1063">unused_mut where it can be sure.</text>
-<text class="t" x="390" y="1081">Still missing: warnings from an</text>
-<text class="t" x="390" y="1099">ordinary build, an unused result or a</text>
-<text class="t" x="390" y="1117">deprecated item of another crate,</text>
-<text class="t" x="390" y="1135">#[must_use] on a type, a</text>
-<text class="t" x="390" y="1153">deprecated field or method that</text>
-<text class="t" x="390" y="1171">needs types, unreachable code, and</text>
-<text class="t" x="390" y="1189">an unfulfilled #[expect] of any other</text>
-<text class="t" x="390" y="1207">lint.</text>
-<text class="t" x="740" y="901">#878</text>
-<path class="l" d="M0 1217.5H800"/>
-<path class="l" d="M0.5 0V1218"/>
-<path class="l" d="M272 0V1218"/>
-<path class="l" d="M384 0V1218"/>
-<path class="l" d="M640 0V1218"/>
-<path class="l" d="M734 0V1218"/>
-<path class="l" d="M799.5 0V1218"/>
+<text class="t" x="390" y="373">Two machines got the same bytes</text>
+<text class="t" x="390" y="391">from source at 163b03906</text>
+<text class="t" x="390" y="409">(rattle/docs/bootstrap-linux.md).</text>
+<text class="t" x="390" y="427">The weekly bootstrap.yml now</text>
+<text class="t" x="390" y="445">builds it twice and compares the</text>
+<text class="t" x="390" y="463">bytes. It stays No until that has</text>
+<text class="t" x="390" y="481">passed once.</text>
+<text class="t" x="740" y="373">#233</text>
+<path class="l" d="M0 491.5H800"/>
+<text class="t b" x="6" y="511">Build a library that C can link:</text>
+<text class="t b" x="6" y="529">shared and static</text>
+<circle class="dev" cx="283" cy="506" r="5"/>
+<text class="t" x="293" y="511">0/2</text>
+<text class="s" x="278" y="528">checkpoints</text>
+<text class="t" x="390" y="511">On x86-64 Linux,</text>
+<text class="t" x="390" y="529">rattle_shared_library makes a .so,</text>
+<text class="t" x="390" y="547">and rattle_static_library or `rattle</text>
+<text class="t" x="390" y="565">archive` an .a. There is no .dylib or</text>
+<text class="t" x="390" y="583">.dll, and cargo-rattle can't ask for</text>
+<text class="t" x="390" y="601">either.</text>
+<text class="t" x="740" y="511">#1363</text>
+<path class="l" d="M0 611.5H800"/>
+<rect class="odd" y="612" width="800" height="48"/>
+<text class="t b" x="6" y="631">Link-time optimization across</text>
+<text class="t b" x="6" y="649">crates</text>
+<circle class="dev" cx="283" cy="626" r="5"/>
+<text class="t" x="293" y="631">0/2</text>
+<text class="s" x="278" y="648">checkpoints</text>
+<text class="t" x="390" y="631">Each unit is optimized by itself.</text>
+<text class="t" x="740" y="631">#1364</text>
+<path class="l" d="M0 659.5H800"/>
+<text class="t b" x="6" y="679">Profile-guided optimization</text>
+<circle class="dev" cx="283" cy="674" r="5"/>
+<text class="t" x="293" y="679">0/2</text>
+<text class="s" x="278" y="696">checkpoints</text>
+<text class="t" x="390" y="679">There is no way to record a profile</text>
+<text class="t" x="390" y="697">or to use one.</text>
+<text class="t" x="740" y="679">#1364</text>
+<path class="l" d="M0 707.5H800"/>
+<rect class="odd" y="708" width="800" height="120"/>
+<text class="t b" x="6" y="727">Debug information: line tables and</text>
+<text class="t b" x="6" y="745">unwind tables</text>
+<circle class="dev" cx="283" cy="722" r="5"/>
+<text class="t" x="293" y="727">0/2</text>
+<text class="s" x="278" y="744">checkpoints</text>
+<text class="t" x="390" y="727">REFERENCE.md: `rattle build</text>
+<text class="t" x="390" y="745">--unproved -g` maps each function</text>
+<text class="t" x="390" y="763">to the line of its `fn`, but not the</text>
+<text class="t" x="390" y="781">statements inside; no unwind</text>
+<text class="t" x="390" y="799">tables, and proved builds have no</text>
+<text class="t" x="390" y="817">line tables.</text>
+<text class="t" x="740" y="727">#234</text>
+<path class="l" d="M0 827.5H800"/>
+<text class="t b" x="6" y="847">Machine-readable diagnostics for</text>
+<text class="t b" x="6" y="865">tools and agents</text>
+<circle class="dev" cx="283" cy="842" r="5"/>
+<text class="t" x="293" y="847">0/2</text>
+<text class="s" x="278" y="864">checkpoints</text>
+<text class="t" x="390" y="847">Not finished</text>
+<text class="t" x="740" y="847">#127</text>
+<path class="l" d="M0 875.5H800"/>
+<rect class="odd" y="876" width="800" height="48"/>
+<text class="t b" x="6" y="895">A stack overflow prints a message</text>
+<text class="t b" x="6" y="913">instead of a bare trap</text>
+<circle class="dev" cx="283" cy="890" r="5"/>
+<text class="t" x="293" y="895">0/2</text>
+<text class="s" x="278" y="912">checkpoints</text>
+<text class="t" x="390" y="895">Not finished</text>
+<text class="t" x="740" y="895">#126</text>
+<path class="l" d="M0 923.5H800"/>
+<text class="t b" x="6" y="943">Large return values as cheap as in</text>
+<text class="t b" x="6" y="961">Rust</text>
+<circle class="dev" cx="283" cy="938" r="5"/>
+<text class="t" x="293" y="943">0/2</text>
+<text class="s" x="278" y="960">checkpoints</text>
+<text class="t" x="390" y="943">Large inline return values cost</text>
+<text class="t" x="390" y="961">about 2.5x in a router hot path.</text>
+<text class="t" x="740" y="943">#95</text>
+<path class="l" d="M0 971.5H800"/>
+<rect class="odd" y="972" width="800" height="336"/>
+<text class="t b" x="6" y="991">Warnings and lint levels</text>
+<circle class="dev" cx="283" cy="986" r="5"/>
+<text class="t" x="293" y="991">0/2</text>
+<text class="s" x="278" y="1008">checkpoints</text>
+<text class="t" x="390" y="991">`rattle lint` finds unused variables,</text>
+<text class="t" x="390" y="1009">parameters, private items, imports</text>
+<text class="t" x="390" y="1027">and `mut`, and an unused Result or</text>
+<text class="t" x="390" y="1045">#[must_use] of a function of the</text>
+<text class="t" x="390" y="1063">same crate, and a use of the</text>
+<text class="t" x="390" y="1081">crate's own deprecated items. It</text>
+<text class="t" x="390" y="1099">obeys allow, warn, deny, forbid and</text>
+<text class="t" x="390" y="1117">expect, and reports an unfulfilled</text>
+<text class="t" x="390" y="1135">#[expect] of unused_variables and</text>
+<text class="t" x="390" y="1153">unused_mut where it can be sure.</text>
+<text class="t" x="390" y="1171">Still missing: warnings from an</text>
+<text class="t" x="390" y="1189">ordinary build, an unused result or a</text>
+<text class="t" x="390" y="1207">deprecated item of another crate,</text>
+<text class="t" x="390" y="1225">#[must_use] on a type, a</text>
+<text class="t" x="390" y="1243">deprecated field or method that</text>
+<text class="t" x="390" y="1261">needs types, unreachable code, and</text>
+<text class="t" x="390" y="1279">an unfulfilled #[expect] of any other</text>
+<text class="t" x="390" y="1297">lint.</text>
+<text class="t" x="740" y="991">#878</text>
+<path class="l" d="M0 1307.5H800"/>
+<path class="l" d="M0.5 0V1308"/>
+<path class="l" d="M272 0V1308"/>
+<path class="l" d="M384 0V1308"/>
+<path class="l" d="M640 0V1308"/>
+<path class="l" d="M734 0V1308"/>
+<path class="l" d="M799.5 0V1308"/>
 </svg>
