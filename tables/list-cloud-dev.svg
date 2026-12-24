@@ -6,223 +6,224 @@
 <text class="t b" font-size="13" x="646" y="19">Done on</text>
 <text class="t b" font-size="13" x="740" y="19">Issue</text>
 <path class="l" d="M0 29.5H800"/>
-<text class="t b" x="6" y="49">AWS: read and write S3 with</text>
-<text class="t b" x="6" y="67">signed requests from a Rattle</text>
-<text class="t b" x="6" y="85">server</text>
+<text class="t b" x="6" y="49">Google Cloud: read and write Cloud</text>
+<text class="t b" x="6" y="67">Storage from a Rattle server</text>
 <circle class="dev" cx="283" cy="44" r="5"/>
 <text class="t" x="293" y="49">3/4</text>
 <text class="s" x="278" y="66">checkpoints</text>
-<text class="t" x="390" y="49">Left: a run against AWS</text>
-<text class="t" x="740" y="49">#1416</text>
-<path class="l" d="M0 95.5H800"/>
-<rect class="odd" y="96" width="800" height="48"/>
-<text class="t b" x="6" y="115">Oracle Cloud: read and write Object</text>
-<text class="t b" x="6" y="133">Storage</text>
-<circle class="dev" cx="283" cy="110" r="5"/>
-<text class="t" x="293" y="115">2/3</text>
-<text class="s" x="278" y="132">checkpoints</text>
-<text class="t" x="390" y="115">Left: a run against Oracle Cloud</text>
-<text class="t" x="740" y="115">#1416</text>
+<text class="t" x="390" y="49">Left: a run that stores and reads an</text>
+<text class="t" x="390" y="67">object in a real bucket</text>
+<text class="t" x="740" y="49">#1417</text>
+<path class="l" d="M0 77.5H800"/>
+<rect class="odd" y="78" width="800" height="66"/>
+<text class="t b" x="6" y="97">AWS: read and write S3 with</text>
+<text class="t b" x="6" y="115">signed requests from a Rattle</text>
+<text class="t b" x="6" y="133">server</text>
+<circle class="dev" cx="283" cy="92" r="5"/>
+<text class="t" x="293" y="97">3/4</text>
+<text class="s" x="278" y="114">checkpoints</text>
+<text class="t" x="390" y="97">Left: a run against AWS</text>
+<text class="t" x="740" y="97">#1416</text>
 <path class="l" d="M0 143.5H800"/>
-<text class="t b" x="6" y="163">Backblaze: read and write B2</text>
-<text class="t b" x="6" y="181">storage</text>
+<text class="t b" x="6" y="163">Oracle Cloud: read and write Object</text>
+<text class="t b" x="6" y="181">Storage</text>
 <circle class="dev" cx="283" cy="158" r="5"/>
 <text class="t" x="293" y="163">2/3</text>
 <text class="s" x="278" y="180">checkpoints</text>
-<text class="t" x="390" y="163">Left: a run against Backblaze</text>
+<text class="t" x="390" y="163">Left: a run against Oracle Cloud</text>
 <text class="t" x="740" y="163">#1416</text>
 <path class="l" d="M0 191.5H800"/>
-<rect class="odd" y="192" width="800" height="84"/>
-<text class="t b" x="6" y="211">The Kubernetes deploy file run on</text>
-<text class="t b" x="6" y="229">GKE, EKS, AKS and OKE</text>
+<rect class="odd" y="192" width="800" height="48"/>
+<text class="t b" x="6" y="211">Backblaze: read and write B2</text>
+<text class="t b" x="6" y="229">storage</text>
 <circle class="dev" cx="283" cy="206" r="5"/>
-<text class="t" x="293" y="211">1/5</text>
+<text class="t" x="293" y="211">2/3</text>
 <text class="s" x="278" y="228">checkpoints</text>
-<text class="t" x="390" y="211">Left: Google Cloud - a run on GKE;</text>
-<text class="t" x="390" y="229">AWS - a run on EKS; Azure - a run</text>
-<text class="t" x="390" y="247">on AKS; Oracle Cloud - a run on</text>
-<text class="t" x="390" y="265">OKE</text>
-<text class="t" x="740" y="211">#1423</text>
-<path class="l" d="M0 275.5H800"/>
-<text class="t b" x="6" y="295">Google Cloud: serverless functions</text>
-<circle class="dev" cx="283" cy="290" r="5"/>
-<text class="t" x="293" y="295">1/2</text>
-<text class="s" x="278" y="312">checkpoints</text>
-<text class="t" x="390" y="295">Left: a run on Cloud Run</text>
-<text class="t" x="740" y="295">#1421</text>
-<path class="l" d="M0 320.5H800"/>
-<rect class="odd" y="321" width="800" height="48"/>
-<text class="t b" x="6" y="340">Azure: serverless functions</text>
-<circle class="dev" cx="283" cy="335" r="5"/>
-<text class="t" x="293" y="340">1/2</text>
-<text class="s" x="278" y="357">checkpoints</text>
-<text class="t" x="390" y="340">Left: a run in the Azure Functions</text>
-<text class="t" x="390" y="358">host</text>
-<text class="t" x="740" y="340">#1421</text>
+<text class="t" x="390" y="211">Left: a run against Backblaze</text>
+<text class="t" x="740" y="211">#1416</text>
+<path class="l" d="M0 239.5H800"/>
+<text class="t b" x="6" y="259">The Kubernetes deploy file run on</text>
+<text class="t b" x="6" y="277">GKE, EKS, AKS and OKE</text>
+<circle class="dev" cx="283" cy="254" r="5"/>
+<text class="t" x="293" y="259">1/5</text>
+<text class="s" x="278" y="276">checkpoints</text>
+<text class="t" x="390" y="259">Left: Google Cloud - a run on GKE;</text>
+<text class="t" x="390" y="277">AWS - a run on EKS; Azure - a run</text>
+<text class="t" x="390" y="295">on AKS; Oracle Cloud - a run on</text>
+<text class="t" x="390" y="313">OKE</text>
+<text class="t" x="740" y="259">#1423</text>
+<path class="l" d="M0 323.5H800"/>
+<rect class="odd" y="324" width="800" height="45"/>
+<text class="t b" x="6" y="343">Google Cloud: serverless functions</text>
+<circle class="dev" cx="283" cy="338" r="5"/>
+<text class="t" x="293" y="343">1/2</text>
+<text class="s" x="278" y="360">checkpoints</text>
+<text class="t" x="390" y="343">Left: a run on Cloud Run</text>
+<text class="t" x="740" y="343">#1421</text>
 <path class="l" d="M0 368.5H800"/>
-<text class="t b" x="6" y="388">Oracle Cloud: serverless functions</text>
+<text class="t b" x="6" y="388">Azure: serverless functions</text>
 <circle class="dev" cx="283" cy="383" r="5"/>
 <text class="t" x="293" y="388">1/2</text>
 <text class="s" x="278" y="405">checkpoints</text>
-<text class="t" x="390" y="388">Left: a run on Oracle Cloud</text>
+<text class="t" x="390" y="388">Left: a run in the Azure Functions</text>
+<text class="t" x="390" y="406">host</text>
 <text class="t" x="740" y="388">#1421</text>
-<path class="l" d="M0 413.5H800"/>
-<rect class="odd" y="414" width="800" height="102"/>
-<text class="t b" x="6" y="433">Managed Postgres on each cloud,</text>
-<text class="t b" x="6" y="451">over TLS</text>
-<circle class="dev" cx="283" cy="428" r="5"/>
-<text class="t" x="293" y="433">2/6</text>
-<text class="s" x="278" y="450">checkpoints</text>
-<text class="t" x="390" y="433">Left: Google Cloud - a run against</text>
-<text class="t" x="390" y="451">Cloud SQL; AWS - a run against</text>
-<text class="t" x="390" y="469">RDS; Azure - a run against Azure</text>
-<text class="t" x="390" y="487">Database; Oracle Cloud - a run</text>
-<text class="t" x="390" y="505">against OCI PostgreSQL</text>
-<text class="t" x="740" y="433">#1422</text>
-<path class="l" d="M0 515.5H800"/>
-<text class="t b" x="6" y="535">Push images to each cloud's own</text>
-<text class="t b" x="6" y="553">registry</text>
-<circle class="dev" cx="283" cy="530" r="5"/>
-<text class="t" x="293" y="535">2/4</text>
-<text class="s" x="278" y="552">checkpoints</text>
-<text class="t" x="390" y="535">Left: a real run for each cloud that</text>
-<text class="t" x="390" y="553">is linked in the pull request; Oracle</text>
-<text class="t" x="390" y="571">Cloud</text>
-<text class="t" x="740" y="535">#1424</text>
-<path class="l" d="M0 581.5H800"/>
-<rect class="odd" y="582" width="800" height="66"/>
-<text class="t b" x="6" y="601">Read secrets from each cloud's</text>
-<text class="t b" x="6" y="619">secret store</text>
-<circle class="dev" cx="283" cy="596" r="5"/>
-<text class="t" x="293" y="601">2/4</text>
-<text class="s" x="278" y="618">checkpoints</text>
-<text class="t" x="390" y="601">Left: a run that reads a real secret</text>
-<text class="t" x="390" y="619">in each cloud; keys and tokens from</text>
-<text class="t" x="390" y="637">the metadata service</text>
-<text class="t" x="740" y="601">#1425</text>
-<path class="l" d="M0 647.5H800"/>
-<text class="t b" x="6" y="667">Deploy from GitHub Actions to each</text>
-<text class="t b" x="6" y="685">cloud</text>
-<circle class="dev" cx="283" cy="662" r="5"/>
-<text class="t" x="293" y="667">2/4</text>
-<text class="s" x="278" y="684">checkpoints</text>
-<text class="t" x="390" y="667">Left: a real run for each cloud that</text>
-<text class="t" x="390" y="685">is linked in the pull request; Oracle</text>
-<text class="t" x="390" y="703">Cloud</text>
-<text class="t" x="740" y="667">#1424</text>
-<path class="l" d="M0 713.5H800"/>
-<rect class="odd" y="714" width="800" height="66"/>
-<text class="t b" x="6" y="733">Describe the whole setup as code</text>
-<circle class="dev" cx="283" cy="728" r="5"/>
-<text class="t" x="293" y="733">2/4</text>
-<text class="s" x="278" y="750">checkpoints</text>
-<text class="t" x="390" y="733">Left: a run that makes the setup in</text>
-<text class="t" x="390" y="751">a real project; a setup for the other</text>
-<text class="t" x="390" y="769">clouds</text>
-<text class="t" x="740" y="733">#1423</text>
-<path class="l" d="M0 779.5H800"/>
-<text class="t b" x="6" y="799">AWS: Lambda@Edge functions</text>
-<text class="t b" x="6" y="817">beside the CDN</text>
-<circle class="dev" cx="283" cy="794" r="5"/>
-<text class="t" x="293" y="799">3/6</text>
-<text class="s" x="278" y="816">checkpoints</text>
-<text class="t" x="390" y="799">Left: a run on the real service;</text>
-<text class="t" x="390" y="817">another bucket as the origin; the</text>
-<text class="t" x="390" y="835">deploy file</text>
-<text class="t" x="740" y="799">#70</text>
-<path class="l" d="M0 845.5H800"/>
-<rect class="odd" y="846" width="800" height="48"/>
-<text class="t b" x="6" y="865">Cloudflare: read and write R2</text>
-<text class="t b" x="6" y="883">storage</text>
-<circle class="dev" cx="283" cy="860" r="5"/>
-<text class="t" x="293" y="865">2/3</text>
-<text class="s" x="278" y="882">checkpoints</text>
-<text class="t" x="390" y="865">Left: a run against Cloudflare</text>
-<text class="t" x="740" y="865">#1416</text>
-<path class="l" d="M0 893.5H800"/>
-<text class="t b" x="6" y="913">Publish signed images to a registry</text>
-<circle class="dev" cx="283" cy="908" r="5"/>
-<text class="t" x="293" y="913">0/2</text>
-<text class="s" x="278" y="930">checkpoints</text>
-<text class="t" x="390" y="913">Publishing needs the owner's</text>
-<text class="t" x="390" y="931">approval; nothing is pushed today.</text>
-<text class="t" x="740" y="913">#285</text>
-<path class="l" d="M0 941.5H800"/>
-<rect class="odd" y="942" width="800" height="66"/>
-<text class="t b" x="6" y="961">Google Cloud: read and write Cloud</text>
-<text class="t b" x="6" y="979">Storage from a Rattle server</text>
-<circle class="dev" cx="283" cy="956" r="5"/>
-<text class="t" x="293" y="961">0/2</text>
-<text class="s" x="278" y="978">checkpoints</text>
-<text class="t" x="390" y="961">The Cloud Run deploy file works</text>
-<text class="t" x="390" y="979">(cloud-deploy-templates); no</text>
-<text class="t" x="390" y="997">storage client yet.</text>
-<text class="t" x="740" y="961">#1417</text>
-<path class="l" d="M0 1007.5H800"/>
-<text class="t b" x="6" y="1027">Azure: a deploy file for Container</text>
-<text class="t b" x="6" y="1045">Apps</text>
-<circle class="dev" cx="283" cy="1022" r="5"/>
-<text class="t" x="293" y="1027">0/2</text>
-<text class="s" x="278" y="1044">checkpoints</text>
-<text class="t" x="390" y="1027">No Azure deploy file yet.</text>
-<text class="t" x="740" y="1027">#70</text>
+<path class="l" d="M0 416.5H800"/>
+<rect class="odd" y="417" width="800" height="45"/>
+<text class="t b" x="6" y="436">Oracle Cloud: serverless functions</text>
+<circle class="dev" cx="283" cy="431" r="5"/>
+<text class="t" x="293" y="436">1/2</text>
+<text class="s" x="278" y="453">checkpoints</text>
+<text class="t" x="390" y="436">Left: a run on Oracle Cloud</text>
+<text class="t" x="740" y="436">#1421</text>
+<path class="l" d="M0 461.5H800"/>
+<text class="t b" x="6" y="481">Managed Postgres on each cloud,</text>
+<text class="t b" x="6" y="499">over TLS</text>
+<circle class="dev" cx="283" cy="476" r="5"/>
+<text class="t" x="293" y="481">2/6</text>
+<text class="s" x="278" y="498">checkpoints</text>
+<text class="t" x="390" y="481">Left: Google Cloud - a run against</text>
+<text class="t" x="390" y="499">Cloud SQL; AWS - a run against</text>
+<text class="t" x="390" y="517">RDS; Azure - a run against Azure</text>
+<text class="t" x="390" y="535">Database; Oracle Cloud - a run</text>
+<text class="t" x="390" y="553">against OCI PostgreSQL</text>
+<text class="t" x="740" y="481">#1422</text>
+<path class="l" d="M0 563.5H800"/>
+<rect class="odd" y="564" width="800" height="66"/>
+<text class="t b" x="6" y="583">Push images to each cloud's own</text>
+<text class="t b" x="6" y="601">registry</text>
+<circle class="dev" cx="283" cy="578" r="5"/>
+<text class="t" x="293" y="583">2/4</text>
+<text class="s" x="278" y="600">checkpoints</text>
+<text class="t" x="390" y="583">Left: a real run for each cloud that</text>
+<text class="t" x="390" y="601">is linked in the pull request; Oracle</text>
+<text class="t" x="390" y="619">Cloud</text>
+<text class="t" x="740" y="583">#1424</text>
+<path class="l" d="M0 629.5H800"/>
+<text class="t b" x="6" y="649">Read secrets from each cloud's</text>
+<text class="t b" x="6" y="667">secret store</text>
+<circle class="dev" cx="283" cy="644" r="5"/>
+<text class="t" x="293" y="649">2/4</text>
+<text class="s" x="278" y="666">checkpoints</text>
+<text class="t" x="390" y="649">Left: a run that reads a real secret</text>
+<text class="t" x="390" y="667">in each cloud; keys and tokens from</text>
+<text class="t" x="390" y="685">the metadata service</text>
+<text class="t" x="740" y="649">#1425</text>
+<path class="l" d="M0 695.5H800"/>
+<rect class="odd" y="696" width="800" height="48"/>
+<text class="t b" x="6" y="715">Message queues: send and receive</text>
+<text class="t b" x="6" y="733">jobs</text>
+<circle class="dev" cx="283" cy="710" r="5"/>
+<text class="t" x="293" y="715">1/3</text>
+<text class="s" x="278" y="732">checkpoints</text>
+<text class="t" x="390" y="715">Left: a run against a real queue; the</text>
+<text class="t" x="390" y="733">queues of the other clouds</text>
+<text class="t" x="740" y="715">#1426</text>
+<path class="l" d="M0 743.5H800"/>
+<text class="t b" x="6" y="763">Run a job on a schedule from the</text>
+<text class="t b" x="6" y="781">cloud</text>
+<circle class="dev" cx="283" cy="758" r="5"/>
+<text class="t" x="293" y="763">1/3</text>
+<text class="s" x="278" y="780">checkpoints</text>
+<text class="t" x="390" y="763">Left: a run with a job of the real</text>
+<text class="t" x="390" y="781">scheduler; the schedulers of the</text>
+<text class="t" x="390" y="799">other clouds</text>
+<text class="t" x="740" y="763">#1426</text>
+<path class="l" d="M0 809.5H800"/>
+<rect class="odd" y="810" width="800" height="48"/>
+<text class="t b" x="6" y="829">Publish a static site to storage</text>
+<text class="t b" x="6" y="847">behind a CDN</text>
+<circle class="dev" cx="283" cy="824" r="5"/>
+<text class="t" x="293" y="829">2/3</text>
+<text class="s" x="278" y="846">checkpoints</text>
+<text class="t" x="390" y="829">Left: a run that publishes a site to</text>
+<text class="t" x="390" y="847">a real bucket behind a CDN</text>
+<text class="t" x="740" y="829">#1427</text>
+<path class="l" d="M0 857.5H800"/>
+<text class="t b" x="6" y="877">Deploy from GitHub Actions to each</text>
+<text class="t b" x="6" y="895">cloud</text>
+<circle class="dev" cx="283" cy="872" r="5"/>
+<text class="t" x="293" y="877">2/4</text>
+<text class="s" x="278" y="894">checkpoints</text>
+<text class="t" x="390" y="877">Left: a real run for each cloud that</text>
+<text class="t" x="390" y="895">is linked in the pull request; Oracle</text>
+<text class="t" x="390" y="913">Cloud</text>
+<text class="t" x="740" y="877">#1424</text>
+<path class="l" d="M0 923.5H800"/>
+<rect class="odd" y="924" width="800" height="66"/>
+<text class="t b" x="6" y="943">Describe the whole setup as code</text>
+<circle class="dev" cx="283" cy="938" r="5"/>
+<text class="t" x="293" y="943">2/4</text>
+<text class="s" x="278" y="960">checkpoints</text>
+<text class="t" x="390" y="943">Left: a run that makes the setup in</text>
+<text class="t" x="390" y="961">a real project; a setup for the other</text>
+<text class="t" x="390" y="979">clouds</text>
+<text class="t" x="740" y="943">#1423</text>
+<path class="l" d="M0 989.5H800"/>
+<text class="t b" x="6" y="1009">AWS: Lambda@Edge functions</text>
+<text class="t b" x="6" y="1027">beside the CDN</text>
+<circle class="dev" cx="283" cy="1004" r="5"/>
+<text class="t" x="293" y="1009">3/6</text>
+<text class="s" x="278" y="1026">checkpoints</text>
+<text class="t" x="390" y="1009">Left: a run on the real service;</text>
+<text class="t" x="390" y="1027">another bucket as the origin; the</text>
+<text class="t" x="390" y="1045">deploy file</text>
+<text class="t" x="740" y="1009">#70</text>
 <path class="l" d="M0 1055.5H800"/>
-<rect class="odd" y="1056" width="800" height="45"/>
-<text class="t b" x="6" y="1075">Azure: read and write Blob Storage</text>
+<rect class="odd" y="1056" width="800" height="48"/>
+<text class="t b" x="6" y="1075">Cloudflare: read and write R2</text>
+<text class="t b" x="6" y="1093">storage</text>
 <circle class="dev" cx="283" cy="1070" r="5"/>
-<text class="t" x="293" y="1075">0/2</text>
+<text class="t" x="293" y="1075">2/3</text>
 <text class="s" x="278" y="1092">checkpoints</text>
-<text class="t" x="390" y="1075">No Azure storage client yet.</text>
-<text class="t" x="740" y="1075">#70</text>
-<path class="l" d="M0 1100.5H800"/>
-<text class="t b" x="6" y="1120">Message queues: send and receive</text>
-<text class="t b" x="6" y="1138">jobs</text>
-<circle class="dev" cx="283" cy="1115" r="5"/>
-<text class="t" x="293" y="1120">0/2</text>
-<text class="s" x="278" y="1137">checkpoints</text>
-<text class="t" x="390" y="1120">Background jobs run inside one</text>
-<text class="t" x="390" y="1138">server (backend-jobs); no queue</text>
-<text class="t" x="390" y="1156">client yet.</text>
-<text class="t" x="740" y="1120">#1426</text>
-<path class="l" d="M0 1166.5H800"/>
-<rect class="odd" y="1167" width="800" height="48"/>
-<text class="t b" x="6" y="1186">Run a job on a schedule from the</text>
-<text class="t b" x="6" y="1204">cloud</text>
-<circle class="dev" cx="283" cy="1181" r="5"/>
-<text class="t" x="293" y="1186">0/2</text>
-<text class="s" x="278" y="1203">checkpoints</text>
-<text class="t" x="390" y="1186">Schedules run inside one server</text>
-<text class="t" x="390" y="1204">only (backend-jobs).</text>
-<text class="t" x="740" y="1186">#1426</text>
-<path class="l" d="M0 1214.5H800"/>
-<text class="t b" x="6" y="1234">Publish a static site to storage</text>
-<text class="t b" x="6" y="1252">behind a CDN</text>
-<circle class="dev" cx="283" cy="1229" r="5"/>
-<text class="t" x="293" y="1234">0/2</text>
-<text class="s" x="278" y="1251">checkpoints</text>
-<text class="t" x="390" y="1234">Static pages build (ui-ssg); no</text>
-<text class="t" x="390" y="1252">command publishes them.</text>
-<text class="t" x="740" y="1234">#1427</text>
-<path class="l" d="M0 1262.5H800"/>
-<rect class="odd" y="1263" width="800" height="84"/>
-<text class="t b" x="6" y="1282">Send logs and metrics to each</text>
-<text class="t b" x="6" y="1300">cloud's monitoring</text>
-<circle class="dev" cx="283" cy="1277" r="5"/>
-<text class="t" x="293" y="1282">0/2</text>
-<text class="s" x="278" y="1299">checkpoints</text>
-<text class="t" x="390" y="1282">Logs are JSON lines and a metrics</text>
-<text class="t" x="390" y="1300">endpoint exists</text>
-<text class="t" x="390" y="1318">(cloud-health-metrics); nothing</text>
-<text class="t" x="390" y="1336">sends them on.</text>
-<text class="t" x="740" y="1282">#1428</text>
-<path class="l" d="M0 1346.5H800"/>
-<text class="t b" x="6" y="1366">Document and key-value databases</text>
-<text class="t b" x="6" y="1384">of the clouds</text>
-<circle class="dev" cx="283" cy="1361" r="5"/>
-<text class="t" x="293" y="1366">0/2</text>
-<text class="s" x="278" y="1383">checkpoints</text>
-<text class="t" x="390" y="1366">No client yet.</text>
-<text class="t" x="740" y="1366">#1429</text>
+<text class="t" x="390" y="1075">Left: a run against Cloudflare</text>
+<text class="t" x="740" y="1075">#1416</text>
+<path class="l" d="M0 1103.5H800"/>
+<text class="t b" x="6" y="1123">Publish signed images to a registry</text>
+<circle class="dev" cx="283" cy="1118" r="5"/>
+<text class="t" x="293" y="1123">0/2</text>
+<text class="s" x="278" y="1140">checkpoints</text>
+<text class="t" x="390" y="1123">Publishing needs the owner's</text>
+<text class="t" x="390" y="1141">approval; nothing is pushed today.</text>
+<text class="t" x="740" y="1123">#285</text>
+<path class="l" d="M0 1151.5H800"/>
+<rect class="odd" y="1152" width="800" height="48"/>
+<text class="t b" x="6" y="1171">Azure: a deploy file for Container</text>
+<text class="t b" x="6" y="1189">Apps</text>
+<circle class="dev" cx="283" cy="1166" r="5"/>
+<text class="t" x="293" y="1171">0/2</text>
+<text class="s" x="278" y="1188">checkpoints</text>
+<text class="t" x="390" y="1171">No Azure deploy file yet.</text>
+<text class="t" x="740" y="1171">#70</text>
+<path class="l" d="M0 1199.5H800"/>
+<text class="t b" x="6" y="1219">Azure: read and write Blob Storage</text>
+<circle class="dev" cx="283" cy="1214" r="5"/>
+<text class="t" x="293" y="1219">0/2</text>
+<text class="s" x="278" y="1236">checkpoints</text>
+<text class="t" x="390" y="1219">No Azure storage client yet.</text>
+<text class="t" x="740" y="1219">#70</text>
+<path class="l" d="M0 1244.5H800"/>
+<rect class="odd" y="1245" width="800" height="84"/>
+<text class="t b" x="6" y="1264">Send logs and metrics to each</text>
+<text class="t b" x="6" y="1282">cloud's monitoring</text>
+<circle class="dev" cx="283" cy="1259" r="5"/>
+<text class="t" x="293" y="1264">0/2</text>
+<text class="s" x="278" y="1281">checkpoints</text>
+<text class="t" x="390" y="1264">Logs are JSON lines and a metrics</text>
+<text class="t" x="390" y="1282">endpoint exists</text>
+<text class="t" x="390" y="1300">(cloud-health-metrics); nothing</text>
+<text class="t" x="390" y="1318">sends them on.</text>
+<text class="t" x="740" y="1264">#1428</text>
+<path class="l" d="M0 1328.5H800"/>
+<text class="t b" x="6" y="1348">Document and key-value databases</text>
+<text class="t b" x="6" y="1366">of the clouds</text>
+<circle class="dev" cx="283" cy="1343" r="5"/>
+<text class="t" x="293" y="1348">0/2</text>
+<text class="s" x="278" y="1365">checkpoints</text>
+<text class="t" x="390" y="1348">DynamoDB only (`stack/cloud-db`).</text>
+<text class="t" x="390" y="1366">Firestore and Cosmos DB are</text>
+<text class="t" x="390" y="1384">missing.</text>
+<text class="t" x="740" y="1348">#1429</text>
 <path class="l" d="M0 1394.5H800"/>
 <rect class="odd" y="1395" width="800" height="48"/>
 <text class="t b" x="6" y="1414">Data warehouses: load rows and</text>

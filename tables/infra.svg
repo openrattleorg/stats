@@ -119,30 +119,30 @@
 <path class="l" d="M0 329.5H800"/>
 <text class="t b" font-size="12" x="4" y="349">Scheduled jobs</text>
 <circle class="dev" cx="116" cy="344" r="5"/>
-<text class="t" font-size="12" x="124" y="349">0/2</text>
+<text class="t" font-size="12" x="124" y="349">1/3</text>
 <text class="s" style="font-size:11px" x="111" y="366">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="381">Cloud Scheduler</text>
 <circle class="dev" cx="215" cy="344" r="5"/>
-<text class="t" font-size="12" x="223" y="349">0/2</text>
+<text class="t" font-size="12" x="223" y="349">1/3</text>
 <text class="s" style="font-size:11px" x="210" y="366">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="381">EventBridge</text>
 <circle class="dev" cx="314" cy="344" r="5"/>
-<text class="t" font-size="12" x="322" y="349">0/2</text>
+<text class="t" font-size="12" x="322" y="349">1/3</text>
 <text class="s" style="font-size:11px" x="309" y="366">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="381">Logic Apps</text>
 <circle class="dev" cx="413" cy="344" r="5"/>
-<text class="t" font-size="12" x="421" y="349">0/2</text>
+<text class="t" font-size="12" x="421" y="349">1/3</text>
 <text class="s" style="font-size:11px" x="408" y="366">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="381">Resource</text>
 <text class="s" style="font-size:11px" x="408" y="396">Scheduler</text>
 <circle class="dev" cx="512" cy="344" r="5"/>
-<text class="t" font-size="12" x="520" y="349">0/2</text>
+<text class="t" font-size="12" x="520" y="349">1/3</text>
 <text class="s" style="font-size:11px" x="507" y="366">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="381">Cron Triggers</text>
 <circle class="na" cx="611" cy="344" r="4.3"/>
 <text class="t" font-size="12" x="619" y="349">n/a</text>
 <circle class="dev" cx="710" cy="344" r="5"/>
-<text class="t" font-size="12" x="718" y="349">0/2</text>
+<text class="t" font-size="12" x="718" y="349">1/3</text>
 <text class="s" style="font-size:11px" x="705" y="366">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="705" y="381">Actions schedule</text>
 <path class="l" d="M0 404.5H800"/>
@@ -150,30 +150,30 @@
 <text class="t b" font-size="12" x="4" y="424">Static site and</text>
 <text class="t b" font-size="12" x="4" y="442">CDN</text>
 <circle class="dev" cx="116" cy="419" r="5"/>
-<text class="t" font-size="12" x="124" y="424">0/2</text>
+<text class="t" font-size="12" x="124" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="111" y="441">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="456">Cloud CDN</text>
 <circle class="dev" cx="215" cy="419" r="5"/>
-<text class="t" font-size="12" x="223" y="424">0/2</text>
+<text class="t" font-size="12" x="223" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="210" y="441">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="456">S3, CloudFront</text>
 <circle class="dev" cx="314" cy="419" r="5"/>
-<text class="t" font-size="12" x="322" y="424">0/2</text>
+<text class="t" font-size="12" x="322" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="309" y="441">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="456">Front Door</text>
 <circle class="dev" cx="413" cy="419" r="5"/>
-<text class="t" font-size="12" x="421" y="424">0/2</text>
+<text class="t" font-size="12" x="421" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="408" y="441">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="456">Object Storage</text>
 <circle class="dev" cx="512" cy="419" r="5"/>
-<text class="t" font-size="12" x="520" y="424">0/2</text>
+<text class="t" font-size="12" x="520" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="507" y="441">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="456">Workers, Pages</text>
 <circle class="dev" cx="611" cy="419" r="5"/>
-<text class="t" font-size="12" x="619" y="424">0/2</text>
+<text class="t" font-size="12" x="619" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="606" y="441">checkpoints · B2</text>
 <circle class="dev" cx="710" cy="419" r="5"/>
-<text class="t" font-size="12" x="718" y="424">0/2</text>
+<text class="t" font-size="12" x="718" y="424">2/3</text>
 <text class="s" style="font-size:11px" x="705" y="441">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="705" y="456">Pages</text>
 <path class="l" d="M0 464.5H800"/>
