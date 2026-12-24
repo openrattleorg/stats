@@ -14,21 +14,21 @@
 <text class="s" style="font-size:11px" x="111" y="66">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="81">Cloud Storage</text>
 <circle class="dev" cx="215" cy="44" r="5"/>
-<text class="t" font-size="12" x="223" y="49">2/4</text>
+<text class="t" font-size="12" x="223" y="49">3/4</text>
 <text class="s" style="font-size:11px" x="210" y="66">checkpoints · S3</text>
 <circle class="dev" cx="314" cy="44" r="5"/>
 <text class="t" font-size="12" x="322" y="49">0/2</text>
 <text class="s" style="font-size:11px" x="309" y="66">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="81">Blob Storage</text>
 <circle class="dev" cx="413" cy="44" r="5"/>
-<text class="t" font-size="12" x="421" y="49">1/3</text>
+<text class="t" font-size="12" x="421" y="49">2/3</text>
 <text class="s" style="font-size:11px" x="408" y="66">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="81">Object Storage</text>
 <circle class="dev" cx="512" cy="44" r="5"/>
-<text class="t" font-size="12" x="520" y="49">1/3</text>
+<text class="t" font-size="12" x="520" y="49">2/3</text>
 <text class="s" style="font-size:11px" x="507" y="66">checkpoints · R2</text>
 <circle class="dev" cx="611" cy="44" r="5"/>
-<text class="t" font-size="12" x="619" y="49">1/3</text>
+<text class="t" font-size="12" x="619" y="49">2/3</text>
 <text class="s" style="font-size:11px" x="606" y="66">checkpoints · B2</text>
 <circle class="na" cx="710" cy="44" r="4.3"/>
 <text class="t" font-size="12" x="718" y="49">n/a</text>
@@ -89,29 +89,29 @@
 <rect class="odd" y="210" width="800" height="60"/>
 <text class="t b" font-size="12" x="4" y="229">Secrets</text>
 <circle class="dev" cx="116" cy="224" r="5"/>
-<text class="t" font-size="12" x="124" y="229">0/2</text>
+<text class="t" font-size="12" x="124" y="229">2/4</text>
 <text class="s" style="font-size:11px" x="111" y="246">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="111" y="261">Secret Manager</text>
 <circle class="dev" cx="215" cy="224" r="5"/>
-<text class="t" font-size="12" x="223" y="229">0/2</text>
+<text class="t" font-size="12" x="223" y="229">2/4</text>
 <text class="s" style="font-size:11px" x="210" y="246">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="210" y="261">Secrets Manager</text>
 <circle class="dev" cx="314" cy="224" r="5"/>
-<text class="t" font-size="12" x="322" y="229">0/2</text>
+<text class="t" font-size="12" x="322" y="229">2/4</text>
 <text class="s" style="font-size:11px" x="309" y="246">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="309" y="261">Key Vault</text>
 <circle class="dev" cx="413" cy="224" r="5"/>
-<text class="t" font-size="12" x="421" y="229">0/2</text>
+<text class="t" font-size="12" x="421" y="229">2/4</text>
 <text class="s" style="font-size:11px" x="408" y="246">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="408" y="261">OCI Vault</text>
 <circle class="dev" cx="512" cy="224" r="5"/>
-<text class="t" font-size="12" x="520" y="229">0/2</text>
+<text class="t" font-size="12" x="520" y="229">2/4</text>
 <text class="s" style="font-size:11px" x="507" y="246">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="507" y="261">Secrets Store</text>
 <circle class="na" cx="611" cy="224" r="4.3"/>
 <text class="t" font-size="12" x="619" y="229">n/a</text>
 <circle class="dev" cx="710" cy="224" r="5"/>
-<text class="t" font-size="12" x="718" y="229">0/2</text>
+<text class="t" font-size="12" x="718" y="229">2/4</text>
 <text class="s" style="font-size:11px" x="705" y="246">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="705" y="261">Actions secrets</text>
 <path class="l" d="M0 269.5H800"/>
