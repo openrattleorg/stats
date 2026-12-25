@@ -21,7 +21,7 @@
 <text class="t" x="371" y="67">7/154</text>
 <text class="s" x="356" y="84">features</text>
 <circle class="dev" cx="451" cy="62" r="5"/>
-<text class="t" x="461" y="67">3/154</text>
+<text class="t" x="461" y="67">4/154</text>
 <text class="s" x="446" y="84">features</text>
 <circle class="dev" cx="541" cy="62" r="5"/>
 <text class="t" x="551" y="67">1/153</text>
@@ -141,7 +141,7 @@
 <text class="t" x="371" y="298">1/9</text>
 <text class="s" x="356" y="315">features</text>
 <circle class="dev" cx="451" cy="293" r="5"/>
-<text class="t" x="461" y="298">0/9</text>
+<text class="t" x="461" y="298">1/9</text>
 <text class="s" x="446" y="315">features</text>
 <circle class="dev" cx="541" cy="293" r="5"/>
 <text class="t" x="551" y="298">0/9</text>

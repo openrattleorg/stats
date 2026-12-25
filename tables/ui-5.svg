@@ -215,8 +215,8 @@
 <circle class="yes" cx="361" cy="497" r="5"/>
 <text class="t" x="371" y="502">2/2</text>
 <text class="s" x="356" y="519">checkpoints</text>
-<circle class="dev" cx="451" cy="497" r="5"/>
-<text class="t" x="461" y="502">0/3</text>
+<circle class="yes" cx="451" cy="497" r="5"/>
+<text class="t" x="461" y="502">2/2</text>
 <text class="s" x="446" y="519">checkpoints</text>
 <circle class="dev" cx="541" cy="497" r="5"/>
 <text class="t" x="551" y="502">0/3</text>
