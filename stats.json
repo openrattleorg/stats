@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-25T13:34:55Z",
- "as_of": "2026-12-25T13:34:55Z",
+ "updated": "2026-12-25T13:40:22Z",
+ "as_of": "2026-12-25T13:40:22Z",
  "repo": {
   "name": "openrattleorg/rattle",
   "stars": 114,
@@ -32,14 +32,14 @@
     "stars": 10
    },
    {
-    "name": "springmin/rattle",
-    "ahead": 261,
+    "name": "roscopeco/rattle",
+    "ahead": 263,
     "contributors": 1,
     "stars": 0
    },
    {
-    "name": "roscopeco/rattle",
-    "ahead": 260,
+    "name": "springmin/rattle",
+    "ahead": 261,
     "contributors": 1,
     "stars": 0
    },
@@ -76,7 +76,7 @@
   ]
  },
  "state": {
-  "turn": 846,
+  "turn": 847,
   "upstream": {
    "pushed_at": "2026-12-17T18:59:46Z",
    "branch": "main",
@@ -94,7 +94,7 @@
     "contributors": 90,
     "measured": "2026-12-25T13:07:29Z",
     "base": "2026-12-17T18:59:46Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "xymoxy/rattle": {
     "branch": "main",
@@ -104,7 +104,7 @@
     "contributors": 17,
     "measured": "2026-12-23T10:47:50Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "cykaan/rattle-tr": {
     "branch": "main",
@@ -114,7 +114,7 @@
     "contributors": 1,
     "measured": "2026-12-25T13:08:23Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "BppAur/rattle-macosx": {
     "branch": "main",
@@ -124,7 +124,7 @@
     "contributors": 1,
     "measured": "2026-12-20T11:50:23Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "springmin/rattle": {
     "branch": "main",
@@ -134,7 +134,7 @@
     "contributors": 1,
     "measured": "2026-12-24T13:45:48Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "cfigueiroa/guizo": {
     "branch": "main",
@@ -144,7 +144,7 @@
     "contributors": 2,
     "measured": "2026-12-25T13:19:15Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "davesnx/rattle-wasm": {
     "branch": "main",
@@ -154,7 +154,7 @@
     "contributors": 1,
     "measured": "2026-12-23T13:07:00Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "ever-guild/rattle": {
     "branch": "main",
@@ -164,7 +164,7 @@
     "contributors": 7,
     "measured": "2026-12-25T13:25:28Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "chigwell/rattlex": {
     "branch": "main",
@@ -174,7 +174,7 @@
     "contributors": 1,
     "measured": "2026-12-24T12:45:08Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "i098/rattle.wasm": {
     "branch": "main",
@@ -184,17 +184,17 @@
     "contributors": 1,
     "measured": "2026-12-25T12:46:06Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "roscopeco/rattle": {
     "branch": "arm64-verified",
-    "pushed_at": "2026-12-25T13:34:03Z",
+    "pushed_at": "2026-12-25T13:36:39Z",
     "stars": 0,
-    "ahead": 260,
+    "ahead": 263,
     "contributors": 1,
-    "measured": "2026-12-25T13:34:03Z",
+    "measured": "2026-12-25T13:36:39Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "rattlelang/rattle": {
     "branch": "main",
@@ -204,7 +204,7 @@
     "contributors": 17,
     "measured": "2026-12-25T13:33:48Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "disturbing/rattle": {
     "branch": "main",
@@ -214,7 +214,7 @@
     "contributors": 4,
     "measured": "2026-12-25T13:28:51Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "pmarreck/rattle": {
     "branch": "main",
@@ -224,7 +224,7 @@
     "contributors": 1,
     "measured": "2026-12-25T02:33:31Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    },
    "christopherowen/rattle-arm64": {
     "branch": "main",
@@ -234,12 +234,12 @@
     "contributors": 2,
     "measured": "2026-12-25T03:57:31Z",
     "base": "2026-12-25T13:07:29Z",
-    "checked": "2026-12-25T13:34:55Z"
+    "checked": "2026-12-25T13:40:22Z"
    }
   },
   "queue": [],
   "sweep": {
-   "page": 5,
+   "page": 7,
    "started": "2026-12-25T13:29:22Z",
    "since": "2026-12-25T09:32:55Z",
    "sweeps": 26,
@@ -248,7 +248,7 @@
   "counts": {
    "forks": 64,
    "merged_prs": 1283,
-   "checked": "2026-12-25T13:34:55Z"
+   "checked": "2026-12-25T13:40:22Z"
   }
  }
 }
