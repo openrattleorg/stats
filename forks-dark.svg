@@ -7,7 +7,7 @@
 <text x="32" y="25" text-anchor="end" font-weight="600">&#35;</text><text x="56" y="25" font-weight="600">Fork</text><text x="380" y="25" text-anchor="end" font-weight="600">Commits</text><text x="464" y="25" text-anchor="end" font-weight="600">People</text><text x="547" y="25" text-anchor="end" font-weight="600">Stars</text>
 <text x="32" y="61" text-anchor="end" font-weight="600">1</text><text x="56" y="61" font-weight="600">openrattleorg/rattle</text><text x="380" y="61" text-anchor="end" font-weight="600">4801</text><text x="464" y="61" text-anchor="end" font-weight="600">90</text><text x="547" y="61" text-anchor="end" font-weight="600">117</text>
 <text x="32" y="97" text-anchor="end">2</text><text x="56" y="97">ever-guild/rattle</text><text x="380" y="97" text-anchor="end">510</text><text x="464" y="97" text-anchor="end">7</text><text x="547" y="97" text-anchor="end">3</text>
-<text x="32" y="133" text-anchor="end">3</text><text x="56" y="133">cfigueiroa/guizo</text><text x="380" y="133" text-anchor="end">381</text><text x="464" y="133" text-anchor="end">2</text><text x="547" y="133" text-anchor="end">10</text>
+<text x="32" y="133" text-anchor="end">3</text><text x="56" y="133">cfigueiroa/guizo</text><text x="380" y="133" text-anchor="end">383</text><text x="464" y="133" text-anchor="end">2</text><text x="547" y="133" text-anchor="end">10</text>
 <text x="32" y="169" text-anchor="end">4</text><text x="56" y="169">roscopeco/rattle</text><text x="380" y="169" text-anchor="end">294</text><text x="464" y="169" text-anchor="end">1</text><text x="547" y="169" text-anchor="end">0</text>
 <text x="32" y="205" text-anchor="end">5</text><text x="56" y="205">springmin/rattle</text><text x="380" y="205" text-anchor="end">261</text><text x="464" y="205" text-anchor="end">1</text><text x="547" y="205" text-anchor="end">0</text>
 <text x="32" y="241" text-anchor="end">6</text><text x="56" y="241">cykaan/rattle-tr</text><text x="380" y="241" text-anchor="end">224</text><text x="464" y="241" text-anchor="end">1</text><text x="547" y="241" text-anchor="end">1</text>
@@ -15,5 +15,5 @@
 <text x="32" y="313" text-anchor="end">8</text><text x="56" y="313">rattlelang/rattle</text><text x="380" y="313" text-anchor="end">137</text><text x="464" y="313" text-anchor="end">17</text><text x="547" y="313" text-anchor="end">11</text>
 <text x="32" y="349" text-anchor="end">9</text><text x="56" y="349">davesnx/rattle-wasm</text><text x="380" y="349" text-anchor="end">135</text><text x="464" y="349" text-anchor="end">1</text><text x="547" y="349" text-anchor="end">4</text>
 <text x="32" y="385" text-anchor="end">10</text><text x="56" y="385">xymoxy/rattle</text><text x="380" y="385" text-anchor="end">114</text><text x="464" y="385" text-anchor="end">17</text><text x="547" y="385" text-anchor="end">8</text>
-<text x="1" y="420" font-size="13" fill="#9198a1">Counted 25 December 2026, 18:08 UTC. Redrawn by itself every few minutes.</text>
+<text x="1" y="420" font-size="13" fill="#9198a1">Counted 25 December 2026, 18:14 UTC. Redrawn by itself every few minutes.</text>
 </svg>
