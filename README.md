@@ -1,19 +1,19 @@
 # Open Rattle in numbers
 
-Counted 25 December 2026, 08:19 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 25 December 2026, 08:25 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 4655 |
+| Commits ahead of upstream | 4662 |
 | Contributors | 90 |
-| Pull requests merged | 1267 |
+| Pull requests merged | 1269 |
 | Stars | 114 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4655&nbsp;commits · 90&nbsp;people · 114&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4662&nbsp;commits · 90&nbsp;people · 114&nbsp;stars |
 | 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 421&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
 | 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 314&nbsp;commits · 2&nbsp;people · 9&nbsp;stars |
 | 4. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
@@ -22,7 +22,7 @@ Counted 25 December 2026, 08:19 UTC. A job counts again about every six minutes 
 | 7. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 163&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 8. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 9. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
-| 10. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 107&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
+| 10. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 109&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
 
