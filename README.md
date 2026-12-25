@@ -21,7 +21,7 @@ Counted 25 December 2026, 15:03 UTC. A job counts again about every six minutes 
 | 6. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 224&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 7. [disturbing/rattle](https://github.com/disturbing/rattle) | 218&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
 | 8. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
-| 9. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 121&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
+| 9. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 123&nbsp;commits · 17&nbsp;people · 10&nbsp;stars |
 | 10. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
