@@ -1,6 +1,6 @@
 # Open Rattle in numbers
 
-Counted 25 December 2026, 12:11 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 25 December 2026, 12:16 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
@@ -15,7 +15,7 @@ Counted 25 December 2026, 12:11 UTC. A job counts again about every six minutes 
 |---|---|
 | 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4724&nbsp;commits · 90&nbsp;people · 114&nbsp;stars |
 | 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 446&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
-| 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 340&nbsp;commits · 2&nbsp;people · 9&nbsp;stars |
+| 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 340&nbsp;commits · 2&nbsp;people · 10&nbsp;stars |
 | 4. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 5. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 220&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 6. [disturbing/rattle](https://github.com/disturbing/rattle) | 216&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
