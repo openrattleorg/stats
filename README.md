@@ -4,16 +4,16 @@ Counted 25 December 2026, 10:17 UTC. A job counts again about every six minutes 
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 4676 |
+| Commits ahead of upstream | 4683 |
 | Contributors | 90 |
-| Pull requests merged | 1272 |
+| Pull requests merged | 1274 |
 | Stars | 114 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4676&nbsp;commits · 90&nbsp;people · 114&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4683&nbsp;commits · 90&nbsp;people · 114&nbsp;stars |
 | 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 425&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
 | 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 319&nbsp;commits · 2&nbsp;people · 9&nbsp;stars |
 | 4. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
