@@ -1,12 +1,12 @@
 # Open Rattle in numbers
 
-Counted 26 December 2026, 11:36 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 26 December 2026, 11:42 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
 | Commits ahead of upstream | 4970 |
 | Contributors | 95 |
-| Pull requests merged | 1337 |
+| Pull requests merged | 1338 |
 | Stars | 122 |
 
 ## Every fork of Rattle, ranked by its own commits
