@@ -40,7 +40,7 @@
 <text class="t b" x="6" y="274">Front end and UI</text>
 <text class="t" x="326" y="274">0/178</text>
 <text class="s" x="326" y="291">features</text>
-<text class="t" x="566" y="274">153/178</text>
+<text class="t" x="566" y="274">154/178</text>
 <text class="s" x="566" y="291">features</text>
 <path class="l" d="M0 299.5H800"/>
 <text class="t b" x="6" y="319">Web server and databases</text>
@@ -72,7 +72,7 @@
 <text class="t b" x="6" y="499">Everything</text>
 <text class="t" x="326" y="499">121/541</text>
 <text class="s" x="326" y="516">features</text>
-<text class="t" x="566" y="499">341/541</text>
+<text class="t" x="566" y="499">342/541</text>
 <text class="s" x="566" y="516">features</text>
 <path class="l" d="M0 524.5H800"/>
 <rect class="odd" y="525" width="800" height="30"/>

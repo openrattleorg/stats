@@ -131,9 +131,10 @@
 <text class="t" x="731" y="343">1/3</text>
 <text class="s" x="716" y="360">checkpoints</text>
 <path class="l" d="M0 407.5H800"/>
-<text class="t b" x="6" y="427">Cached server data</text>
-<text class="t b" x="6" y="445">with refetch and</text>
-<text class="t b" x="6" y="463">invalidation</text>
+<text class="t b" x="6" y="427">Islands: only the</text>
+<text class="t b" x="6" y="445">interactive parts of a</text>
+<text class="t b" x="6" y="463">page are shipped and</text>
+<text class="t b" x="6" y="481">hydrated</text>
 <circle class="yes" cx="181" cy="422" r="5"/>
 <text class="t" x="191" y="427">2/2</text>
 <text class="s" x="176" y="444">checkpoints</text>
@@ -155,36 +156,37 @@
 <circle class="dev" cx="721" cy="422" r="5"/>
 <text class="t" x="731" y="427">1/3</text>
 <text class="s" x="716" y="444">checkpoints</text>
-<path class="l" d="M0 473.5H800"/>
-<rect class="odd" y="474" width="800" height="84"/>
-<text class="t b" x="6" y="493">Show a change at</text>
-<text class="t b" x="6" y="511">once and take it back</text>
-<text class="t b" x="6" y="529">when the server</text>
-<text class="t b" x="6" y="547">refuses it</text>
-<circle class="yes" cx="181" cy="488" r="5"/>
-<text class="t" x="191" y="493">2/2</text>
-<text class="s" x="176" y="510">checkpoints</text>
-<circle class="dev" cx="271" cy="488" r="5"/>
-<text class="t" x="281" y="493">2/3</text>
-<text class="s" x="266" y="510">checkpoints</text>
-<circle class="dev" cx="361" cy="488" r="5"/>
-<text class="t" x="371" y="493">2/3</text>
-<text class="s" x="356" y="510">checkpoints</text>
-<circle class="dev" cx="451" cy="488" r="5"/>
-<text class="t" x="461" y="493">1/3</text>
-<text class="s" x="446" y="510">checkpoints</text>
-<circle class="dev" cx="541" cy="488" r="5"/>
-<text class="t" x="551" y="493">1/3</text>
-<text class="s" x="536" y="510">checkpoints</text>
-<circle class="dev" cx="631" cy="488" r="5"/>
-<text class="t" x="641" y="493">1/3</text>
-<text class="s" x="626" y="510">checkpoints</text>
-<circle class="dev" cx="721" cy="488" r="5"/>
-<text class="t" x="731" y="493">1/3</text>
-<text class="s" x="716" y="510">checkpoints</text>
+<path class="l" d="M0 491.5H800"/>
+<rect class="odd" y="492" width="800" height="66"/>
+<text class="t b" x="6" y="511">Cached server data</text>
+<text class="t b" x="6" y="529">with refetch and</text>
+<text class="t b" x="6" y="547">invalidation</text>
+<circle class="yes" cx="181" cy="506" r="5"/>
+<text class="t" x="191" y="511">2/2</text>
+<text class="s" x="176" y="528">checkpoints</text>
+<circle class="dev" cx="271" cy="506" r="5"/>
+<text class="t" x="281" y="511">2/3</text>
+<text class="s" x="266" y="528">checkpoints</text>
+<circle class="dev" cx="361" cy="506" r="5"/>
+<text class="t" x="371" y="511">2/3</text>
+<text class="s" x="356" y="528">checkpoints</text>
+<circle class="dev" cx="451" cy="506" r="5"/>
+<text class="t" x="461" y="511">1/3</text>
+<text class="s" x="446" y="528">checkpoints</text>
+<circle class="dev" cx="541" cy="506" r="5"/>
+<text class="t" x="551" y="511">1/3</text>
+<text class="s" x="536" y="528">checkpoints</text>
+<circle class="dev" cx="631" cy="506" r="5"/>
+<text class="t" x="641" y="511">1/3</text>
+<text class="s" x="626" y="528">checkpoints</text>
+<circle class="dev" cx="721" cy="506" r="5"/>
+<text class="t" x="731" y="511">1/3</text>
+<text class="s" x="716" y="528">checkpoints</text>
 <path class="l" d="M0 557.5H800"/>
-<text class="t b" x="6" y="577">Histograms of</text>
-<text class="t b" x="6" y="595">measurements</text>
+<text class="t b" x="6" y="577">Show a change at</text>
+<text class="t b" x="6" y="595">once and take it back</text>
+<text class="t b" x="6" y="613">when the server</text>
+<text class="t b" x="6" y="631">refuses it</text>
 <circle class="yes" cx="181" cy="572" r="5"/>
 <text class="t" x="191" y="577">2/2</text>
 <text class="s" x="176" y="594">checkpoints</text>
@@ -206,111 +208,109 @@
 <circle class="dev" cx="721" cy="572" r="5"/>
 <text class="t" x="731" y="577">1/3</text>
 <text class="s" x="716" y="594">checkpoints</text>
-<path class="l" d="M0 605.5H800"/>
-<rect class="odd" y="606" width="800" height="66"/>
-<text class="t b" x="6" y="625">Developer tools:</text>
-<text class="t b" x="6" y="643">logging and a dev</text>
-<text class="t b" x="6" y="661">overlay</text>
-<circle class="dev" cx="181" cy="620" r="5"/>
-<text class="t" x="191" y="625">3/4</text>
-<text class="s" x="176" y="642">checkpoints</text>
-<circle class="na" cx="271" cy="620" r="4.3"/>
-<text class="t" x="281" y="625">n/a</text>
-<circle class="na" cx="361" cy="620" r="4.3"/>
-<text class="t" x="371" y="625">n/a</text>
-<circle class="na" cx="451" cy="620" r="4.3"/>
-<text class="t" x="461" y="625">n/a</text>
-<circle class="na" cx="541" cy="620" r="4.3"/>
-<text class="t" x="551" y="625">n/a</text>
-<circle class="na" cx="631" cy="620" r="4.3"/>
-<text class="t" x="641" y="625">n/a</text>
-<circle class="na" cx="721" cy="620" r="4.3"/>
-<text class="t" x="731" y="625">n/a</text>
-<path class="l" d="M0 671.5H800"/>
-<text class="t b" x="6" y="691">Test components</text>
-<text class="t b" x="6" y="709">headless and end to</text>
-<text class="t b" x="6" y="727">end in a browser</text>
-<circle class="dev" cx="181" cy="686" r="5"/>
-<text class="t" x="191" y="691">1/3</text>
-<text class="s" x="176" y="708">checkpoints</text>
-<circle class="na" cx="271" cy="686" r="4.3"/>
-<text class="t" x="281" y="691">n/a</text>
-<circle class="na" cx="361" cy="686" r="4.3"/>
-<text class="t" x="371" y="691">n/a</text>
-<circle class="na" cx="451" cy="686" r="4.3"/>
-<text class="t" x="461" y="691">n/a</text>
-<circle class="na" cx="541" cy="686" r="4.3"/>
-<text class="t" x="551" y="691">n/a</text>
-<circle class="na" cx="631" cy="686" r="4.3"/>
-<text class="t" x="641" y="691">n/a</text>
-<circle class="na" cx="721" cy="686" r="4.3"/>
-<text class="t" x="731" y="691">n/a</text>
-<path class="l" d="M0 737.5H800"/>
-<rect class="odd" y="738" width="800" height="66"/>
-<text class="t b" x="6" y="757">Hot-patch compiled</text>
-<text class="t b" x="6" y="775">code while the app</text>
-<text class="t b" x="6" y="793">runs, keeping state</text>
-<circle class="dev" cx="181" cy="752" r="5"/>
-<text class="t" x="191" y="757">0/2</text>
-<text class="s" x="176" y="774">checkpoints</text>
-<circle class="na" cx="271" cy="752" r="4.3"/>
-<text class="t" x="281" y="757">n/a</text>
-<circle class="na" cx="361" cy="752" r="4.3"/>
-<text class="t" x="371" y="757">n/a</text>
-<circle class="na" cx="451" cy="752" r="4.3"/>
-<text class="t" x="461" y="757">n/a</text>
-<circle class="na" cx="541" cy="752" r="4.3"/>
-<text class="t" x="551" y="757">n/a</text>
-<circle class="na" cx="631" cy="752" r="4.3"/>
-<text class="t" x="641" y="757">n/a</text>
-<circle class="na" cx="721" cy="752" r="4.3"/>
-<text class="t" x="731" y="757">n/a</text>
-<path class="l" d="M0 803.5H800"/>
-<text class="t b" x="6" y="823">Fetch ready-made</text>
-<text class="t b" x="6" y="841">components into a</text>
-<text class="t b" x="6" y="859">project from the CLI</text>
-<circle class="dev" cx="181" cy="818" r="5"/>
-<text class="t" x="191" y="823">0/2</text>
-<text class="s" x="176" y="840">checkpoints</text>
-<circle class="na" cx="271" cy="818" r="4.3"/>
-<text class="t" x="281" y="823">n/a</text>
-<circle class="na" cx="361" cy="818" r="4.3"/>
-<text class="t" x="371" y="823">n/a</text>
-<circle class="na" cx="451" cy="818" r="4.3"/>
-<text class="t" x="461" y="823">n/a</text>
-<circle class="na" cx="541" cy="818" r="4.3"/>
-<text class="t" x="551" y="823">n/a</text>
-<circle class="na" cx="631" cy="818" r="4.3"/>
-<text class="t" x="641" y="823">n/a</text>
-<circle class="na" cx="721" cy="818" r="4.3"/>
-<text class="t" x="731" y="823">n/a</text>
-<path class="l" d="M0 869.5H800"/>
-<rect class="odd" y="870" width="800" height="84"/>
-<text class="t b" x="6" y="889">Islands: only the</text>
-<text class="t b" x="6" y="907">interactive parts of a</text>
-<text class="t b" x="6" y="925">page are shipped and</text>
-<text class="t b" x="6" y="943">hydrated</text>
-<circle class="dev" cx="181" cy="884" r="5"/>
-<text class="t" x="191" y="889">0/2</text>
-<text class="s" x="176" y="906">checkpoints</text>
-<circle class="dev" cx="271" cy="884" r="5"/>
-<text class="t" x="281" y="889">0/3</text>
-<text class="s" x="266" y="906">checkpoints</text>
-<circle class="dev" cx="361" cy="884" r="5"/>
-<text class="t" x="371" y="889">0/3</text>
-<text class="s" x="356" y="906">checkpoints</text>
-<circle class="dev" cx="451" cy="884" r="5"/>
-<text class="t" x="461" y="889">0/3</text>
-<text class="s" x="446" y="906">checkpoints</text>
-<circle class="dev" cx="541" cy="884" r="5"/>
-<text class="t" x="551" y="889">0/3</text>
-<text class="s" x="536" y="906">checkpoints</text>
-<circle class="dev" cx="631" cy="884" r="5"/>
-<text class="t" x="641" y="889">0/3</text>
-<text class="s" x="626" y="906">checkpoints</text>
-<circle class="dev" cx="721" cy="884" r="5"/>
-<text class="t" x="731" y="889">0/3</text>
-<text class="s" x="716" y="906">checkpoints</text>
+<path class="l" d="M0 641.5H800"/>
+<rect class="odd" y="642" width="800" height="48"/>
+<text class="t b" x="6" y="661">Histograms of</text>
+<text class="t b" x="6" y="679">measurements</text>
+<circle class="yes" cx="181" cy="656" r="5"/>
+<text class="t" x="191" y="661">2/2</text>
+<text class="s" x="176" y="678">checkpoints</text>
+<circle class="dev" cx="271" cy="656" r="5"/>
+<text class="t" x="281" y="661">2/3</text>
+<text class="s" x="266" y="678">checkpoints</text>
+<circle class="dev" cx="361" cy="656" r="5"/>
+<text class="t" x="371" y="661">2/3</text>
+<text class="s" x="356" y="678">checkpoints</text>
+<circle class="dev" cx="451" cy="656" r="5"/>
+<text class="t" x="461" y="661">1/3</text>
+<text class="s" x="446" y="678">checkpoints</text>
+<circle class="dev" cx="541" cy="656" r="5"/>
+<text class="t" x="551" y="661">1/3</text>
+<text class="s" x="536" y="678">checkpoints</text>
+<circle class="dev" cx="631" cy="656" r="5"/>
+<text class="t" x="641" y="661">1/3</text>
+<text class="s" x="626" y="678">checkpoints</text>
+<circle class="dev" cx="721" cy="656" r="5"/>
+<text class="t" x="731" y="661">1/3</text>
+<text class="s" x="716" y="678">checkpoints</text>
+<path class="l" d="M0 689.5H800"/>
+<text class="t b" x="6" y="709">Developer tools:</text>
+<text class="t b" x="6" y="727">logging and a dev</text>
+<text class="t b" x="6" y="745">overlay</text>
+<circle class="dev" cx="181" cy="704" r="5"/>
+<text class="t" x="191" y="709">3/4</text>
+<text class="s" x="176" y="726">checkpoints</text>
+<circle class="na" cx="271" cy="704" r="4.3"/>
+<text class="t" x="281" y="709">n/a</text>
+<circle class="na" cx="361" cy="704" r="4.3"/>
+<text class="t" x="371" y="709">n/a</text>
+<circle class="na" cx="451" cy="704" r="4.3"/>
+<text class="t" x="461" y="709">n/a</text>
+<circle class="na" cx="541" cy="704" r="4.3"/>
+<text class="t" x="551" y="709">n/a</text>
+<circle class="na" cx="631" cy="704" r="4.3"/>
+<text class="t" x="641" y="709">n/a</text>
+<circle class="na" cx="721" cy="704" r="4.3"/>
+<text class="t" x="731" y="709">n/a</text>
+<path class="l" d="M0 755.5H800"/>
+<rect class="odd" y="756" width="800" height="66"/>
+<text class="t b" x="6" y="775">Test components</text>
+<text class="t b" x="6" y="793">headless and end to</text>
+<text class="t b" x="6" y="811">end in a browser</text>
+<circle class="dev" cx="181" cy="770" r="5"/>
+<text class="t" x="191" y="775">1/3</text>
+<text class="s" x="176" y="792">checkpoints</text>
+<circle class="na" cx="271" cy="770" r="4.3"/>
+<text class="t" x="281" y="775">n/a</text>
+<circle class="na" cx="361" cy="770" r="4.3"/>
+<text class="t" x="371" y="775">n/a</text>
+<circle class="na" cx="451" cy="770" r="4.3"/>
+<text class="t" x="461" y="775">n/a</text>
+<circle class="na" cx="541" cy="770" r="4.3"/>
+<text class="t" x="551" y="775">n/a</text>
+<circle class="na" cx="631" cy="770" r="4.3"/>
+<text class="t" x="641" y="775">n/a</text>
+<circle class="na" cx="721" cy="770" r="4.3"/>
+<text class="t" x="731" y="775">n/a</text>
+<path class="l" d="M0 821.5H800"/>
+<text class="t b" x="6" y="841">Hot-patch compiled</text>
+<text class="t b" x="6" y="859">code while the app</text>
+<text class="t b" x="6" y="877">runs, keeping state</text>
+<circle class="dev" cx="181" cy="836" r="5"/>
+<text class="t" x="191" y="841">0/2</text>
+<text class="s" x="176" y="858">checkpoints</text>
+<circle class="na" cx="271" cy="836" r="4.3"/>
+<text class="t" x="281" y="841">n/a</text>
+<circle class="na" cx="361" cy="836" r="4.3"/>
+<text class="t" x="371" y="841">n/a</text>
+<circle class="na" cx="451" cy="836" r="4.3"/>
+<text class="t" x="461" y="841">n/a</text>
+<circle class="na" cx="541" cy="836" r="4.3"/>
+<text class="t" x="551" y="841">n/a</text>
+<circle class="na" cx="631" cy="836" r="4.3"/>
+<text class="t" x="641" y="841">n/a</text>
+<circle class="na" cx="721" cy="836" r="4.3"/>
+<text class="t" x="731" y="841">n/a</text>
+<path class="l" d="M0 887.5H800"/>
+<rect class="odd" y="888" width="800" height="66"/>
+<text class="t b" x="6" y="907">Fetch ready-made</text>
+<text class="t b" x="6" y="925">components into a</text>
+<text class="t b" x="6" y="943">project from the CLI</text>
+<circle class="dev" cx="181" cy="902" r="5"/>
+<text class="t" x="191" y="907">0/2</text>
+<text class="s" x="176" y="924">checkpoints</text>
+<circle class="na" cx="271" cy="902" r="4.3"/>
+<text class="t" x="281" y="907">n/a</text>
+<circle class="na" cx="361" cy="902" r="4.3"/>
+<text class="t" x="371" y="907">n/a</text>
+<circle class="na" cx="451" cy="902" r="4.3"/>
+<text class="t" x="461" y="907">n/a</text>
+<circle class="na" cx="541" cy="902" r="4.3"/>
+<text class="t" x="551" y="907">n/a</text>
+<circle class="na" cx="631" cy="902" r="4.3"/>
+<text class="t" x="641" y="907">n/a</text>
+<circle class="na" cx="721" cy="902" r="4.3"/>
+<text class="t" x="731" y="907">n/a</text>
 <path class="l" d="M0 953.5H800"/>
 <path class="l" d="M0.5 0V954"/>
 <path class="l" d="M170 0V954"/>

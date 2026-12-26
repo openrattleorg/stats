@@ -12,7 +12,7 @@
 <path class="l" d="M0 47.5H800"/>
 <text class="t b" x="6" y="67">Everything</text>
 <circle class="dev" cx="181" cy="62" r="5"/>
-<text class="t" x="191" y="67">153/166</text>
+<text class="t" x="191" y="67">154/166</text>
 <text class="s" x="176" y="84">features</text>
 <circle class="dev" cx="271" cy="62" r="5"/>
 <text class="t" x="281" y="67">112/158</text>
@@ -415,7 +415,7 @@
 <rect class="odd" y="837" width="800" height="45"/>
 <text class="t b" x="6" y="856">Developer tools</text>
 <circle class="dev" cx="181" cy="851" r="5"/>
-<text class="t" x="191" y="856">9/14</text>
+<text class="t" x="191" y="856">10/14</text>
 <text class="s" x="176" y="873">features</text>
 <circle class="dev" cx="271" cy="851" r="5"/>
 <text class="t" x="281" y="856">0/5</text>
