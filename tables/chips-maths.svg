@@ -340,13 +340,13 @@
 <text class="t b" font-size="12" x="4" y="730">Several chips</text>
 <text class="t b" font-size="12" x="4" y="748">in one machine</text>
 <circle class="dev" cx="116" cy="725" r="5"/>
-<text class="t" font-size="12" x="124" y="730">0/2</text>
+<text class="t" font-size="12" x="124" y="730">2/4</text>
 <text class="s" style="font-size:11px" x="111" y="747">checkpoints</text>
 <circle class="dev" cx="193" cy="725" r="5"/>
-<text class="t" font-size="12" x="201" y="730">0/2</text>
+<text class="t" font-size="12" x="201" y="730">2/4</text>
 <text class="s" style="font-size:11px" x="188" y="747">checkpoints</text>
 <circle class="dev" cx="270" cy="725" r="5"/>
-<text class="t" font-size="12" x="278" y="730">0/2</text>
+<text class="t" font-size="12" x="278" y="730">2/4</text>
 <text class="s" style="font-size:11px" x="265" y="747">checkpoints</text>
 <circle class="na" cx="347" cy="725" r="4.3"/>
 <text class="t" font-size="12" x="355" y="730">n/a</text>
@@ -363,7 +363,7 @@
 <circle class="na" cx="655" cy="725" r="4.3"/>
 <text class="t" font-size="12" x="663" y="730">n/a</text>
 <circle class="dev" cx="732" cy="725" r="5"/>
-<text class="t" font-size="12" x="740" y="730">0/2</text>
+<text class="t" font-size="12" x="740" y="730">2/4</text>
 <text class="s" style="font-size:11px" x="727" y="747">checkpoints</text>
 <text class="s" style="font-size:11px" x="727" y="762">·</text>
 <text class="s" style="font-size:11px" x="727" y="777">torch.</text>
@@ -372,29 +372,29 @@
 <text class="t b" font-size="12" x="4" y="820">Several</text>
 <text class="t b" font-size="12" x="4" y="838">machines</text>
 <circle class="dev" cx="116" cy="815" r="5"/>
-<text class="t" font-size="12" x="124" y="820">0/2</text>
+<text class="t" font-size="12" x="124" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="111" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="111" y="852">· NCCL</text>
 <circle class="dev" cx="193" cy="815" r="5"/>
-<text class="t" font-size="12" x="201" y="820">0/2</text>
+<text class="t" font-size="12" x="201" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="188" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="188" y="852">· RCCL</text>
 <circle class="dev" cx="270" cy="815" r="5"/>
-<text class="t" font-size="12" x="278" y="820">0/2</text>
+<text class="t" font-size="12" x="278" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="265" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="265" y="852">· oneCCL</text>
 <circle class="dev" cx="347" cy="815" r="5"/>
-<text class="t" font-size="12" x="355" y="820">0/2</text>
+<text class="t" font-size="12" x="355" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="342" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="342" y="852">· RDMA,</text>
 <text class="s" style="font-size:11px" x="342" y="867">Thunderbolt</text>
 <text class="s" style="font-size:11px" x="342" y="882">5</text>
 <circle class="dev" cx="424" cy="815" r="5"/>
-<text class="t" font-size="12" x="432" y="820">0/2</text>
+<text class="t" font-size="12" x="432" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="419" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="419" y="852">· TPU slices</text>
 <circle class="dev" cx="501" cy="815" r="5"/>
-<text class="t" font-size="12" x="509" y="820">0/2</text>
+<text class="t" font-size="12" x="509" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="496" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="496" y="852">·</text>
 <text class="s" style="font-size:11px" x="496" y="867">UltraServers</text>
@@ -403,7 +403,7 @@
 <circle class="na" cx="655" cy="815" r="4.3"/>
 <text class="t" font-size="12" x="663" y="820">n/a</text>
 <circle class="dev" cx="732" cy="815" r="5"/>
-<text class="t" font-size="12" x="740" y="820">0/2</text>
+<text class="t" font-size="12" x="740" y="820">2/4</text>
 <text class="s" style="font-size:11px" x="727" y="837">checkpoints</text>
 <text class="s" style="font-size:11px" x="727" y="852">·</text>
 <text class="s" style="font-size:11px" x="727" y="867">torch.</text>
