@@ -14,7 +14,7 @@ Counted 26 December 2026, 08:56 UTC. A job counts again about every six minutes 
 | Fork | Its own work |
 |---|---|
 | 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4862&nbsp;commits · 90&nbsp;people · 119&nbsp;stars |
-| 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 570&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
+| 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 571&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
 | 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 560&nbsp;commits · 8&nbsp;people · 10&nbsp;stars |
 | 4. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 397&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 5. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
