@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1308" viewBox="0 0 800 1308" role="img"><title>Compiler: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1308"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1260" viewBox="0 0 800 1260" role="img"><title>Compiler: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1260"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -113,52 +113,43 @@
 <text class="t" x="740" y="847">#127</text>
 <path class="l" d="M0 875.5H800"/>
 <rect class="odd" y="876" width="800" height="48"/>
-<text class="t b" x="6" y="895">A stack overflow prints a message</text>
-<text class="t b" x="6" y="913">instead of a bare trap</text>
+<text class="t b" x="6" y="895">Large return values as cheap as in</text>
+<text class="t b" x="6" y="913">Rust</text>
 <circle class="dev" cx="283" cy="890" r="5"/>
 <text class="t" x="293" y="895">0/2</text>
 <text class="s" x="278" y="912">checkpoints</text>
-<text class="t" x="390" y="895">Not finished</text>
-<text class="t" x="740" y="895">#126</text>
+<text class="t" x="390" y="895">Large inline return values cost</text>
+<text class="t" x="390" y="913">about 2.5x in a router hot path.</text>
+<text class="t" x="740" y="895">#95</text>
 <path class="l" d="M0 923.5H800"/>
-<text class="t b" x="6" y="943">Large return values as cheap as in</text>
-<text class="t b" x="6" y="961">Rust</text>
+<text class="t b" x="6" y="943">Warnings and lint levels</text>
 <circle class="dev" cx="283" cy="938" r="5"/>
 <text class="t" x="293" y="943">0/2</text>
 <text class="s" x="278" y="960">checkpoints</text>
-<text class="t" x="390" y="943">Large inline return values cost</text>
-<text class="t" x="390" y="961">about 2.5x in a router hot path.</text>
-<text class="t" x="740" y="943">#95</text>
-<path class="l" d="M0 971.5H800"/>
-<rect class="odd" y="972" width="800" height="336"/>
-<text class="t b" x="6" y="991">Warnings and lint levels</text>
-<circle class="dev" cx="283" cy="986" r="5"/>
-<text class="t" x="293" y="991">0/2</text>
-<text class="s" x="278" y="1008">checkpoints</text>
-<text class="t" x="390" y="991">`rattle lint` finds unused variables,</text>
-<text class="t" x="390" y="1009">parameters, private items, imports</text>
-<text class="t" x="390" y="1027">and `mut`, and an unused Result or</text>
-<text class="t" x="390" y="1045">#[must_use] of a function of the</text>
-<text class="t" x="390" y="1063">same crate, and a use of the</text>
-<text class="t" x="390" y="1081">crate's own deprecated items. It</text>
-<text class="t" x="390" y="1099">obeys allow, warn, deny, forbid and</text>
-<text class="t" x="390" y="1117">expect, and reports an unfulfilled</text>
-<text class="t" x="390" y="1135">#[expect] of unused_variables and</text>
-<text class="t" x="390" y="1153">unused_mut where it can be sure.</text>
-<text class="t" x="390" y="1171">Still missing: warnings from an</text>
-<text class="t" x="390" y="1189">ordinary build, an unused result or a</text>
-<text class="t" x="390" y="1207">deprecated item of another crate,</text>
-<text class="t" x="390" y="1225">#[must_use] on a type, a</text>
-<text class="t" x="390" y="1243">deprecated field or method that</text>
-<text class="t" x="390" y="1261">needs types, unreachable code, and</text>
-<text class="t" x="390" y="1279">an unfulfilled #[expect] of any other</text>
-<text class="t" x="390" y="1297">lint.</text>
-<text class="t" x="740" y="991">#878</text>
-<path class="l" d="M0 1307.5H800"/>
-<path class="l" d="M0.5 0V1308"/>
-<path class="l" d="M272 0V1308"/>
-<path class="l" d="M384 0V1308"/>
-<path class="l" d="M640 0V1308"/>
-<path class="l" d="M734 0V1308"/>
-<path class="l" d="M799.5 0V1308"/>
+<text class="t" x="390" y="943">`rattle lint` finds unused variables,</text>
+<text class="t" x="390" y="961">parameters, private items, imports</text>
+<text class="t" x="390" y="979">and `mut`, and an unused Result or</text>
+<text class="t" x="390" y="997">#[must_use] of a function of the</text>
+<text class="t" x="390" y="1015">same crate, and a use of the</text>
+<text class="t" x="390" y="1033">crate's own deprecated items. It</text>
+<text class="t" x="390" y="1051">obeys allow, warn, deny, forbid and</text>
+<text class="t" x="390" y="1069">expect, and reports an unfulfilled</text>
+<text class="t" x="390" y="1087">#[expect] of unused_variables and</text>
+<text class="t" x="390" y="1105">unused_mut where it can be sure.</text>
+<text class="t" x="390" y="1123">Still missing: warnings from an</text>
+<text class="t" x="390" y="1141">ordinary build, an unused result or a</text>
+<text class="t" x="390" y="1159">deprecated item of another crate,</text>
+<text class="t" x="390" y="1177">#[must_use] on a type, a</text>
+<text class="t" x="390" y="1195">deprecated field or method that</text>
+<text class="t" x="390" y="1213">needs types, unreachable code, and</text>
+<text class="t" x="390" y="1231">an unfulfilled #[expect] of any other</text>
+<text class="t" x="390" y="1249">lint.</text>
+<text class="t" x="740" y="943">#878</text>
+<path class="l" d="M0 1259.5H800"/>
+<path class="l" d="M0.5 0V1260"/>
+<path class="l" d="M272 0V1260"/>
+<path class="l" d="M384 0V1260"/>
+<path class="l" d="M640 0V1260"/>
+<path class="l" d="M734 0V1260"/>
+<path class="l" d="M799.5 0V1260"/>
 </svg>
