@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2898" viewBox="0 0 800 2898" role="img"><title>GPUs, accelerators and Python: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2898"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="2721" viewBox="0 0 800 2721" role="img"><title>GPUs, accelerators and Python: every feature, In development</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="2721"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -139,349 +139,321 @@
 <text class="t" x="740" y="820">#1444</text>
 <path class="l" d="M0 884.5H800"/>
 <rect class="odd" y="885" width="800" height="66"/>
-<text class="t b" x="6" y="904">32-bit float maths in kernels</text>
+<text class="t b" x="6" y="904">Use the matrix units of a chip</text>
 <circle class="dev" cx="283" cy="899" r="5"/>
 <text class="t" x="293" y="904">1/3</text>
 <text class="s" x="278" y="921">checkpoints</text>
 <text class="t" x="390" y="904">Left: NVIDIA - the same from</text>
 <text class="t" x="390" y="922">Rattle code; Other chips - the same</text>
 <text class="t" x="390" y="940">for the other makers</text>
-<text class="t" x="740" y="904">#1445</text>
+<text class="t" x="740" y="904">#1446</text>
 <path class="l" d="M0 950.5H800"/>
-<text class="t b" x="6" y="970">16-bit float maths in kernels (FP16</text>
-<text class="t b" x="6" y="988">and BF16)</text>
+<text class="t b" x="6" y="970">Call the chip makers' neural</text>
+<text class="t b" x="6" y="988">network libraries</text>
 <circle class="dev" cx="283" cy="965" r="5"/>
-<text class="t" x="293" y="970">1/4</text>
+<text class="t" x="293" y="970">1/3</text>
 <text class="s" x="278" y="987">checkpoints</text>
-<text class="t" x="390" y="970">Left: NVIDIA - BF16; NVIDIA - the</text>
-<text class="t" x="390" y="988">same from Rattle code; Other chips</text>
-<text class="t" x="390" y="1006">- the same for the other makers</text>
-<text class="t" x="740" y="970">#1445</text>
+<text class="t" x="390" y="970">Left: NVIDIA - the same from</text>
+<text class="t" x="390" y="988">Rattle code; Other chips - the same</text>
+<text class="t" x="390" y="1006">for the other makers</text>
+<text class="t" x="740" y="970">#1446</text>
 <path class="l" d="M0 1016.5H800"/>
 <rect class="odd" y="1017" width="800" height="66"/>
-<text class="t b" x="6" y="1036">Use the matrix units of a chip</text>
+<text class="t b" x="6" y="1036">Reductions: one result from a</text>
+<text class="t b" x="6" y="1054">whole array</text>
 <circle class="dev" cx="283" cy="1031" r="5"/>
 <text class="t" x="293" y="1036">1/3</text>
 <text class="s" x="278" y="1053">checkpoints</text>
 <text class="t" x="390" y="1036">Left: NVIDIA - the same from</text>
 <text class="t" x="390" y="1054">Rattle code; Other chips - the same</text>
 <text class="t" x="390" y="1072">for the other makers</text>
-<text class="t" x="740" y="1036">#1446</text>
+<text class="t" x="740" y="1036">#1447</text>
 <path class="l" d="M0 1082.5H800"/>
-<text class="t b" x="6" y="1102">Call the chip makers' neural</text>
-<text class="t b" x="6" y="1120">network libraries</text>
+<text class="t b" x="6" y="1102">Test a kernel on a computer</text>
+<text class="t b" x="6" y="1120">without the chip</text>
 <circle class="dev" cx="283" cy="1097" r="5"/>
 <text class="t" x="293" y="1102">1/3</text>
 <text class="s" x="278" y="1119">checkpoints</text>
-<text class="t" x="390" y="1102">Left: NVIDIA - the same from</text>
-<text class="t" x="390" y="1120">Rattle code; Other chips - the same</text>
-<text class="t" x="390" y="1138">for the other makers</text>
-<text class="t" x="740" y="1102">#1446</text>
+<text class="t" x="390" y="1102">Left: NVIDIA - the rest of PTX;</text>
+<text class="t" x="390" y="1120">Other chips - the same for the other</text>
+<text class="t" x="390" y="1138">makers</text>
+<text class="t" x="740" y="1102">#1449</text>
 <path class="l" d="M0 1148.5H800"/>
 <rect class="odd" y="1149" width="800" height="66"/>
-<text class="t b" x="6" y="1168">Reductions: one result from a</text>
-<text class="t b" x="6" y="1186">whole array</text>
+<text class="t b" x="6" y="1168">A kernel is checked to have no data</text>
+<text class="t b" x="6" y="1186">races</text>
 <circle class="dev" cx="283" cy="1163" r="5"/>
 <text class="t" x="293" y="1168">1/3</text>
 <text class="s" x="278" y="1185">checkpoints</text>
-<text class="t" x="390" y="1168">Left: NVIDIA - the same from</text>
-<text class="t" x="390" y="1186">Rattle code; Other chips - the same</text>
-<text class="t" x="390" y="1204">for the other makers</text>
-<text class="t" x="740" y="1168">#1447</text>
+<text class="t" x="390" y="1168">Left: NVIDIA - kernels written in</text>
+<text class="t" x="390" y="1186">Rattle; Other chips - the same for</text>
+<text class="t" x="390" y="1204">the other makers</text>
+<text class="t" x="740" y="1168">#1449</text>
 <path class="l" d="M0 1214.5H800"/>
-<text class="t b" x="6" y="1234">Test a kernel on a computer</text>
-<text class="t b" x="6" y="1252">without the chip</text>
+<text class="t b" x="6" y="1234">Run kernels on AMD GPUs (ROCm /</text>
+<text class="t b" x="6" y="1252">HIP)</text>
 <circle class="dev" cx="283" cy="1229" r="5"/>
-<text class="t" x="293" y="1234">1/3</text>
+<text class="t" x="293" y="1234">0/2</text>
 <text class="s" x="278" y="1251">checkpoints</text>
-<text class="t" x="390" y="1234">Left: NVIDIA - the rest of PTX;</text>
-<text class="t" x="390" y="1252">Other chips - the same for the other</text>
-<text class="t" x="390" y="1270">makers</text>
-<text class="t" x="740" y="1234">#1449</text>
-<path class="l" d="M0 1280.5H800"/>
-<rect class="odd" y="1281" width="800" height="66"/>
-<text class="t b" x="6" y="1300">A kernel is checked to have no data</text>
-<text class="t b" x="6" y="1318">races</text>
-<circle class="dev" cx="283" cy="1295" r="5"/>
-<text class="t" x="293" y="1300">1/3</text>
-<text class="s" x="278" y="1317">checkpoints</text>
-<text class="t" x="390" y="1300">Left: NVIDIA - kernels written in</text>
-<text class="t" x="390" y="1318">Rattle; Other chips - the same for</text>
-<text class="t" x="390" y="1336">the other makers</text>
-<text class="t" x="740" y="1300">#1449</text>
-<path class="l" d="M0 1346.5H800"/>
-<text class="t b" x="6" y="1366">Run kernels on AMD GPUs (ROCm /</text>
-<text class="t b" x="6" y="1384">HIP)</text>
-<circle class="dev" cx="283" cy="1361" r="5"/>
-<text class="t" x="293" y="1366">0/2</text>
-<text class="s" x="278" y="1383">checkpoints</text>
-<text class="t" x="390" y="1366">Not finished</text>
-<text class="t" x="740" y="1366">#298</text>
-<path class="l" d="M0 1394.5H800"/>
-<rect class="odd" y="1395" width="800" height="48"/>
-<text class="t b" x="6" y="1414">Run kernels through Vulkan or</text>
-<text class="t b" x="6" y="1432">OpenCL (SPIR-V)</text>
-<circle class="dev" cx="283" cy="1409" r="5"/>
-<text class="t" x="293" y="1414">0/2</text>
-<text class="s" x="278" y="1431">checkpoints</text>
-<text class="t" x="390" y="1414">Not finished</text>
-<text class="t" x="740" y="1414">#299</text>
-<path class="l" d="M0 1442.5H800"/>
-<text class="t b" x="6" y="1462">Run kernels on Apple GPUs (Metal)</text>
-<circle class="dev" cx="283" cy="1457" r="5"/>
-<text class="t" x="293" y="1462">0/2</text>
-<text class="s" x="278" y="1479">checkpoints</text>
-<text class="t" x="390" y="1462">Not finished</text>
-<text class="t" x="740" y="1462">#300</text>
-<path class="l" d="M0 1487.5H800"/>
-<rect class="odd" y="1488" width="800" height="66"/>
-<text class="t b" x="6" y="1507">Run on Google TPU and AWS</text>
-<text class="t b" x="6" y="1525">Trainium / Inferentia through</text>
-<text class="t b" x="6" y="1543">StableHLO</text>
-<circle class="dev" cx="283" cy="1502" r="5"/>
-<text class="t" x="293" y="1507">0/2</text>
-<text class="s" x="278" y="1524">checkpoints</text>
-<text class="t" x="390" y="1507">Not finished</text>
-<text class="t" x="740" y="1507">#24</text>
-<path class="l" d="M0 1553.5H800"/>
-<text class="t b" x="6" y="1573">Portable SIMD on the CPU</text>
-<circle class="dev" cx="283" cy="1568" r="5"/>
-<text class="t" x="293" y="1573">0/2</text>
-<text class="s" x="278" y="1590">checkpoints</text>
-<text class="t" x="390" y="1573">core::arch is missing</text>
-<text class="t" x="390" y="1591">(lang-inline-asm).</text>
-<text class="t" x="740" y="1573">#301</text>
-<path class="l" d="M0 1601.5H800"/>
-<rect class="odd" y="1602" width="800" height="48"/>
-<text class="t b" x="6" y="1621">AMD: load a kernel, copy memory</text>
-<text class="t b" x="6" y="1639">and launch it</text>
-<circle class="dev" cx="283" cy="1616" r="5"/>
-<text class="t" x="293" y="1621">0/2</text>
-<text class="s" x="278" y="1638">checkpoints</text>
-<text class="t" x="390" y="1621">Not built yet.</text>
-<text class="t" x="740" y="1621">#298</text>
-<path class="l" d="M0 1649.5H800"/>
-<text class="t b" x="6" y="1669">Vulkan and OpenCL: load a kernel,</text>
-<text class="t b" x="6" y="1687">copy memory and launch it</text>
-<circle class="dev" cx="283" cy="1664" r="5"/>
-<text class="t" x="293" y="1669">0/2</text>
-<text class="s" x="278" y="1686">checkpoints</text>
-<text class="t" x="390" y="1669">Not built yet.</text>
-<text class="t" x="740" y="1669">#299</text>
-<path class="l" d="M0 1697.5H800"/>
-<rect class="odd" y="1698" width="800" height="48"/>
-<text class="t b" x="6" y="1717">Apple Metal: load a kernel, copy</text>
-<text class="t b" x="6" y="1735">memory and launch it</text>
-<circle class="dev" cx="283" cy="1712" r="5"/>
-<text class="t" x="293" y="1717">0/2</text>
-<text class="s" x="278" y="1734">checkpoints</text>
-<text class="t" x="390" y="1717">Not built yet.</text>
-<text class="t" x="740" y="1717">#300</text>
-<path class="l" d="M0 1745.5H800"/>
-<text class="t b" x="6" y="1765">TPU and Trainium: hand a program</text>
-<text class="t b" x="6" y="1783">to the runtime and run it</text>
-<circle class="dev" cx="283" cy="1760" r="5"/>
-<text class="t" x="293" y="1765">0/2</text>
-<text class="s" x="278" y="1782">checkpoints</text>
-<text class="t" x="390" y="1765">Not built yet.</text>
-<text class="t" x="740" y="1765">#24</text>
-<path class="l" d="M0 1793.5H800"/>
-<rect class="odd" y="1794" width="800" height="45"/>
-<text class="t b" x="6" y="1813">AMD: call rocBLAS</text>
-<circle class="dev" cx="283" cy="1808" r="5"/>
-<text class="t" x="293" y="1813">0/2</text>
-<text class="s" x="278" y="1830">checkpoints</text>
-<text class="t" x="390" y="1813">Not built yet.</text>
-<text class="t" x="740" y="1813">#298</text>
-<path class="l" d="M0 1838.5H800"/>
-<text class="t b" x="6" y="1858">Apple: call Metal Performance</text>
-<text class="t b" x="6" y="1876">Shaders</text>
-<circle class="dev" cx="283" cy="1853" r="5"/>
-<text class="t" x="293" y="1858">0/2</text>
-<text class="s" x="278" y="1875">checkpoints</text>
-<text class="t" x="390" y="1858">Not built yet.</text>
-<text class="t" x="740" y="1858">#300</text>
-<path class="l" d="M0 1886.5H800"/>
-<rect class="odd" y="1887" width="800" height="48"/>
-<text class="t b" x="6" y="1906">Share arrays with Python without</text>
-<text class="t b" x="6" y="1924">copying (NumPy, DLPack)</text>
-<circle class="dev" cx="283" cy="1901" r="5"/>
-<text class="t" x="293" y="1906">0/2</text>
-<text class="s" x="278" y="1923">checkpoints</text>
-<text class="t" x="390" y="1906">Not built yet.</text>
-<text class="t" x="740" y="1906">#26</text>
-<path class="l" d="M0 1934.5H800"/>
-<text class="t b" x="6" y="1954">Use several devices at once</text>
-<circle class="dev" cx="283" cy="1949" r="5"/>
-<text class="t" x="293" y="1954">0/2</text>
-<text class="s" x="278" y="1971">checkpoints</text>
-<text class="t" x="390" y="1954">Not built yet.</text>
-<text class="t" x="740" y="1954">#1440</text>
-<path class="l" d="M0 1979.5H800"/>
-<rect class="odd" y="1980" width="800" height="48"/>
-<text class="t b" x="6" y="1999">Use several TPU or Trainium chips</text>
-<text class="t b" x="6" y="2017">at once</text>
-<circle class="dev" cx="283" cy="1994" r="5"/>
-<text class="t" x="293" y="1999">0/2</text>
-<text class="s" x="278" y="2016">checkpoints</text>
-<text class="t" x="390" y="1999">Not built yet.</text>
-<text class="t" x="740" y="1999">#24</text>
-<path class="l" d="M0 2027.5H800"/>
-<text class="t b" x="6" y="2047">Test on real GPUs in CI</text>
-<circle class="dev" cx="283" cy="2042" r="5"/>
-<text class="t" x="293" y="2047">0/2</text>
-<text class="s" x="278" y="2064">checkpoints</text>
-<text class="t" x="390" y="2047">CI has no GPU runner; the hardware</text>
-<text class="t" x="390" y="2065">test of rattle/examples/ptx-host is</text>
-<text class="t" x="390" y="2083">run by hand.</text>
-<text class="t" x="740" y="2047">#22</text>
-<path class="l" d="M0 2093.5H800"/>
-<rect class="odd" y="2094" width="800" height="45"/>
-<text class="t b" x="6" y="2113">Test on real TPU and Trainium in CI</text>
-<circle class="dev" cx="283" cy="2108" r="5"/>
-<text class="t" x="293" y="2113">0/2</text>
-<text class="s" x="278" y="2130">checkpoints</text>
-<text class="t" x="390" y="2113">CI has no such runner.</text>
-<text class="t" x="740" y="2113">#24</text>
-<path class="l" d="M0 2138.5H800"/>
-<text class="t b" x="6" y="2158">A formal model of SPIR-V, for</text>
-<text class="t b" x="6" y="2176">proofs about kernels</text>
-<circle class="dev" cx="283" cy="2153" r="5"/>
-<text class="t" x="293" y="2158">0/2</text>
-<text class="s" x="278" y="2175">checkpoints</text>
-<text class="t" x="390" y="2158">Not built yet.</text>
-<text class="t" x="740" y="2158">#1441</text>
-<path class="l" d="M0 2186.5H800"/>
-<rect class="odd" y="2187" width="800" height="48"/>
-<text class="t b" x="6" y="2206">A formal model of StableHLO, for</text>
-<text class="t b" x="6" y="2224">proofs about programs</text>
-<circle class="dev" cx="283" cy="2201" r="5"/>
-<text class="t" x="293" y="2206">0/2</text>
-<text class="s" x="278" y="2223">checkpoints</text>
-<text class="t" x="390" y="2206">Not built yet.</text>
-<text class="t" x="740" y="2206">#24</text>
-<path class="l" d="M0 2234.5H800"/>
-<text class="t b" x="6" y="2254">Intel: load a kernel, copy memory</text>
-<text class="t b" x="6" y="2272">and launch it</text>
-<circle class="dev" cx="283" cy="2249" r="5"/>
-<text class="t" x="293" y="2254">0/2</text>
-<text class="s" x="278" y="2271">checkpoints</text>
-<text class="t" x="390" y="2254">Not built yet.</text>
-<text class="t" x="740" y="2254">#1439</text>
-<path class="l" d="M0 2282.5H800"/>
-<rect class="odd" y="2283" width="800" height="48"/>
-<text class="t b" x="6" y="2302">Write a kernel once and compile it</text>
-<text class="t b" x="6" y="2320">for every GPU</text>
-<circle class="dev" cx="283" cy="2297" r="5"/>
-<text class="t" x="293" y="2302">0/2</text>
-<text class="s" x="278" y="2319">checkpoints</text>
-<text class="t" x="390" y="2302">Not built yet.</text>
-<text class="t" x="740" y="2302">#1442</text>
-<path class="l" d="M0 2330.5H800"/>
-<text class="t b" x="6" y="2350">Memory shared by the processor</text>
-<text class="t b" x="6" y="2368">and the GPU, with no copy</text>
-<circle class="dev" cx="283" cy="2345" r="5"/>
-<text class="t" x="293" y="2350">0/2</text>
-<text class="s" x="278" y="2367">checkpoints</text>
-<text class="t" x="390" y="2350">Not built yet.</text>
-<text class="t" x="740" y="2350">#300</text>
-<path class="l" d="M0 2378.5H800"/>
-<rect class="odd" y="2379" width="800" height="48"/>
-<text class="t b" x="6" y="2398">A failed launch or copy comes back</text>
-<text class="t b" x="6" y="2416">as a Rattle error</text>
-<circle class="dev" cx="283" cy="2393" r="5"/>
-<text class="t" x="293" y="2398">0/2</text>
-<text class="s" x="278" y="2415">checkpoints</text>
-<text class="t" x="390" y="2398">Not built yet.</text>
-<text class="t" x="740" y="2398">#1443</text>
-<path class="l" d="M0 2426.5H800"/>
-<text class="t b" x="6" y="2446">8-bit integer maths in kernels</text>
-<circle class="dev" cx="283" cy="2441" r="5"/>
-<text class="t" x="293" y="2446">0/2</text>
-<text class="s" x="278" y="2463">checkpoints</text>
-<text class="t" x="390" y="2446">Not built yet.</text>
-<text class="t" x="740" y="2446">#1445</text>
-<path class="l" d="M0 2471.5H800"/>
-<rect class="odd" y="2472" width="800" height="45"/>
-<text class="t b" x="6" y="2491">Intel: call oneMKL</text>
-<circle class="dev" cx="283" cy="2486" r="5"/>
-<text class="t" x="293" y="2491">0/2</text>
-<text class="s" x="278" y="2508">checkpoints</text>
-<text class="t" x="390" y="2491">Not built yet.</text>
-<text class="t" x="740" y="2491">#1439</text>
-<path class="l" d="M0 2516.5H800"/>
-<text class="t b" x="6" y="2536">Read a model as StableHLO, check</text>
-<text class="t b" x="6" y="2554">facts about it and run it</text>
-<circle class="dev" cx="283" cy="2531" r="5"/>
-<text class="t" x="293" y="2536">0/2</text>
-<text class="s" x="278" y="2553">checkpoints</text>
-<text class="t" x="390" y="2536">Not built yet.</text>
-<text class="t" x="740" y="2536">#24</text>
-<path class="l" d="M0 2564.5H800"/>
-<rect class="odd" y="2565" width="800" height="48"/>
-<text class="t b" x="6" y="2584">Use the chips of several machines</text>
-<text class="t b" x="6" y="2602">together</text>
-<circle class="dev" cx="283" cy="2579" r="5"/>
-<text class="t" x="293" y="2584">0/2</text>
-<text class="s" x="278" y="2601">checkpoints</text>
-<text class="t" x="390" y="2584">Not built yet.</text>
-<text class="t" x="740" y="2584">#1440</text>
-<path class="l" d="M0 2612.5H800"/>
-<text class="t b" x="6" y="2632">A ready-made package for GPUs</text>
-<text class="t b" x="6" y="2650">and accelerators</text>
-<circle class="dev" cx="283" cy="2627" r="5"/>
-<text class="t" x="293" y="2632">0/2</text>
-<text class="s" x="278" y="2649">checkpoints</text>
-<text class="t" x="390" y="2632">Planned as stack/gpu; see</text>
-<text class="t" x="390" y="2650">rfcs/0993-ptx-backend.md.</text>
-<text class="t" x="740" y="2632">#22</text>
-<path class="l" d="M0 2660.5H800"/>
-<rect class="odd" y="2661" width="800" height="48"/>
-<text class="t b" x="6" y="2680">Rattle kernels show up in the chip</text>
-<text class="t b" x="6" y="2698">maker's profiler</text>
-<circle class="dev" cx="283" cy="2675" r="5"/>
-<text class="t" x="293" y="2680">0/2</text>
-<text class="s" x="278" y="2697">checkpoints</text>
-<text class="t" x="390" y="2680">Not built yet.</text>
-<text class="t" x="740" y="2680">#1448</text>
-<path class="l" d="M0 2708.5H800"/>
-<text class="t b" x="6" y="2728">Step through a Rattle kernel in the</text>
-<text class="t b" x="6" y="2746">chip maker's debugger</text>
-<circle class="dev" cx="283" cy="2723" r="5"/>
-<text class="t" x="293" y="2728">0/2</text>
-<text class="s" x="278" y="2745">checkpoints</text>
-<text class="t" x="390" y="2728">Not built yet.</text>
-<text class="t" x="740" y="2728">#1448</text>
-<path class="l" d="M0 2756.5H800"/>
-<rect class="odd" y="2757" width="800" height="45"/>
-<text class="t b" x="6" y="2776">Test on real RISC-V hardware in CI</text>
-<circle class="dev" cx="283" cy="2771" r="5"/>
-<text class="t" x="293" y="2776">0/2</text>
-<text class="s" x="278" y="2793">checkpoints</text>
-<text class="t" x="390" y="2776">CI has no such runner.</text>
-<text class="t" x="740" y="2776">#14</text>
-<path class="l" d="M0 2801.5H800"/>
-<text class="t b" x="6" y="2821">A proof that a kernel or operator</text>
-<text class="t b" x="6" y="2839">gives the right result</text>
-<circle class="dev" cx="283" cy="2816" r="5"/>
-<text class="t" x="293" y="2821">0/2</text>
-<text class="s" x="278" y="2838">checkpoints</text>
-<text class="t" x="390" y="2821">Not built yet.</text>
-<text class="t" x="740" y="2821">#1449</text>
-<path class="l" d="M0 2849.5H800"/>
-<rect class="odd" y="2850" width="800" height="48"/>
-<text class="t b" x="6" y="2869">A formal model of RISC-V, for</text>
-<text class="t b" x="6" y="2887">proofs about its machine code</text>
-<circle class="dev" cx="283" cy="2864" r="5"/>
-<text class="t" x="293" y="2869">0/2</text>
-<text class="s" x="278" y="2886">checkpoints</text>
-<text class="t" x="390" y="2869">Not finished.</text>
-<text class="t" x="740" y="2869">#14</text>
-<path class="l" d="M0 2897.5H800"/>
-<path class="l" d="M0.5 0V2898"/>
-<path class="l" d="M272 0V2898"/>
-<path class="l" d="M384 0V2898"/>
-<path class="l" d="M640 0V2898"/>
-<path class="l" d="M734 0V2898"/>
-<path class="l" d="M799.5 0V2898"/>
+<text class="t" x="390" y="1234">Not finished</text>
+<text class="t" x="740" y="1234">#298</text>
+<path class="l" d="M0 1262.5H800"/>
+<rect class="odd" y="1263" width="800" height="48"/>
+<text class="t b" x="6" y="1282">Run kernels through Vulkan or</text>
+<text class="t b" x="6" y="1300">OpenCL (SPIR-V)</text>
+<circle class="dev" cx="283" cy="1277" r="5"/>
+<text class="t" x="293" y="1282">0/2</text>
+<text class="s" x="278" y="1299">checkpoints</text>
+<text class="t" x="390" y="1282">Not finished</text>
+<text class="t" x="740" y="1282">#299</text>
+<path class="l" d="M0 1310.5H800"/>
+<text class="t b" x="6" y="1330">Run kernels on Apple GPUs (Metal)</text>
+<circle class="dev" cx="283" cy="1325" r="5"/>
+<text class="t" x="293" y="1330">0/2</text>
+<text class="s" x="278" y="1347">checkpoints</text>
+<text class="t" x="390" y="1330">Not finished</text>
+<text class="t" x="740" y="1330">#300</text>
+<path class="l" d="M0 1355.5H800"/>
+<rect class="odd" y="1356" width="800" height="66"/>
+<text class="t b" x="6" y="1375">Run on Google TPU and AWS</text>
+<text class="t b" x="6" y="1393">Trainium / Inferentia through</text>
+<text class="t b" x="6" y="1411">StableHLO</text>
+<circle class="dev" cx="283" cy="1370" r="5"/>
+<text class="t" x="293" y="1375">0/2</text>
+<text class="s" x="278" y="1392">checkpoints</text>
+<text class="t" x="390" y="1375">Not finished</text>
+<text class="t" x="740" y="1375">#24</text>
+<path class="l" d="M0 1421.5H800"/>
+<text class="t b" x="6" y="1441">Portable SIMD on the CPU</text>
+<circle class="dev" cx="283" cy="1436" r="5"/>
+<text class="t" x="293" y="1441">0/2</text>
+<text class="s" x="278" y="1458">checkpoints</text>
+<text class="t" x="390" y="1441">core::arch is missing</text>
+<text class="t" x="390" y="1459">(lang-inline-asm).</text>
+<text class="t" x="740" y="1441">#301</text>
+<path class="l" d="M0 1469.5H800"/>
+<rect class="odd" y="1470" width="800" height="48"/>
+<text class="t b" x="6" y="1489">AMD: load a kernel, copy memory</text>
+<text class="t b" x="6" y="1507">and launch it</text>
+<circle class="dev" cx="283" cy="1484" r="5"/>
+<text class="t" x="293" y="1489">0/2</text>
+<text class="s" x="278" y="1506">checkpoints</text>
+<text class="t" x="390" y="1489">Not built yet.</text>
+<text class="t" x="740" y="1489">#298</text>
+<path class="l" d="M0 1517.5H800"/>
+<text class="t b" x="6" y="1537">Vulkan and OpenCL: load a kernel,</text>
+<text class="t b" x="6" y="1555">copy memory and launch it</text>
+<circle class="dev" cx="283" cy="1532" r="5"/>
+<text class="t" x="293" y="1537">0/2</text>
+<text class="s" x="278" y="1554">checkpoints</text>
+<text class="t" x="390" y="1537">Not built yet.</text>
+<text class="t" x="740" y="1537">#299</text>
+<path class="l" d="M0 1565.5H800"/>
+<rect class="odd" y="1566" width="800" height="48"/>
+<text class="t b" x="6" y="1585">Apple Metal: load a kernel, copy</text>
+<text class="t b" x="6" y="1603">memory and launch it</text>
+<circle class="dev" cx="283" cy="1580" r="5"/>
+<text class="t" x="293" y="1585">0/2</text>
+<text class="s" x="278" y="1602">checkpoints</text>
+<text class="t" x="390" y="1585">Not built yet.</text>
+<text class="t" x="740" y="1585">#300</text>
+<path class="l" d="M0 1613.5H800"/>
+<text class="t b" x="6" y="1633">TPU and Trainium: hand a program</text>
+<text class="t b" x="6" y="1651">to the runtime and run it</text>
+<circle class="dev" cx="283" cy="1628" r="5"/>
+<text class="t" x="293" y="1633">0/2</text>
+<text class="s" x="278" y="1650">checkpoints</text>
+<text class="t" x="390" y="1633">Not built yet.</text>
+<text class="t" x="740" y="1633">#24</text>
+<path class="l" d="M0 1661.5H800"/>
+<rect class="odd" y="1662" width="800" height="45"/>
+<text class="t b" x="6" y="1681">AMD: call rocBLAS</text>
+<circle class="dev" cx="283" cy="1676" r="5"/>
+<text class="t" x="293" y="1681">0/2</text>
+<text class="s" x="278" y="1698">checkpoints</text>
+<text class="t" x="390" y="1681">Not built yet.</text>
+<text class="t" x="740" y="1681">#298</text>
+<path class="l" d="M0 1706.5H800"/>
+<text class="t b" x="6" y="1726">Apple: call Metal Performance</text>
+<text class="t b" x="6" y="1744">Shaders</text>
+<circle class="dev" cx="283" cy="1721" r="5"/>
+<text class="t" x="293" y="1726">0/2</text>
+<text class="s" x="278" y="1743">checkpoints</text>
+<text class="t" x="390" y="1726">Not built yet.</text>
+<text class="t" x="740" y="1726">#300</text>
+<path class="l" d="M0 1754.5H800"/>
+<rect class="odd" y="1755" width="800" height="48"/>
+<text class="t b" x="6" y="1774">Share arrays with Python without</text>
+<text class="t b" x="6" y="1792">copying (NumPy, DLPack)</text>
+<circle class="dev" cx="283" cy="1769" r="5"/>
+<text class="t" x="293" y="1774">0/2</text>
+<text class="s" x="278" y="1791">checkpoints</text>
+<text class="t" x="390" y="1774">Not built yet.</text>
+<text class="t" x="740" y="1774">#26</text>
+<path class="l" d="M0 1802.5H800"/>
+<text class="t b" x="6" y="1822">Use several devices at once</text>
+<circle class="dev" cx="283" cy="1817" r="5"/>
+<text class="t" x="293" y="1822">0/2</text>
+<text class="s" x="278" y="1839">checkpoints</text>
+<text class="t" x="390" y="1822">Not built yet.</text>
+<text class="t" x="740" y="1822">#1440</text>
+<path class="l" d="M0 1847.5H800"/>
+<rect class="odd" y="1848" width="800" height="48"/>
+<text class="t b" x="6" y="1867">Use several TPU or Trainium chips</text>
+<text class="t b" x="6" y="1885">at once</text>
+<circle class="dev" cx="283" cy="1862" r="5"/>
+<text class="t" x="293" y="1867">0/2</text>
+<text class="s" x="278" y="1884">checkpoints</text>
+<text class="t" x="390" y="1867">Not built yet.</text>
+<text class="t" x="740" y="1867">#24</text>
+<path class="l" d="M0 1895.5H800"/>
+<text class="t b" x="6" y="1915">Test on real GPUs in CI</text>
+<circle class="dev" cx="283" cy="1910" r="5"/>
+<text class="t" x="293" y="1915">0/2</text>
+<text class="s" x="278" y="1932">checkpoints</text>
+<text class="t" x="390" y="1915">CI has no GPU runner; the hardware</text>
+<text class="t" x="390" y="1933">test of rattle/examples/ptx-host is</text>
+<text class="t" x="390" y="1951">run by hand.</text>
+<text class="t" x="740" y="1915">#22</text>
+<path class="l" d="M0 1961.5H800"/>
+<rect class="odd" y="1962" width="800" height="45"/>
+<text class="t b" x="6" y="1981">Test on real TPU and Trainium in CI</text>
+<circle class="dev" cx="283" cy="1976" r="5"/>
+<text class="t" x="293" y="1981">0/2</text>
+<text class="s" x="278" y="1998">checkpoints</text>
+<text class="t" x="390" y="1981">CI has no such runner.</text>
+<text class="t" x="740" y="1981">#24</text>
+<path class="l" d="M0 2006.5H800"/>
+<text class="t b" x="6" y="2026">A formal model of SPIR-V, for</text>
+<text class="t b" x="6" y="2044">proofs about kernels</text>
+<circle class="dev" cx="283" cy="2021" r="5"/>
+<text class="t" x="293" y="2026">0/2</text>
+<text class="s" x="278" y="2043">checkpoints</text>
+<text class="t" x="390" y="2026">Not built yet.</text>
+<text class="t" x="740" y="2026">#1441</text>
+<path class="l" d="M0 2054.5H800"/>
+<rect class="odd" y="2055" width="800" height="48"/>
+<text class="t b" x="6" y="2074">A formal model of StableHLO, for</text>
+<text class="t b" x="6" y="2092">proofs about programs</text>
+<circle class="dev" cx="283" cy="2069" r="5"/>
+<text class="t" x="293" y="2074">0/2</text>
+<text class="s" x="278" y="2091">checkpoints</text>
+<text class="t" x="390" y="2074">Not built yet.</text>
+<text class="t" x="740" y="2074">#24</text>
+<path class="l" d="M0 2102.5H800"/>
+<text class="t b" x="6" y="2122">Intel: load a kernel, copy memory</text>
+<text class="t b" x="6" y="2140">and launch it</text>
+<circle class="dev" cx="283" cy="2117" r="5"/>
+<text class="t" x="293" y="2122">0/2</text>
+<text class="s" x="278" y="2139">checkpoints</text>
+<text class="t" x="390" y="2122">Not built yet.</text>
+<text class="t" x="740" y="2122">#1439</text>
+<path class="l" d="M0 2150.5H800"/>
+<rect class="odd" y="2151" width="800" height="48"/>
+<text class="t b" x="6" y="2170">Write a kernel once and compile it</text>
+<text class="t b" x="6" y="2188">for every GPU</text>
+<circle class="dev" cx="283" cy="2165" r="5"/>
+<text class="t" x="293" y="2170">0/2</text>
+<text class="s" x="278" y="2187">checkpoints</text>
+<text class="t" x="390" y="2170">Not built yet.</text>
+<text class="t" x="740" y="2170">#1442</text>
+<path class="l" d="M0 2198.5H800"/>
+<text class="t b" x="6" y="2218">Memory shared by the processor</text>
+<text class="t b" x="6" y="2236">and the GPU, with no copy</text>
+<circle class="dev" cx="283" cy="2213" r="5"/>
+<text class="t" x="293" y="2218">0/2</text>
+<text class="s" x="278" y="2235">checkpoints</text>
+<text class="t" x="390" y="2218">Not built yet.</text>
+<text class="t" x="740" y="2218">#300</text>
+<path class="l" d="M0 2246.5H800"/>
+<rect class="odd" y="2247" width="800" height="48"/>
+<text class="t b" x="6" y="2266">A failed launch or copy comes back</text>
+<text class="t b" x="6" y="2284">as a Rattle error</text>
+<circle class="dev" cx="283" cy="2261" r="5"/>
+<text class="t" x="293" y="2266">0/2</text>
+<text class="s" x="278" y="2283">checkpoints</text>
+<text class="t" x="390" y="2266">Not built yet.</text>
+<text class="t" x="740" y="2266">#1443</text>
+<path class="l" d="M0 2294.5H800"/>
+<text class="t b" x="6" y="2314">Intel: call oneMKL</text>
+<circle class="dev" cx="283" cy="2309" r="5"/>
+<text class="t" x="293" y="2314">0/2</text>
+<text class="s" x="278" y="2331">checkpoints</text>
+<text class="t" x="390" y="2314">Not built yet.</text>
+<text class="t" x="740" y="2314">#1439</text>
+<path class="l" d="M0 2339.5H800"/>
+<rect class="odd" y="2340" width="800" height="48"/>
+<text class="t b" x="6" y="2359">Read a model as StableHLO, check</text>
+<text class="t b" x="6" y="2377">facts about it and run it</text>
+<circle class="dev" cx="283" cy="2354" r="5"/>
+<text class="t" x="293" y="2359">0/2</text>
+<text class="s" x="278" y="2376">checkpoints</text>
+<text class="t" x="390" y="2359">Not built yet.</text>
+<text class="t" x="740" y="2359">#24</text>
+<path class="l" d="M0 2387.5H800"/>
+<text class="t b" x="6" y="2407">Use the chips of several machines</text>
+<text class="t b" x="6" y="2425">together</text>
+<circle class="dev" cx="283" cy="2402" r="5"/>
+<text class="t" x="293" y="2407">0/2</text>
+<text class="s" x="278" y="2424">checkpoints</text>
+<text class="t" x="390" y="2407">Not built yet.</text>
+<text class="t" x="740" y="2407">#1440</text>
+<path class="l" d="M0 2435.5H800"/>
+<rect class="odd" y="2436" width="800" height="48"/>
+<text class="t b" x="6" y="2455">A ready-made package for GPUs</text>
+<text class="t b" x="6" y="2473">and accelerators</text>
+<circle class="dev" cx="283" cy="2450" r="5"/>
+<text class="t" x="293" y="2455">0/2</text>
+<text class="s" x="278" y="2472">checkpoints</text>
+<text class="t" x="390" y="2455">Planned as stack/gpu; see</text>
+<text class="t" x="390" y="2473">rfcs/0993-ptx-backend.md.</text>
+<text class="t" x="740" y="2455">#22</text>
+<path class="l" d="M0 2483.5H800"/>
+<text class="t b" x="6" y="2503">Rattle kernels show up in the chip</text>
+<text class="t b" x="6" y="2521">maker's profiler</text>
+<circle class="dev" cx="283" cy="2498" r="5"/>
+<text class="t" x="293" y="2503">0/2</text>
+<text class="s" x="278" y="2520">checkpoints</text>
+<text class="t" x="390" y="2503">Not built yet.</text>
+<text class="t" x="740" y="2503">#1448</text>
+<path class="l" d="M0 2531.5H800"/>
+<rect class="odd" y="2532" width="800" height="48"/>
+<text class="t b" x="6" y="2551">Step through a Rattle kernel in the</text>
+<text class="t b" x="6" y="2569">chip maker's debugger</text>
+<circle class="dev" cx="283" cy="2546" r="5"/>
+<text class="t" x="293" y="2551">0/2</text>
+<text class="s" x="278" y="2568">checkpoints</text>
+<text class="t" x="390" y="2551">Not built yet.</text>
+<text class="t" x="740" y="2551">#1448</text>
+<path class="l" d="M0 2579.5H800"/>
+<text class="t b" x="6" y="2599">Test on real RISC-V hardware in CI</text>
+<circle class="dev" cx="283" cy="2594" r="5"/>
+<text class="t" x="293" y="2599">0/2</text>
+<text class="s" x="278" y="2616">checkpoints</text>
+<text class="t" x="390" y="2599">CI has no such runner.</text>
+<text class="t" x="740" y="2599">#14</text>
+<path class="l" d="M0 2624.5H800"/>
+<rect class="odd" y="2625" width="800" height="48"/>
+<text class="t b" x="6" y="2644">A proof that a kernel or operator</text>
+<text class="t b" x="6" y="2662">gives the right result</text>
+<circle class="dev" cx="283" cy="2639" r="5"/>
+<text class="t" x="293" y="2644">0/2</text>
+<text class="s" x="278" y="2661">checkpoints</text>
+<text class="t" x="390" y="2644">Not built yet.</text>
+<text class="t" x="740" y="2644">#1449</text>
+<path class="l" d="M0 2672.5H800"/>
+<text class="t b" x="6" y="2692">A formal model of RISC-V, for</text>
+<text class="t b" x="6" y="2710">proofs about its machine code</text>
+<circle class="dev" cx="283" cy="2687" r="5"/>
+<text class="t" x="293" y="2692">0/2</text>
+<text class="s" x="278" y="2709">checkpoints</text>
+<text class="t" x="390" y="2692">Not finished.</text>
+<text class="t" x="740" y="2692">#14</text>
+<path class="l" d="M0 2720.5H800"/>
+<path class="l" d="M0.5 0V2721"/>
+<path class="l" d="M272 0V2721"/>
+<path class="l" d="M384 0V2721"/>
+<path class="l" d="M640 0V2721"/>
+<path class="l" d="M734 0V2721"/>
+<path class="l" d="M799.5 0V2721"/>
 </svg>
