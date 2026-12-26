@@ -1,25 +1,25 @@
 # Open Rattle in numbers
 
-Counted 26 December 2026, 06:43 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 26 December 2026, 06:48 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
 | Commits ahead of upstream | 4859 |
 | Contributors | 90 |
 | Pull requests merged | 1305 |
-| Stars | 118 |
+| Stars | 119 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4859&nbsp;commits · 90&nbsp;people · 118&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 4859&nbsp;commits · 90&nbsp;people · 119&nbsp;stars |
 | 2. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 570&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
-| 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 545&nbsp;commits · 7&nbsp;people · 10&nbsp;stars |
+| 3. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 553&nbsp;commits · 8&nbsp;people · 10&nbsp;stars |
 | 4. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 397&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 5. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 6. [disturbing/rattle](https://github.com/disturbing/rattle) | 238&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
-| 7. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 231&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
+| 7. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 232&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 8. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 147&nbsp;commits · 17&nbsp;people · 12&nbsp;stars |
 | 9. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 4&nbsp;stars |
 | 10. [xymoxy/rattle](https://github.com/xymoxy/rattle) | 114&nbsp;commits · 17&nbsp;people · 8&nbsp;stars |
