@@ -249,8 +249,8 @@
 <text class="t" font-size="12" x="520" y="619">n/a</text>
 <circle class="na" cx="611" cy="614" r="4.3"/>
 <text class="t" font-size="12" x="619" y="619">n/a</text>
-<circle class="yes" cx="710" cy="614" r="5"/>
-<text class="t" font-size="12" x="718" y="619">2/2</text>
+<circle class="dev" cx="710" cy="614" r="5"/>
+<text class="t" font-size="12" x="718" y="619">0/2</text>
 <text class="s" style="font-size:11px" x="705" y="636">checkpoints ·</text>
 <text class="s" style="font-size:11px" x="705" y="651">Actions, x86-64</text>
 <text class="s" style="font-size:11px" x="705" y="666">and ARM64</text>
