@@ -1,26 +1,26 @@
 # Open Rattle in numbers
 
-Counted 26 December 2026, 19:28 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 27 December 2026, 00:24 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 5159 |
+| Commits ahead of upstream | 5196 |
 | Contributors | 96 |
-| Pull requests merged | 1381 |
-| Stars | 123 |
+| Pull requests merged | 1395 |
+| Stars | 124 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 5159&nbsp;commits · 96&nbsp;people · 123&nbsp;stars |
-| 2. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 647&nbsp;commits · 16&nbsp;people · 10&nbsp;stars |
-| 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 576&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 5196&nbsp;commits · 96&nbsp;people · 124&nbsp;stars |
+| 2. [cfigueiroa/guizo](https://github.com/cfigueiroa/guizo) | 694&nbsp;commits · 20&nbsp;people · 10&nbsp;stars |
+| 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 609&nbsp;commits · 7&nbsp;people · 3&nbsp;stars |
 | 4. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 397&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 5. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 6. [disturbing/rattle](https://github.com/disturbing/rattle) | 260&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
+| 5. [disturbing/rattle](https://github.com/disturbing/rattle) | 264&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
+| 6. [springmin/rattle](https://github.com/springmin/rattle) | 261&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 7. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 243&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
-| 8. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 159&nbsp;commits · 17&nbsp;people · 12&nbsp;stars |
+| 8. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 169&nbsp;commits · 18&nbsp;people · 12&nbsp;stars |
 | 9. [davesnx/rattle-wasm](https://github.com/davesnx/rattle-wasm) | 135&nbsp;commits · 1&nbsp;person · 5&nbsp;stars |
 | 10. [pmarreck/rattle](https://github.com/pmarreck/rattle) | 118&nbsp;commits · 6&nbsp;people · 1&nbsp;star |
 
