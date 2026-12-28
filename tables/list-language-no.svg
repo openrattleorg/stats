@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img"><title>Language: every feature, Not planned</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="150"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="294" viewBox="0 0 800 294" role="img"><title>Language: every feature, Not planned</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="294"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -10,17 +10,25 @@
 <text class="t b" x="6" y="67">destructors</text>
 <circle class="no" cx="283" cy="44" r="5"/>
 <text class="t" x="293" y="49">Not planned</text>
-<text class="t" x="390" y="49">Upstream design in</text>
-<text class="t" x="390" y="67">rattle/docs/REFERENCE.md: a</text>
-<text class="t" x="390" y="85">panic aborts and nothing unwinds,</text>
-<text class="t" x="390" y="103">so proofs never need an unwind</text>
-<text class="t" x="390" y="121">path. catch_unwind exists but</text>
-<text class="t" x="390" y="139">cannot catch a panic.</text>
-<path class="l" d="M0 149.5H800"/>
-<path class="l" d="M0.5 0V150"/>
-<path class="l" d="M272 0V150"/>
-<path class="l" d="M384 0V150"/>
-<path class="l" d="M640 0V150"/>
-<path class="l" d="M734 0V150"/>
-<path class="l" d="M799.5 0V150"/>
+<text class="t" x="390" y="49">By default a panic aborts and</text>
+<text class="t" x="390" y="67">nothing unwinds, so proofs never</text>
+<text class="t" x="390" y="85">need an unwind path, and</text>
+<text class="t" x="390" y="103">catch_unwind can't catch a panic.</text>
+<text class="t" x="390" y="121">A program built with --unproved</text>
+<text class="t" x="390" y="139">--panic unwind runs its</text>
+<text class="t" x="390" y="157">destructors, and catch_unwind, join</text>
+<text class="t" x="390" y="175">and a poisoned lock work as in Rust</text>
+<text class="t" x="390" y="193">(rfcs/2080-unwinding.md). One</text>
+<text class="t" x="390" y="211">difference stays: a panic that</text>
+<text class="t" x="390" y="229">leaves a destructor always ends</text>
+<text class="t" x="390" y="247">that program, and Rust unwinds</text>
+<text class="t" x="390" y="265">unless another panic runs the</text>
+<text class="t" x="390" y="283">destructor.</text>
+<path class="l" d="M0 293.5H800"/>
+<path class="l" d="M0.5 0V294"/>
+<path class="l" d="M272 0V294"/>
+<path class="l" d="M384 0V294"/>
+<path class="l" d="M640 0V294"/>
+<path class="l" d="M734 0V294"/>
+<path class="l" d="M799.5 0V294"/>
 </svg>
