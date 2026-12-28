@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-28T12:35:22Z",
- "as_of": "2026-12-28T12:35:22Z",
+ "updated": "2026-12-28T12:41:00Z",
+ "as_of": "2026-12-28T12:41:00Z",
  "repo": {
   "name": "openrattleorg/rattle",
   "stars": 138,
@@ -33,7 +33,7 @@
    },
    {
     "name": "roscopeco/rattle",
-    "ahead": 419,
+    "ahead": 431,
     "contributors": 1,
     "stars": 0
    },
@@ -76,7 +76,7 @@
   ]
  },
  "state": {
-  "turn": 1605,
+  "turn": 1606,
   "upstream": {
    "pushed_at": "2026-12-17T18:59:46Z",
    "branch": "main",
@@ -88,13 +88,13 @@
   "tracked": {
    "openrattleorg/rattle": {
     "branch": "main",
-    "pushed_at": "2026-12-28T12:32:31Z",
+    "pushed_at": "2026-12-28T12:39:19Z",
     "stars": 138,
     "ahead": 5742,
     "contributors": 97,
-    "measured": "2026-12-28T12:32:31Z",
+    "measured": "2026-12-28T12:39:19Z",
     "base": "2026-12-17T18:59:46Z",
-    "checked": "2026-12-28T12:35:22Z"
+    "checked": "2026-12-28T12:41:00Z"
    },
    "xymoxy/rattle": {
     "branch": "main",
@@ -103,8 +103,8 @@
     "ahead": 116,
     "contributors": 18,
     "measured": "2026-12-27T01:46:19Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "cykaan/rattle-tr": {
     "branch": "main",
@@ -123,8 +123,8 @@
     "ahead": 299,
     "contributors": 1,
     "measured": "2026-12-28T08:36:20Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "cfigueiroa/guizo": {
     "branch": "main",
@@ -168,13 +168,13 @@
    },
    "roscopeco/rattle": {
     "branch": "arm64-verified",
-    "pushed_at": "2026-12-28T12:28:41Z",
+    "pushed_at": "2026-12-28T12:40:59Z",
     "stars": 0,
-    "ahead": 419,
+    "ahead": 431,
     "contributors": 1,
-    "measured": "2026-12-28T12:28:41Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "measured": "2026-12-28T12:40:59Z",
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "rattlelang/rattle": {
     "branch": "main",
@@ -183,8 +183,8 @@
     "ahead": 198,
     "contributors": 18,
     "measured": "2026-12-28T11:47:44Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "pmarreck/rattle": {
     "branch": "main",
@@ -193,8 +193,8 @@
     "ahead": 129,
     "contributors": 6,
     "measured": "2026-12-28T03:11:55Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "second-state/rattle": {
     "branch": "main",
@@ -203,18 +203,18 @@
     "ahead": 137,
     "contributors": 2,
     "measured": "2026-12-28T12:18:14Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "parasxos/rattle-arm64": {
     "branch": "main",
-    "pushed_at": "2026-12-28T12:28:07Z",
+    "pushed_at": "2026-12-28T12:39:20Z",
     "stars": 0,
     "ahead": 323,
     "contributors": 1,
-    "measured": "2026-12-28T12:28:07Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "measured": "2026-12-28T12:39:20Z",
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    },
    "disturbing/rattled": {
     "branch": "main",
@@ -233,13 +233,13 @@
     "ahead": 104,
     "contributors": 3,
     "measured": "2026-12-28T12:10:58Z",
-    "base": "2026-12-28T12:27:24Z",
-    "checked": "2026-12-28T12:29:42Z"
+    "base": "2026-12-28T12:39:19Z",
+    "checked": "2026-12-28T12:41:00Z"
    }
   },
   "queue": [],
   "sweep": {
-   "page": 3,
+   "page": 5,
    "started": "2026-12-28T12:29:42Z",
    "since": "2026-12-28T08:21:39Z",
    "sweeps": 45,
@@ -248,7 +248,7 @@
   "counts": {
    "forks": 72,
    "merged_prs": 1491,
-   "checked": "2026-12-28T12:35:22Z"
+   "checked": "2026-12-28T12:41:00Z"
   }
  }
 }
