@@ -18,9 +18,9 @@ Counted 28 December 2026, 12:18 UTC. A job counts again about every six minutes 
 | 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 695&nbsp;commits · 12&nbsp;people · 3&nbsp;stars |
 | 4. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 412&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 5. [parasxos/rattle-arm64](https://github.com/parasxos/rattle-arm64) | 322&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 6. [disturbing/rattled](https://github.com/disturbing/rattled) | 304&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
+| 6. [disturbing/rattled](https://github.com/disturbing/rattled) | 307&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
 | 7. [springmin/rattle](https://github.com/springmin/rattle) | 299&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 8. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 254&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
+| 8. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 255&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 9. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 198&nbsp;commits · 18&nbsp;people · 13&nbsp;stars |
 | 10. [second-state/rattle](https://github.com/second-state/rattle) | 137&nbsp;commits · 2&nbsp;people · 1&nbsp;star |
 
