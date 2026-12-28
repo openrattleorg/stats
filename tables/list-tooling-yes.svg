@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1017" viewBox="0 0 800 1017" role="img"><title>Tools: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1017"/><path class="l" d="M0 .5H800"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1065" viewBox="0 0 800 1065" role="img"><title>Tools: every feature, Done</title><style>svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px}.bg{fill:#fff}.head,.odd{fill:#f6f8fa}.t{fill:#1f2328}.b{font-weight:600}.s{fill:#59636e;font-size:12px}.l{stroke:#d1d9e0;fill:none}.yes{fill:#1a9c46}.dev{fill:#e3b008}.no{fill:#d1242f}.na{fill:none;stroke:#818b98;stroke-width:1.5}@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.head,.odd{fill:#151b23}.t{fill:#f0f6fc}.s{fill:#9198a1}.l{stroke:#3d444d}.yes{fill:#3fb950}.dev{fill:#f2cc60}.no{fill:#f85149}}</style><rect class="bg" width="800" height="1065"/><path class="l" d="M0 .5H800"/>
 <rect class="head" y="0" width="800" height="30"/>
 <text class="t b" font-size="13" x="6" y="19">Feature</text>
 <text class="t b" font-size="13" x="278" y="19">Status</text>
@@ -139,55 +139,65 @@
 <text class="t" x="646" y="730">2026-12-20</text>
 <path class="l" d="M0 758.5H800"/>
 <rect class="odd" y="759" width="800" height="48"/>
-<text class="t b" x="6" y="778">Add a dependency from the</text>
-<text class="t b" x="6" y="796">command line</text>
+<text class="t b" x="6" y="778">Warn when a dependency has a</text>
+<text class="t b" x="6" y="796">known vulnerability</text>
 <circle class="yes" cx="283" cy="773" r="5"/>
 <text class="t" x="293" y="778">2/2</text>
 <text class="s" x="278" y="795">checkpoints</text>
-<text class="t" x="390" y="778">test_add_writes_entry_and_</text>
-<text class="t" x="390" y="796">rechecks_sha256</text>
-<text class="t" x="646" y="778">2026-12-20</text>
+<text class="t" x="390" y="778">test_a_known_vulnerability_in_</text>
+<text class="t" x="390" y="796">the_lock_exits_nonzero</text>
+<text class="t" x="646" y="778">2026-12-21</text>
+<text class="t" x="740" y="778">#1156</text>
 <path class="l" d="M0 806.5H800"/>
-<text class="t b" x="6" y="826">Print the dependency graph</text>
+<text class="t b" x="6" y="826">Add a dependency from the</text>
+<text class="t b" x="6" y="844">command line</text>
 <circle class="yes" cx="283" cy="821" r="5"/>
 <text class="t" x="293" y="826">2/2</text>
 <text class="s" x="278" y="843">checkpoints</text>
-<text class="t" x="390" y="826">test_the_tree_is_drawn_like_</text>
-<text class="t" x="390" y="844">cargo_tree</text>
-<text class="t" x="646" y="826">2026-12-22</text>
+<text class="t" x="390" y="826">test_add_writes_entry_and_</text>
+<text class="t" x="390" y="844">rechecks_sha256</text>
+<text class="t" x="646" y="826">2026-12-20</text>
 <path class="l" d="M0 854.5H800"/>
-<rect class="odd" y="855" width="800" height="66"/>
-<text class="t b" x="6" y="874">Copy every dependency's source</text>
-<text class="t b" x="6" y="892">into the repo</text>
+<rect class="odd" y="855" width="800" height="48"/>
+<text class="t b" x="6" y="874">Print the dependency graph</text>
 <circle class="yes" cx="283" cy="869" r="5"/>
 <text class="t" x="293" y="874">2/2</text>
 <text class="s" x="278" y="891">checkpoints</text>
-<text class="t" x="390" y="874">test_every_package_is_copied_</text>
-<text class="t" x="390" y="892">into_its_folder_and_the_paths_are_</text>
-<text class="t" x="390" y="910">printed</text>
+<text class="t" x="390" y="874">test_the_tree_is_drawn_like_</text>
+<text class="t" x="390" y="892">cargo_tree</text>
 <text class="t" x="646" y="874">2026-12-22</text>
-<path class="l" d="M0 920.5H800"/>
-<text class="t b" x="6" y="940">Machine-readable package and</text>
-<text class="t b" x="6" y="958">dependency data</text>
-<circle class="yes" cx="283" cy="935" r="5"/>
-<text class="t" x="293" y="940">2/2</text>
-<text class="s" x="278" y="957">checkpoints</text>
-<text class="t" x="390" y="940">test_format_version_and_one_line</text>
-<text class="t" x="646" y="940">2026-12-22</text>
+<path class="l" d="M0 902.5H800"/>
+<text class="t b" x="6" y="922">Copy every dependency's source</text>
+<text class="t b" x="6" y="940">into the repo</text>
+<circle class="yes" cx="283" cy="917" r="5"/>
+<text class="t" x="293" y="922">2/2</text>
+<text class="s" x="278" y="939">checkpoints</text>
+<text class="t" x="390" y="922">test_every_package_is_copied_</text>
+<text class="t" x="390" y="940">into_its_folder_and_the_paths_are_</text>
+<text class="t" x="390" y="958">printed</text>
+<text class="t" x="646" y="922">2026-12-22</text>
 <path class="l" d="M0 968.5H800"/>
 <rect class="odd" y="969" width="800" height="48"/>
-<text class="t b" x="6" y="988">A command that runs again after</text>
-<text class="t b" x="6" y="1006">each change</text>
+<text class="t b" x="6" y="988">Machine-readable package and</text>
+<text class="t b" x="6" y="1006">dependency data</text>
 <circle class="yes" cx="283" cy="983" r="5"/>
 <text class="t" x="293" y="988">2/2</text>
 <text class="s" x="278" y="1005">checkpoints</text>
-<text class="t" x="390" y="988">test_a_save_starts_one_more_run</text>
-<text class="t" x="646" y="988">2026-12-28</text>
+<text class="t" x="390" y="988">test_format_version_and_one_line</text>
+<text class="t" x="646" y="988">2026-12-22</text>
 <path class="l" d="M0 1016.5H800"/>
-<path class="l" d="M0.5 0V1017"/>
-<path class="l" d="M272 0V1017"/>
-<path class="l" d="M384 0V1017"/>
-<path class="l" d="M640 0V1017"/>
-<path class="l" d="M734 0V1017"/>
-<path class="l" d="M799.5 0V1017"/>
+<text class="t b" x="6" y="1036">A command that runs again after</text>
+<text class="t b" x="6" y="1054">each change</text>
+<circle class="yes" cx="283" cy="1031" r="5"/>
+<text class="t" x="293" y="1036">2/2</text>
+<text class="s" x="278" y="1053">checkpoints</text>
+<text class="t" x="390" y="1036">test_a_save_starts_one_more_run</text>
+<text class="t" x="646" y="1036">2026-12-28</text>
+<path class="l" d="M0 1064.5H800"/>
+<path class="l" d="M0.5 0V1065"/>
+<path class="l" d="M272 0V1065"/>
+<path class="l" d="M384 0V1065"/>
+<path class="l" d="M640 0V1065"/>
+<path class="l" d="M734 0V1065"/>
+<path class="l" d="M799.5 0V1065"/>
 </svg>
