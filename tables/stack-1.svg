@@ -7,10 +7,10 @@
 <path class="l" d="M0 29.5H800"/>
 <text class="t b" x="6" y="49">Everything</text>
 <circle class="dev" cx="331" cy="44" r="5"/>
-<text class="t" x="341" y="49">348/519</text>
+<text class="t" x="341" y="49">349/520</text>
 <text class="s" x="326" y="66">features</text>
 <text class="t" x="486" y="49">171</text>
-<text class="t" x="646" y="49">519</text>
+<text class="t" x="646" y="49">520</text>
 <path class="l" d="M0 74.5H800"/>
 <rect class="odd" y="75" width="800" height="45"/>
 <text class="t b" x="6" y="94">Language</text>
@@ -45,10 +45,10 @@
 <rect class="odd" y="255" width="800" height="45"/>
 <text class="t b" x="6" y="274">Tools</text>
 <circle class="dev" cx="331" cy="269" r="5"/>
-<text class="t" x="341" y="274">21/32</text>
+<text class="t" x="341" y="274">22/33</text>
 <text class="s" x="326" y="291">features</text>
 <text class="t" x="486" y="274">11</text>
-<text class="t" x="646" y="274">32</text>
+<text class="t" x="646" y="274">33</text>
 <path class="l" d="M0 299.5H800"/>
 <text class="t b" x="6" y="319">Front end and UI</text>
 <circle class="dev" cx="331" cy="314" r="5"/>

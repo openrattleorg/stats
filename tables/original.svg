@@ -31,9 +31,9 @@
 <text class="s" x="566" y="201">features</text>
 <path class="l" d="M0 209.5H800"/>
 <text class="t b" x="6" y="229">Developer tools</text>
-<text class="t" x="326" y="229">6/32</text>
+<text class="t" x="326" y="229">6/33</text>
 <text class="s" x="326" y="246">features</text>
-<text class="t" x="566" y="229">21/32</text>
+<text class="t" x="566" y="229">22/33</text>
 <text class="s" x="566" y="246">features</text>
 <path class="l" d="M0 254.5H800"/>
 <rect class="odd" y="255" width="800" height="45"/>
@@ -70,9 +70,9 @@
 <text class="s" x="566" y="471">features</text>
 <path class="l" d="M0 479.5H800"/>
 <text class="t b" x="6" y="499">Everything</text>
-<text class="t" x="326" y="499">121/544</text>
+<text class="t" x="326" y="499">121/545</text>
 <text class="s" x="326" y="516">features</text>
-<text class="t" x="566" y="499">351/544</text>
+<text class="t" x="566" y="499">352/545</text>
 <text class="s" x="566" y="516">features</text>
 <path class="l" d="M0 524.5H800"/>
 <rect class="odd" y="525" width="800" height="30"/>

@@ -60,24 +60,24 @@
 <text class="t b" font-size="12" x="4" y="163">Rattle compiler</text>
 <text class="t b" font-size="12" x="4" y="181">runs on it</text>
 <circle class="dev" cx="116" cy="158" r="5"/>
-<text class="t" font-size="12" x="124" y="163">29/51</text>
+<text class="t" font-size="12" x="124" y="163">30/52</text>
 <text class="s" style="font-size:11px" x="111" y="180">features</text>
 <circle class="dev" cx="193" cy="158" r="5"/>
-<text class="t" font-size="12" x="201" y="163">0/51</text>
+<text class="t" font-size="12" x="201" y="163">0/52</text>
 <text class="s" style="font-size:11px" x="188" y="180">features</text>
 <circle class="dev" cx="270" cy="158" r="5"/>
-<text class="t" font-size="12" x="278" y="163">0/51</text>
+<text class="t" font-size="12" x="278" y="163">0/52</text>
 <text class="s" style="font-size:11px" x="265" y="180">features</text>
 <circle class="dev" cx="347" cy="158" r="5"/>
-<text class="t" font-size="12" x="355" y="163">0/51</text>
+<text class="t" font-size="12" x="355" y="163">0/52</text>
 <text class="s" style="font-size:11px" x="342" y="180">features ·</text>
 <text class="s" style="font-size:11px" x="342" y="195">use a Linux</text>
 <text class="s" style="font-size:11px" x="342" y="210">VM</text>
 <circle class="dev" cx="424" cy="158" r="5"/>
-<text class="t" font-size="12" x="432" y="163">0/51</text>
+<text class="t" font-size="12" x="432" y="163">0/52</text>
 <text class="s" style="font-size:11px" x="419" y="180">features</text>
 <circle class="dev" cx="501" cy="158" r="5"/>
-<text class="t" font-size="12" x="509" y="163">0/51</text>
+<text class="t" font-size="12" x="509" y="163">0/52</text>
 <text class="s" style="font-size:11px" x="496" y="180">features</text>
 <circle class="no" cx="578" cy="158" r="5"/>
 <text class="t" font-size="12" x="586" y="163">Not</text>
