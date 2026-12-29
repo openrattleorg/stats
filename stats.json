@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T06:44:12Z",
- "as_of": "2026-12-29T06:44:12Z",
+ "updated": "2026-12-29T06:50:07Z",
+ "as_of": "2026-12-29T06:50:07Z",
  "repo": {
   "name": "openrattleorg/rattle",
   "stars": 142,
@@ -39,7 +39,7 @@
    },
    {
     "name": "parasxos/rattle-arm64",
-    "ahead": 503,
+    "ahead": 506,
     "contributors": 1,
     "stars": 0
    },
@@ -76,7 +76,7 @@
   ]
  },
  "state": {
-  "turn": 1791,
+  "turn": 1792,
   "upstream": {
    "pushed_at": "2026-12-17T18:59:46Z",
    "branch": "main",
@@ -94,17 +94,7 @@
     "contributors": 101,
     "measured": "2026-12-29T06:42:22Z",
     "base": "2026-12-17T18:59:46Z",
-    "checked": "2026-12-29T06:44:12Z"
-   },
-   "xymoxy/rattle": {
-    "branch": "main",
-    "pushed_at": "2026-12-27T01:46:19Z",
-    "stars": 8,
-    "ahead": 116,
-    "contributors": 18,
-    "measured": "2026-12-27T01:46:19Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "checked": "2026-12-29T06:50:07Z"
    },
    "cykaan/rattle-tr": {
     "branch": "main",
@@ -123,8 +113,8 @@
     "ahead": 306,
     "contributors": 1,
     "measured": "2026-12-29T06:27:45Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    },
    "davesnx/rattle-wasm": {
     "branch": "main",
@@ -153,8 +143,8 @@
     "ahead": 534,
     "contributors": 1,
     "measured": "2026-12-29T01:58:57Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    },
    "rattlelang/rattle": {
     "branch": "main",
@@ -163,18 +153,18 @@
     "ahead": 214,
     "contributors": 18,
     "measured": "2026-12-29T03:52:27Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    },
    "pmarreck/rattle": {
     "branch": "main",
-    "pushed_at": "2026-12-29T03:32:26Z",
+    "pushed_at": "2026-12-29T06:44:19Z",
     "stars": 1,
-    "ahead": 130,
+    "ahead": 132,
     "contributors": 6,
-    "measured": "2026-12-29T03:32:26Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "measured": "2026-12-29T06:44:19Z",
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    },
    "second-state/rattle": {
     "branch": "main",
@@ -183,18 +173,18 @@
     "ahead": 143,
     "contributors": 2,
     "measured": "2026-12-29T05:06:54Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    },
    "parasxos/rattle-arm64": {
     "branch": "main",
-    "pushed_at": "2026-12-29T06:33:17Z",
+    "pushed_at": "2026-12-29T06:48:25Z",
     "stars": 0,
-    "ahead": 503,
+    "ahead": 506,
     "contributors": 1,
-    "measured": "2026-12-29T06:33:17Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "measured": "2026-12-29T06:48:25Z",
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    },
    "disturbing/rattled": {
     "branch": "main",
@@ -233,13 +223,23 @@
     "ahead": 136,
     "contributors": 2,
     "measured": "2026-12-28T11:23:18Z",
-    "base": "2026-12-29T06:23:57Z",
-    "checked": "2026-12-29T06:38:38Z"
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
+   },
+   "kixel-ai/rattle": {
+    "branch": "main",
+    "pushed_at": "2026-12-29T06:45:40Z",
+    "stars": 0,
+    "ahead": 117,
+    "contributors": 1,
+    "measured": "2026-12-29T06:45:40Z",
+    "base": "2026-12-29T06:42:22Z",
+    "checked": "2026-12-29T06:50:07Z"
    }
   },
   "queue": [],
   "sweep": {
-   "page": 51,
+   "page": 53,
    "started": "2026-12-29T03:12:29Z",
    "since": "2026-12-28T22:29:48Z",
    "sweeps": 48,
@@ -248,7 +248,7 @@
   "counts": {
    "forks": 76,
    "merged_prs": 1567,
-   "checked": "2026-12-29T06:44:12Z"
+   "checked": "2026-12-29T06:50:07Z"
   }
  }
 }
