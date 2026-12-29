@@ -1,25 +1,25 @@
 # Open Rattle in numbers
 
-Counted 28 December 2026, 22:18 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 29 December 2026, 03:07 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 6003 |
-| Contributors | 99 |
-| Pull requests merged | 1542 |
+| Commits ahead of upstream | 6129 |
+| Contributors | 101 |
+| Pull requests merged | 1565 |
 | Stars | 141 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 6003&nbsp;commits · 99&nbsp;people · 141&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 6129&nbsp;commits · 101&nbsp;people · 141&nbsp;stars |
 | 2. [guizo-lang/guizo](https://github.com/guizo-lang/guizo) | 1129&nbsp;commits · 47&nbsp;people · 11&nbsp;stars |
 | 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 695&nbsp;commits · 12&nbsp;people · 3&nbsp;stars |
-| 4. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 490&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 5. [parasxos/rattle-arm64](https://github.com/parasxos/rattle-arm64) | 407&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
-| 6. [disturbing/rattled](https://github.com/disturbing/rattled) | 312&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
-| 7. [springmin/rattle](https://github.com/springmin/rattle) | 302&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 4. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 534&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 5. [parasxos/rattle-arm64](https://github.com/parasxos/rattle-arm64) | 467&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 6. [disturbing/rattled](https://github.com/disturbing/rattled) | 314&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
+| 7. [springmin/rattle](https://github.com/springmin/rattle) | 305&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 8. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 259&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 | 9. [rattlelang/rattle](https://github.com/rattlelang/rattle) | 214&nbsp;commits · 18&nbsp;people · 13&nbsp;stars |
 | 10. [second-state/rattle](https://github.com/second-state/rattle) | 141&nbsp;commits · 2&nbsp;people · 1&nbsp;star |
