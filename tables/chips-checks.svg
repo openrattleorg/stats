@@ -48,8 +48,8 @@
 <text class="t b" font-size="12" x="4" y="145">Works in the</text>
 <text class="t b" font-size="12" x="4" y="163">maker's</text>
 <text class="t b" font-size="12" x="4" y="181">profiler</text>
-<circle class="dev" cx="116" cy="140" r="5"/>
-<text class="t" font-size="12" x="124" y="145">0/2</text>
+<circle class="yes" cx="116" cy="140" r="5"/>
+<text class="t" font-size="12" x="124" y="145">1/1</text>
 <text class="s" style="font-size:11px" x="111" y="162">checkpoints</text>
 <text class="s" style="font-size:11px" x="111" y="177">· Nsight</text>
 <circle class="dev" cx="193" cy="140" r="5"/>
@@ -89,7 +89,7 @@
 <text class="t b" font-size="12" x="4" y="253">maker's</text>
 <text class="t b" font-size="12" x="4" y="271">debugger</text>
 <circle class="dev" cx="116" cy="230" r="5"/>
-<text class="t" font-size="12" x="124" y="235">0/2</text>
+<text class="t" font-size="12" x="124" y="235">1/2</text>
 <text class="s" style="font-size:11px" x="111" y="252">checkpoints</text>
 <text class="s" style="font-size:11px" x="111" y="267">· cuda-gdb</text>
 <circle class="dev" cx="193" cy="230" r="5"/>
