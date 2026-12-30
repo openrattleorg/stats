@@ -1,27 +1,27 @@
 # Open Rattle in numbers
 
-Counted 30 December 2026, 18:07 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
+Counted 30 December 2026, 22:26 UTC. A job counts again about every six minutes and rewrites this page; nothing here is typed by hand.
 
 | Open Rattle | Count |
 |---|--:|
-| Commits ahead of upstream | 6565 |
+| Commits ahead of upstream | 6584 |
 | Contributors | 108 |
-| Pull requests merged | 1679 |
+| Pull requests merged | 1685 |
 | Stars | 155 |
 
 ## Every fork of Rattle, ranked by its own commits
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 6565&nbsp;commits · 108&nbsp;people · 155&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 6584&nbsp;commits · 108&nbsp;people · 155&nbsp;stars |
 | 2. [guizo-lang/guizo](https://github.com/guizo-lang/guizo) | 1129&nbsp;commits · 47&nbsp;people · 11&nbsp;stars |
-| 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 729&nbsp;commits · 12&nbsp;people · 3&nbsp;stars |
-| 4. [parasxos/rattle-arm64](https://github.com/parasxos/rattle-arm64) | 638&nbsp;commits · 2&nbsp;people · 1&nbsp;star |
+| 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 735&nbsp;commits · 12&nbsp;people · 3&nbsp;stars |
+| 4. [parasxos/rattle-arm64](https://github.com/parasxos/rattle-arm64) | 644&nbsp;commits · 2&nbsp;people · 1&nbsp;star |
 | 5. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 558&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 6. [by77er/rattle](https://github.com/by77er/rattle) | 557&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
-| 7. [kixel-ai/rattle](https://github.com/kixel-ai/rattle) | 482&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
+| 7. [kixel-ai/rattle](https://github.com/kixel-ai/rattle) | 501&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
 | 8. [disturbing/rattled](https://github.com/disturbing/rattled) | 348&nbsp;commits · 4&nbsp;people · 1&nbsp;star |
-| 9. [springmin/rattle](https://github.com/springmin/rattle) | 334&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
+| 9. [springmin/rattle](https://github.com/springmin/rattle) | 345&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 10. [cykaan/rattle-tr](https://github.com/cykaan/rattle-tr) | 279&nbsp;commits · 1&nbsp;person · 1&nbsp;star |
 
 Commits: for Open Rattle, the commits upstream does not have; for any other fork, the commits neither upstream nor Open Rattle has, so a fork that merged our work is not credited with it. People: who wrote those commits, bots left out.
