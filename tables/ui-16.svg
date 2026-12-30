@@ -123,90 +123,90 @@
 <circle class="na" cx="721" cy="263" r="4.3"/>
 <text class="t" x="731" y="268">n/a</text>
 <path class="l" d="M0 332.5H800"/>
-<rect class="odd" y="333" width="800" height="48"/>
-<text class="t b" x="6" y="352">Icon in the system</text>
-<text class="t b" x="6" y="370">tray or menu bar</text>
+<rect class="odd" y="333" width="800" height="66"/>
+<text class="t b" x="6" y="352">Multiple windows,</text>
+<text class="t b" x="6" y="370">popups, zoom and</text>
+<text class="t b" x="6" y="388">window events</text>
 <circle class="na" cx="181" cy="347" r="4.3"/>
 <text class="t" x="191" y="352">n/a</text>
 <circle class="na" cx="271" cy="347" r="4.3"/>
 <text class="t" x="281" y="352">n/a</text>
-<circle class="dev" cx="361" cy="347" r="5"/>
-<text class="t" x="371" y="352">0/3</text>
+<circle class="yes" cx="361" cy="347" r="5"/>
+<text class="t" x="371" y="352">2/2</text>
 <text class="s" x="356" y="369">checkpoints</text>
 <circle class="dev" cx="451" cy="347" r="5"/>
-<text class="t" x="461" y="352">0/3</text>
+<text class="t" x="461" y="352">1/2</text>
 <text class="s" x="446" y="369">checkpoints</text>
 <circle class="dev" cx="541" cy="347" r="5"/>
-<text class="t" x="551" y="352">0/3</text>
+<text class="t" x="551" y="352">0/8</text>
 <text class="s" x="536" y="369">checkpoints</text>
-<circle class="na" cx="631" cy="347" r="4.3"/>
-<text class="t" x="641" y="352">n/a</text>
-<circle class="na" cx="721" cy="347" r="4.3"/>
-<text class="t" x="731" y="352">n/a</text>
-<path class="l" d="M0 380.5H800"/>
-<text class="t b" x="6" y="400">App menu bar with</text>
-<text class="t b" x="6" y="418">your own menus</text>
-<circle class="na" cx="181" cy="395" r="4.3"/>
-<text class="t" x="191" y="400">n/a</text>
-<circle class="na" cx="271" cy="395" r="4.3"/>
-<text class="t" x="281" y="400">n/a</text>
-<circle class="dev" cx="361" cy="395" r="5"/>
-<text class="t" x="371" y="400">0/3</text>
-<text class="s" x="356" y="417">checkpoints</text>
-<circle class="dev" cx="451" cy="395" r="5"/>
-<text class="t" x="461" y="400">0/3</text>
-<text class="s" x="446" y="417">checkpoints</text>
-<circle class="dev" cx="541" cy="395" r="5"/>
-<text class="t" x="551" y="400">0/3</text>
-<text class="s" x="536" y="417">checkpoints</text>
-<circle class="dev" cx="631" cy="395" r="5"/>
-<text class="t" x="641" y="400">0/3</text>
-<text class="s" x="626" y="417">checkpoints</text>
-<circle class="na" cx="721" cy="395" r="4.3"/>
-<text class="t" x="731" y="400">n/a</text>
-<path class="l" d="M0 428.5H800"/>
-<rect class="odd" y="429" width="800" height="48"/>
-<text class="t b" x="6" y="448">A mobile renderer for</text>
-<text class="t b" x="6" y="466">iOS and Android</text>
-<circle class="na" cx="181" cy="443" r="4.3"/>
-<text class="t" x="191" y="448">n/a</text>
-<circle class="na" cx="271" cy="443" r="4.3"/>
-<text class="t" x="281" y="448">n/a</text>
-<circle class="na" cx="361" cy="443" r="4.3"/>
-<text class="t" x="371" y="448">n/a</text>
-<circle class="na" cx="451" cy="443" r="4.3"/>
-<text class="t" x="461" y="448">n/a</text>
-<circle class="na" cx="541" cy="443" r="4.3"/>
-<text class="t" x="551" y="448">n/a</text>
-<circle class="dev" cx="631" cy="443" r="5"/>
-<text class="t" x="641" y="448">0/3</text>
-<text class="s" x="626" y="465">checkpoints</text>
-<circle class="dev" cx="721" cy="443" r="5"/>
-<text class="t" x="731" y="448">0/3</text>
-<text class="s" x="716" y="465">checkpoints</text>
-<path class="l" d="M0 476.5H800"/>
-<text class="t b" x="6" y="496">Multiple windows,</text>
-<text class="t b" x="6" y="514">popups, zoom and</text>
-<text class="t b" x="6" y="532">window events</text>
-<circle class="na" cx="181" cy="491" r="4.3"/>
-<text class="t" x="191" y="496">n/a</text>
-<circle class="na" cx="271" cy="491" r="4.3"/>
-<text class="t" x="281" y="496">n/a</text>
-<circle class="dev" cx="361" cy="491" r="5"/>
-<text class="t" x="371" y="496">0/3</text>
-<text class="s" x="356" y="513">checkpoints</text>
-<circle class="dev" cx="451" cy="491" r="5"/>
-<text class="t" x="461" y="496">0/3</text>
-<text class="s" x="446" y="513">checkpoints</text>
-<circle class="dev" cx="541" cy="491" r="5"/>
-<text class="t" x="551" y="496">0/3</text>
-<text class="s" x="536" y="513">checkpoints</text>
-<circle class="dev" cx="631" cy="491" r="5"/>
-<text class="t" x="641" y="496">0/3</text>
-<text class="s" x="626" y="513">checkpoints</text>
-<circle class="dev" cx="721" cy="491" r="5"/>
-<text class="t" x="731" y="496">0/3</text>
-<text class="s" x="716" y="513">checkpoints</text>
+<circle class="dev" cx="631" cy="347" r="5"/>
+<text class="t" x="641" y="352">0/3</text>
+<text class="s" x="626" y="369">checkpoints</text>
+<circle class="dev" cx="721" cy="347" r="5"/>
+<text class="t" x="731" y="352">0/3</text>
+<text class="s" x="716" y="369">checkpoints</text>
+<path class="l" d="M0 398.5H800"/>
+<text class="t b" x="6" y="418">Icon in the system</text>
+<text class="t b" x="6" y="436">tray or menu bar</text>
+<circle class="na" cx="181" cy="413" r="4.3"/>
+<text class="t" x="191" y="418">n/a</text>
+<circle class="na" cx="271" cy="413" r="4.3"/>
+<text class="t" x="281" y="418">n/a</text>
+<circle class="dev" cx="361" cy="413" r="5"/>
+<text class="t" x="371" y="418">0/3</text>
+<text class="s" x="356" y="435">checkpoints</text>
+<circle class="dev" cx="451" cy="413" r="5"/>
+<text class="t" x="461" y="418">0/3</text>
+<text class="s" x="446" y="435">checkpoints</text>
+<circle class="dev" cx="541" cy="413" r="5"/>
+<text class="t" x="551" y="418">0/3</text>
+<text class="s" x="536" y="435">checkpoints</text>
+<circle class="na" cx="631" cy="413" r="4.3"/>
+<text class="t" x="641" y="418">n/a</text>
+<circle class="na" cx="721" cy="413" r="4.3"/>
+<text class="t" x="731" y="418">n/a</text>
+<path class="l" d="M0 446.5H800"/>
+<rect class="odd" y="447" width="800" height="48"/>
+<text class="t b" x="6" y="466">App menu bar with</text>
+<text class="t b" x="6" y="484">your own menus</text>
+<circle class="na" cx="181" cy="461" r="4.3"/>
+<text class="t" x="191" y="466">n/a</text>
+<circle class="na" cx="271" cy="461" r="4.3"/>
+<text class="t" x="281" y="466">n/a</text>
+<circle class="dev" cx="361" cy="461" r="5"/>
+<text class="t" x="371" y="466">0/3</text>
+<text class="s" x="356" y="483">checkpoints</text>
+<circle class="dev" cx="451" cy="461" r="5"/>
+<text class="t" x="461" y="466">0/3</text>
+<text class="s" x="446" y="483">checkpoints</text>
+<circle class="dev" cx="541" cy="461" r="5"/>
+<text class="t" x="551" y="466">0/3</text>
+<text class="s" x="536" y="483">checkpoints</text>
+<circle class="dev" cx="631" cy="461" r="5"/>
+<text class="t" x="641" y="466">0/3</text>
+<text class="s" x="626" y="483">checkpoints</text>
+<circle class="na" cx="721" cy="461" r="4.3"/>
+<text class="t" x="731" y="466">n/a</text>
+<path class="l" d="M0 494.5H800"/>
+<text class="t b" x="6" y="514">A mobile renderer for</text>
+<text class="t b" x="6" y="532">iOS and Android</text>
+<circle class="na" cx="181" cy="509" r="4.3"/>
+<text class="t" x="191" y="514">n/a</text>
+<circle class="na" cx="271" cy="509" r="4.3"/>
+<text class="t" x="281" y="514">n/a</text>
+<circle class="na" cx="361" cy="509" r="4.3"/>
+<text class="t" x="371" y="514">n/a</text>
+<circle class="na" cx="451" cy="509" r="4.3"/>
+<text class="t" x="461" y="514">n/a</text>
+<circle class="na" cx="541" cy="509" r="4.3"/>
+<text class="t" x="551" y="514">n/a</text>
+<circle class="dev" cx="631" cy="509" r="5"/>
+<text class="t" x="641" y="514">0/3</text>
+<text class="s" x="626" y="531">checkpoints</text>
+<circle class="dev" cx="721" cy="509" r="5"/>
+<text class="t" x="731" y="514">0/3</text>
+<text class="s" x="716" y="531">checkpoints</text>
 <path class="l" d="M0 542.5H800"/>
 <rect class="odd" y="543" width="800" height="66"/>
 <text class="t b" x="6" y="562">A GPU-drawn native</text>
