@@ -5,7 +5,7 @@ Counted 31 December 2026, 03:44 UTC. A job counts again about every six minutes 
 | Open Rattle | Count |
 |---|--:|
 | Commits ahead of upstream | 6800 |
-| Contributors | 116 |
+| Contributors | 120 |
 | Pull requests merged | 1718 |
 | Stars | 156 |
 
@@ -13,9 +13,9 @@ Counted 31 December 2026, 03:44 UTC. A job counts again about every six minutes 
 
 | Fork | Its own work |
 |---|---|
-| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 6800&nbsp;commits · 116&nbsp;people · 156&nbsp;stars |
+| 1. **[openrattleorg/rattle](https://github.com/openrattleorg/rattle)** | 6800&nbsp;commits · 120&nbsp;people · 156&nbsp;stars |
 | 2. [guizo-lang/guizo](https://github.com/guizo-lang/guizo) | 1129&nbsp;commits · 47&nbsp;people · 11&nbsp;stars |
-| 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 743&nbsp;commits · 12&nbsp;people · 3&nbsp;stars |
+| 3. [ever-guild/rattle](https://github.com/ever-guild/rattle) | 744&nbsp;commits · 12&nbsp;people · 3&nbsp;stars |
 | 4. [parasxos/rattle-arm64](https://github.com/parasxos/rattle-arm64) | 649&nbsp;commits · 2&nbsp;people · 2&nbsp;stars |
 | 5. [roscopeco/rattle](https://github.com/roscopeco/rattle) | 558&nbsp;commits · 1&nbsp;person · 0&nbsp;stars |
 | 6. [by77er/rattle](https://github.com/by77er/rattle) | 557&nbsp;commits · 2&nbsp;people · 0&nbsp;stars |
